@@ -12,10 +12,6 @@
 5. [Part V — Question-driven selection guide](#guide-questions)
 6. [Part VI — Worked end-to-end learning example](#guide-example)
 
-**Reading paths:**
-- **Study from start:** Parts I → II → III–IV → VI.
-- **Start from a question:** Part V → linked views, models, methods, and phases.
-- **Look up a specific view, diagram, or method:** Part III for views/models or Part IV for analyses → complete explanations in place.
 
 **Find a starting point:**
 
@@ -27,8 +23,6 @@
 | Select or execute an evaluation method | [Analyses and methods (Part IV)](#guide-analyses) |
 | Start from an engineering question | [Question-driven selector](#guide-questions) |
 | See the complete process in action | [Worked example](#guide-example) |
-
-**Navigation note:** Original detailed-section anchors (`src-sv-*` and `src-an-*`) are retained, so existing links reach their integrated content. Source URLs remain attached to citations without a separate historical appendix index.
 
 ---
 
