@@ -41,6 +41,7 @@
 
 ## Communities, Councils, and Research Organizations
 - [INCOSE Social Systems](https://www.incose.org/communities/working-groups-initiatives/social-systems)
+- [Systems Engineering Research Center (SERC)](https://sercuarc.org/)
 - [IEEE Systems Council](https://ieeesystemscouncil.org/)
 - [Arizona Center for Integrative Modeling and Simulation (ACIMS)](https://acims.asu.edu/)
 - [Lifecycle Modeling Organization](https://www.lifecyclemodeling.org/)
