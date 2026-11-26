@@ -2,8 +2,6 @@
 
 ## Table of contents
 
-*Major sections and axes only; subsections omitted.*
-
 **Part I — Conceptual foundations**
 
 - [1. What counts as a system?](#1-what-counts-as-a-system)
@@ -37,16 +35,15 @@
 
 - [18. A browsing hierarchy to complement the 13 axes](#18-a-browsing-hierarchy-to-complement-the-13-axes)
 - [19. Ontological relations, distinctions, and a machine-readable systems knowledge model](#19-ontological-relations-distinctions-and-a-machine-readable-systems-knowledge-model)
-- [20. Constraint and consistency checks](#20-constraint-and-consistency-checks)
-- [21. Where the framework may still need more dimensions](#21-where-the-framework-may-still-need-more-dimensions)
-- [22. Development roadmap for a research-grade taxonomy](#22-development-roadmap-for-a-research-grade-taxonomy)
+- [20. Where the framework may still need more dimensions](#20-where-the-framework-may-still-need-more-dimensions)
+- [21. Development roadmap for a research-grade taxonomy](#21-development-roadmap-for-a-research-grade-taxonomy)
 
 **Part V — Foundations and references**
 
-- [23. Intellectual lineage: what is borrowed and what is proposed](#23-intellectual-lineage-what-is-borrowed-and-what-is-proposed)
-- [24. Source bibliography and further reading](#24-source-bibliography-and-further-reading)
-- [25. Glossary of potentially ambiguous terms](#25-glossary-of-potentially-ambiguous-terms)
-- [26. Closing synthesis](#26-closing-synthesis)
+- [22. Intellectual lineage: what is borrowed and what is proposed](#22-intellectual-lineage-what-is-borrowed-and-what-is-proposed)
+- [23. Source bibliography and further reading](#23-source-bibliography-and-further-reading)
+- [24. Glossary of potentially ambiguous terms](#24-glossary-of-potentially-ambiguous-terms)
+- [25. Closing synthesis](#25-closing-synthesis)
 
 ---
 
@@ -166,7 +163,7 @@ $$
 Here **w** and **v** represent process and observation disturbances, **θ** denotes model parameters, **k** represents relevant encoded knowledge or decision rules, and **h** represents a relevant history or memory summary. If **x** is defined as a complete state that already contains the necessary memory and rules, the separate **k** and **h** arguments can be omitted. For history-dependent systems, a record may be updated as events occur; for example:
 
 $$
-h_{t+1}=\operatorname{append}(h_t,\eta_{t+1},x_{t+1})
+h_{t+1}=\mathrm{append}(h_t,\eta_{t+1},x_{t+1})
 $$
 
 where **η** denotes an event (distinct from the element symbols **eᵢ** and set **E**). This represents one possible event-history record, not a claim that all systems retain a complete log. Many models instead use aggregated memory, delayed states, or a finite set of sufficient statistics.
@@ -306,7 +303,7 @@ The structure follows the systems-science/engineering distinction in the SEBoK: 
 # Part II — The 13-axis taxonomy, Level 1 → Level 2 → Level 3
 
 
-> **Reading the expanded axes.** Every axis retains its original Level 1 → Level 2 → Level 3 taxonomy. Explanatory discussion, mathematical models, assumptions, examples, and evidence requirements are integrated directly into the axis sections. **Equations describe suitable analytical models, not universal ontological laws.** Some classifications are multi-label, viewpoint-dependent, or nonnumeric. Variables and applicability are specified locally; symbolic similarity across axes does not imply identical semantics.
+Equations throughout the axes describe suitable analytical models, not universal ontological laws. Some classifications are multi-label, viewpoint-dependent, or nonnumeric. Variables and applicability are specified locally; symbolic similarity across axes does not imply identical semantics.
 
 ## Layer A — System identity
 
@@ -360,7 +357,7 @@ where $C_k$ captures entities, relationships, rules, and boundary at configurati
 If the research question concerns *the causal contribution* of an intervention, define a counterfactual outcome rather than assuming it from chronology:
 
 $$
-\Delta Y=Y\bigl(\operatorname{do}(U=u_1)\bigr)-Y\bigl(\operatorname{do}(U=u_0)\bigr).
+\Delta Y=Y\bigl(\mathrm{do}(U=u_1)\bigr)-Y\bigl(\mathrm{do}(U=u_0)\bigr).
 $$
 
 This is a causal estimand in an appropriate structural causal model, **not** an experimentally known quantity. Its identification requires defensible assumptions about confounding, interference, time, and comparability. A before–after difference does not by itself establish that engineering intervention caused the change.
@@ -1089,7 +1086,7 @@ where $K$ is a possibly dynamic controller, $r$ is a target, $y$ is measured out
 An authorization predicate can be defined by task $a$, actor or controller $i$, and situation $z$:
 
 $$
-\operatorname{Permitted}(i,a,z)=1
+\mathrm{Permitted}(i,a,z)=1
 \quad\Longleftrightarrow\quad z\in\mathcal{D}_i\ \land\ a\in\mathcal{A}_i(z),
 $$
 
@@ -1166,7 +1163,7 @@ Aging is represented only if $h$ varies with time or relevant condition; a const
 For lifecycle economic analysis, a discounted expected cost over a specified horizon can be expressed as:
 
 $$
-\operatorname{LCC}(a)=C_0(a)+\sum_{t=1}^{T}
+\mathrm{LCC}(a)=C_0(a)+\sum_{t=1}^{T}
 \frac{\mathbb{E}[C_t(a)]}{(1+r)^t},
 $$
 
@@ -1269,7 +1266,7 @@ under consistent renewal/repair assumptions. Real operations may require schedul
 A tail-risk objective for loss $L$ is conditional value at risk:
 
 $$
-\operatorname{CVaR}_{\alpha}(L)
+\mathrm{CVaR}_{\alpha}(L)
 =\inf_{\eta\in\mathbb{R}}
 \left[\eta+\frac{1}{1-\alpha}\mathbb{E}(L-\eta)_+\right],\qquad 0<\alpha<1.
 $$
@@ -1321,7 +1318,7 @@ $$
 \begin{bmatrix}
 C\\ CA\\ CA^2\\ \vdots\\ CA^{n-1}
 \end{bmatrix},
-\qquad \operatorname{rank}(\mathcal{O})=n
+\qquad \mathrm{rank}(\mathcal{O})=n
 $$
 
 This criterion applies only to its linear state-space assumptions. It should **not** be generalized as a universal numerical test for whether a society, ecosystem, or enterprise is “observable.”
@@ -1651,7 +1648,7 @@ The 13 axes classify systems; an **ontology** additionally describes what kinds 
 
 This section supplies an **expanded, proposed ontology profile** suitable for adaptation to systems-science studies, systems analysis, architecture repositories, and MBSE. It is **not** an official INCOSE/ISO/OMG ontology or an exact serialization of SysML v2. It intentionally distinguishes *ontological claims about a referent* from *analytical assumptions, classifications, requirements, and evidence-backed judgments*. Formal alignments with SysML v2, OWL, SKOS, PROV-O, and SHACL would require additional mappings, not simply changing file extensions [R17–R22].
 
-**Restored and expanded master relationship table.** The following is the original 12-relation overview from Version 1.0, *retained in place*, followed by a broader set of typed relations. It is intentionally written in ordinary systems-engineering language: the first column gives a human-readable relation; Section 19.3 specifies the more precise candidate predicate names, operand types, and inference caveats. None of these labels is automatically a normative OWL/SysML property. The table is a reference catalog, not a claim that every edge belongs in every model.
+**Master relationship table.** The table begins with foundational system relations, followed by a broader set of typed relations. It is intentionally written in ordinary systems-engineering language: the first column gives a human-readable relation; Section 19.3 specifies the more precise candidate predicate names, operand types, and inference caveats. None of these labels is automatically a normative OWL/SysML property. The table is a reference catalog, not a claim that every edge belongs in every model.
 
 | Relationship | Meaning | Example | Common modeling mistake |
 |---|---|---|---|
@@ -1761,11 +1758,11 @@ $$
 Neither parthood nor operational dependence entails class specialization or causation:
 
 $$
-\operatorname{partOf}(x,y,c,t) \not\Rightarrow \operatorname{isA}(x,y)
+\mathrm{partOf}(x,y,c,t) \not\Rightarrow \mathrm{isA}(x,y)
 $$
 
 $$
-\operatorname{dependsOn}(x,y,c,t) \not\Rightarrow \operatorname{causes}(y,x,c,t)
+\mathrm{dependsOn}(x,y,c,t) \not\Rightarrow \mathrm{causes}(y,x,c,t)
 $$
 
 **Relationship registry versus implementation coverage.** The master table is the human-facing *candidate vocabulary*. Section 19.3 defines detailed semantics for many of its rows; the companion YAML implements a **selected core subset**, plus a small human-label-to-predicate mapping so that familiar labels such as `is-a` remain discoverable. Creating a production ontology requires normalizing labels, defining domains/ranges and qualification rules, and making any additional predicates explicit in the machine vocabulary.
@@ -2081,7 +2078,7 @@ Store each axis assignment as a **typed classification assertion**, rather than 
 A useful logical relation is:
 
 $$
-\operatorname{Classifies}(s,a,k,c,e,\sigma)
+\mathrm{Classifies}(s,a,k,c,e,\sigma)
 $$
 
 where **$s$** is a system, **$a\in\{1,\ldots,13\}$** an axis, **$k$** a taxon, **$c$** the context, **$e$** the evidence basis, and **$\sigma$** the review status. A missing value should **not** be silently converted into `false`, `not applicable`, or a default class.
@@ -2149,9 +2146,9 @@ A compact example of a traceability completeness query is:
 
 $$
 \forall r\in\mathcal R_{\mathrm{critical}},\quad
-\exists e,v,b:\;\operatorname{Allocated}(r,b)\land
-\operatorname{Verifies}(e,r)\land
-\operatorname{ValidForBaseline}(e,b,v)
+\exists e,v,b:\;\mathrm{Allocated}(r,b)\land
+\mathrm{Verifies}(e,r)\land
+\mathrm{ValidForBaseline}(e,b,v)
 $$
 
 This is an **illustrative policy rule**, not a theorem about all requirements: some system-level requirements cannot be fully demonstrated at the component level, and validation may require operational evidence beyond verification testing. The rule is useful for flagging missing trace links and asking engineering teams to justify exceptions.
@@ -2208,36 +2205,7 @@ A custom YAML profile is useful as a neutral interchange or implementation sketc
 
 ---
 
-## 20. Constraint and consistency checks
-
-The following checks help prevent classification from becoming a bag of adjectives:
-
-| Rule/check | Why it matters |
-|---|---|
-| Every label names its system and viewpoint | Prevents accidental changes in unit of analysis |
-| Every “closed” claim specifies the flow and timescale | Avoids confusion about matter, energy, and information |
-| Every “autonomous” claim states task/domain and human role | Prevents overgeneralizing autonomy |
-| Every SoS claim describes constituent independence | Distinguishes a SoS from a monolithic integrated system |
-| Every “complex” claim states the mechanism or evidence | Avoids “complex” as a synonym for important |
-| Every dynamic label describes a model class and operating regime | Allows locally linear models of globally nonlinear systems |
-| Every assurance judgment identifies threats/hazards/criteria | Separates labels from defensible evidence |
-| Every model records intended use and validity range | Prevents improper extrapolation |
-| Every unresolved attribute has an explicit status | Distinguishes unknown, false, contested, and not applicable |
-| Every source-dependent assertion has provenance | Supports auditing and revision |
-
-### 20.1 A pragmatic scorecard for taxonomy quality
-
-Evaluate the taxonomy against five criteria:
-
-1. **Coverage:** Can it represent a broad range of natural, social, engineered, and abstract systems?
-2. **Discrimination:** Can it distinguish systems with materially different dynamics, structures, or decision contexts?
-3. **Conceptual consistency:** Does it avoid category mistakes (type vs property vs assessment, model vs referent)?
-4. **Practical utility:** Does classification help choose models, assurance evidence, and engineering actions?
-5. **Extensibility/governance:** Can it grow without invalidating prior profiles, and can changes be audited?
-
-A useful test set should include *boundary cases* (managed forest, AI decision support, international financial system), *multi-domain cases* (smart grid, hospital), *formal systems* (theorem prover, algebraic structure), and *highly distributed SoS*. Reviewers should classify examples independently, compare disagreements, refine definitions, and document remaining ambiguity rather than suppress it.
-
-## 21. Where the framework may still need more dimensions
+## 20. Where the framework may still need more dimensions
 
 Thirteen umbrella axes are a strong starting point, but they are **not a proof of completeness**. The following candidate facets may become standalone axes in a large research ontology or specialist engineering framework:
 
@@ -2258,7 +2226,7 @@ Thirteen umbrella axes are a strong starting point, but they are **not a proof o
 
 **Recommended policy:** Keep 13 top-level umbrellas for navigation, but allow finer **subfacets** when a use case demands them. Do not defend the number 13 at the expense of a more coherent ontology.
 
-## 22. Development roadmap for a research-grade taxonomy
+## 21. Development roadmap for a research-grade taxonomy
 
 **Phase 1 — Controlled vocabulary.** Turn the Level 2–3 descriptions into unique identifiers and concise definitions. Mark terms as exclusive, multi-label, conditional, or non-applicable. Add examples and counterexamples.
 
@@ -2278,7 +2246,7 @@ Thirteen umbrella axes are a strong starting point, but they are **not a proof o
 
 # Part V — Foundations and references
 
-## 23. Intellectual lineage: what is borrowed and what is proposed
+## 22. Intellectual lineage: what is borrowed and what is proposed
 
 This document integrates several overlapping intellectual traditions:
 
@@ -2291,9 +2259,9 @@ This document integrates several overlapping intellectual traditions:
 
 **Original decisions in this synthesis:** the grouping into three layers and 13 umbrellas; many of the Level 2–3 divisions; the relationship between classification, evidence, and method selection; and the proposed machine-readable profile and quality checks. These should be treated as hypotheses for further development, not received doctrine.
 
-## 24. Source bibliography and further reading
+## 23. Source bibliography and further reading
 
-Sources are presented as ordinary Markdown links to facilitate use in a downloaded document. Access dates are not claimed; the references were checked or located during preparation on 25 November 2026. Official pages and primary works are preferred where available. A standard's public landing page does not necessarily provide its full normative text.
+Sources are presented as ordinary Markdown links. Official pages and primary works are preferred where available. A standard's public landing page does not necessarily provide its full normative text.
 
 **Primary systems-engineering and systems-science resources**
 
@@ -2338,7 +2306,7 @@ Sources are presented as ordinary Markdown links to facilitate use in a download
 - **[R26]** TU Wien, [*Modelling and Simulation Cookbook: System Dynamics and Stock–Flow Models*](https://modelling-and-simulation-cookbook-5355d2.git-pages.tuwien.ac.at/notebooks/system-dynamics/system-dynamics-stockflow/). Relationship between stock-flow representations and executable differential-equation models.
 - **[R27]** NIST, [*Simple Guide for Evaluating and Expressing the Uncertainty of NIST Measurement Results*](https://www.nist.gov/publications/simple-guide-evaluating-and-expressing-uncertainty-nist-measurement-results). Measurement models, error propagation, probability, and limits of uncertainty evaluation.
 
-## 25. Glossary of potentially ambiguous terms
+## 24. Glossary of potentially ambiguous terms
 
 | Term | Meaning in this document |
 |---|---|
@@ -2362,7 +2330,7 @@ Sources are presented as ordinary Markdown links to facilitate use in a download
 | **Sociotechnical** | Interdependent people, institutions, technology, and processes jointly shaping outcomes |
 | **Cyber-physical** | Computational/communication processes coupled to physical processes, often through feedback |
 
-## 26. Closing synthesis
+## 25. Closing synthesis
 
 The **best unifying principle is not “everything belongs in one branch,” but “every system can be described by a disciplined set of facets and relationships appropriate to a stated inquiry.”**
 
@@ -2372,6 +2340,3 @@ The proposed operational chain is:
 
 The 13 axes provide broad coverage, but the most important safeguards are conceptual: **do not conflate a system with its model, part-whole relations with type relations, distributed architecture with decentralized governance, nonlinear dynamics with chaos, or uncertainty with risk**. Used with explicit assumptions and provenance, the taxonomy can function as a reference vocabulary, a systems-analysis checklist, and a starting point for a formal ontology or MBSE knowledge base.
 
----
-
-*End of reference document.*
