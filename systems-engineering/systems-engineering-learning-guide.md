@@ -1,16 +1,17 @@
 # Systems Engineering Master Learning Guide
-## Lifecycle • Views • Models & Diagrams • Analysis Methods • Decisions • Evidence
+**Lifecycle • Views • Models & Diagrams • Analysis Methods • Decisions • Evidence**
 
 > **Purpose.** Learn systems engineering as a connected process: start with a question or stakeholder concern; identify useful views, models, and diagrams; select an appropriate analysis at the right point in the systems engineering V; and carry forward decisions, traceability, and evidence. Complete view and model references are integrated in Part III, and analytical methods are in Part IV. A method can support more than one view, model, or lifecycle phase.
 
+<a id="guide-contents"></a>
 ## Contents
 
-1. [Part I — Foundations and mental models](#guide-foundations)
-2. [Part II — The integrated V lifecycle](#guide-lifecycle)
-3. [Part III — Views, viewpoints, models, and diagrams](#guide-views)
-4. [Part IV — Analyses, methods, and evidence](#guide-analyses)
-5. [Part V — Question-driven selection guide](#guide-questions)
-6. [Part VI — Worked end-to-end learning example](#guide-example)
+1. [Part I — Foundations and mental models](#guide-foundations) · [Section index](#guide-part-1-index)
+2. [Part II — The integrated V lifecycle](#guide-lifecycle) · [Section index](#guide-part-2-index)
+3. [Part III — Views, viewpoints, models, and diagrams](#guide-views) · [Section index](#guide-view-index)
+4. [Part IV — Analyses, methods, and evidence](#guide-analyses) · [Section index](#guide-analysis-index)
+5. [Part V — Question-driven selection guide](#guide-questions) · [Section index](#guide-part-5-index)
+6. [Part VI — Worked end-to-end learning example](#guide-example) · [Section index](#guide-part-6-index)
 
 
 **Find a starting point:**
@@ -39,6 +40,27 @@ This guide connects three complementary questions:
 
 The engineering V supplies the context: **when a question must be answered, what decisions depend on the answer, and how strong the supporting evidence needs to be**. The rest of this part develops that connection rather than treating the terms as separate vocabulary.
 
+<a id="guide-part-1-index"></a>
+
+**In this part**
+
+- [1.1 Start with the concern, not the tool](#guide-section-1-1)
+- [1.2 Six concepts that must remain distinct](#guide-section-1-2)
+- [1.3 The integrated reasoning loop: a worked mental model](#guide-section-1-3)
+- [1.4 A small example of the loop in action](#guide-section-1-4)
+- [1.5 Understanding the V as paired definition and evidence](#guide-section-1-5)
+- [1.6 How analytical maturity changes across the V](#guide-section-1-6)
+- [1.7 Traceability is the connective tissue](#guide-section-1-7)
+- [1.8 Verification, validation, and model credibility](#guide-section-1-8)
+- [1.9 Choose views, models, and methods by the kind of question](#guide-section-1-9)
+- [1.10 A minimum standard for defensible analyses](#guide-section-1-10)
+- [1.11 How to study and apply the rest of this guide](#guide-section-1-11)
+
+[Back to main contents](#guide-contents)
+
+---
+
+<a id="guide-section-1-1"></a>
 ### 1.1 Start with the concern, not the tool
 
 Consider a stakeholder asking, *“Will this service keep working when demand peaks?”* There are several distinct questions hidden inside it:
@@ -55,6 +77,11 @@ Those are different **views of one concern**, not seven unrelated deliverables. 
 
 **Learning rule:** State the decision and the conditions of interest before selecting a notation, model, or method. A model that does not help answer a real question may add detail without increasing understanding.
 
+[Back to section index](#guide-part-1-index) · [Next: 1.2 →](#guide-section-1-2)
+
+---
+
+<a id="guide-section-1-2"></a>
 ### 1.2 Six concepts that must remain distinct
 
 | Concept | What it means in practice | Typical example | Important distinction |
@@ -70,6 +97,11 @@ The distinction between **viewpoint, view, and model kind** follows the architec
 
 A single queueing model might be represented in an Operational View to explain user delays, an Analysis / Performance View to support sizing, and a Verification View to define an expected response under test. Conversely, an Operational View might use an activity diagram, a staffing model, a scenario narrative, and a workload table together. **Neither relationship is one-to-one.**
 
+[← Previous: 1.1](#guide-section-1-1) · [Back to section index](#guide-part-1-index) · [Next: 1.3 →](#guide-section-1-3)
+
+---
+
+<a id="guide-section-1-3"></a>
 ### 1.3 The integrated reasoning loop: a worked mental model
 
 The following loop is the central organizing idea of this handbook. It is deliberately a **feedback system**, not a checklist that must always be followed in a fixed order.
@@ -147,6 +179,11 @@ Integration defects, field data, stakeholder feedback, and new constraints can i
 
 **Output:** refreshed model baselines, trace links, residual issues, new questions, and learning carried into the next iteration.
 
+[← Previous: 1.2](#guide-section-1-2) · [Back to section index](#guide-part-1-index) · [Next: 1.4 →](#guide-section-1-4)
+
+---
+
+<a id="guide-section-1-4"></a>
 ### 1.4 A small example of the loop in action
 
 Suppose a service facility processes requests during a peak hour. Demand is expected to be **24 arrivals/hour**, while each staffed position completes about **6 requests/hour**. These figures are *hypothetical teaching inputs*, not field observations.
@@ -157,15 +194,21 @@ Suppose a service facility processes requests during a peak hour. Demand is expe
 4. **Representations:** Draw an arrival → queue → service → completion workflow; write a staffing/capacity table; develop a queueing model.
 5. **Initial analysis:** Four positions provide a nominal capacity equal to the expected arrival rate:
 
-   $$
-   4 \times 6 = 24\ \text{completions/hour}
-   $$
+```math
+4 \times 6 = 24\ \text{completions/hour}
+```
 
-   That **does not establish acceptable waiting time**: variability and interruptions can cause the queue to grow. Further queueing and scenario analysis is warranted.
+That **does not establish acceptable waiting time**: variability and interruptions can cause the queue to grow. Further queueing and scenario analysis is warranted.
+
 6. **Decision and evidence:** Compare more capacity with process improvements; then derive a measurable waiting-time requirement and plan representative tests or operational trials.
 
 This example will be developed step by step—including numerical predictions, architecture tradeoffs, test cases, and lessons learned—in [Part VI](#guide-example).
 
+[← Previous: 1.3](#guide-section-1-3) · [Back to section index](#guide-part-1-index) · [Next: 1.5 →](#guide-section-1-5)
+
+---
+
+<a id="guide-section-1-5"></a>
 ### 1.5 Understanding the V as paired definition and evidence
 
 The **left side** of the V moves from why the system is needed toward how it is defined: mission, capabilities, Concept of Operations, requirements, architecture, and detailed design. The **bottom** realizes the chosen solution through building, procurement, configuration, and implementation. The **right side** integrates realized elements and assembles objective evidence through component verification, interface/integration verification, system verification, and operational validation. Operations, improvement, and retirement extend beyond the development V.
@@ -180,6 +223,11 @@ The **left side** of the V moves from why the system is needed toward how it is 
 
 The pairings describe **logical relationships, not a one-to-one schedule**. Verification must be planned while requirements and architecture are created. Validation considerations should influence the ConOps and requirements before implementation. Tests can reveal problems in the mission concept, and operational experience can trigger a new development iteration. The integrated [V-phase method guide](#src-an-part-i--how-to-use-analyses-across-the-v) explains the maturity expectations for each phase.
 
+[← Previous: 1.4](#guide-section-1-4) · [Back to section index](#guide-part-1-index) · [Next: 1.6 →](#guide-section-1-6)
+
+---
+
+<a id="guide-section-1-6"></a>
 ### 1.6 How analytical maturity changes across the V
 
 An analysis name does not define its evidentiary strength. For the same capacity question:
@@ -195,6 +243,11 @@ An analysis name does not define its evidentiary strength. For the same capacity
 
 The practical lesson is to **increase fidelity when the decision requires it**, not merely when a modeling tool makes greater detail available. See the complete [analysis-maturity reference](#src-an-1-interpreting-analysis-maturity-across-the-lifecycle).
 
+[← Previous: 1.5](#guide-section-1-5) · [Back to section index](#guide-part-1-index) · [Next: 1.7 →](#guide-section-1-7)
+
+---
+
+<a id="guide-section-1-7"></a>
 ### 1.7 Traceability is the connective tissue
 
 Traceability allows an engineer to answer not just *“What did we build?”* but *“Why is this feature here, what requirement does it address, what evidence supports it, and what breaks if it changes?”*
@@ -216,6 +269,11 @@ A trace link is a **relationship with meaning**, not merely a hyperlink. Example
 
 When something changes, trace both ways. If demand doubles, revisit the demand model, performance requirement, architecture sizing, interface limits, test load, support capacity, and operational acceptance scenario. The [Allocation / Traceability View](#src-sv-111-allocation--traceability-view) and [traceability model catalog](#src-sv-13-allocation-traceability-and-consistency-models) provide the detailed types of relationships.
 
+[← Previous: 1.6](#guide-section-1-6) · [Back to section index](#guide-part-1-index) · [Next: 1.8 →](#guide-section-1-8)
+
+---
+
+<a id="guide-section-1-8"></a>
 ### 1.8 Verification, validation, and model credibility
 
 These ideas are related but not interchangeable:
@@ -226,6 +284,11 @@ These ideas are related but not interchangeable:
 
 An analytical model can contribute to verification when the method and model are appropriately justified, but **prediction alone is not automatically closure evidence**. The distinction is developed further in [verification planning and evidence sufficiency](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis) and [validation and operational evaluation](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis).
 
+[← Previous: 1.7](#guide-section-1-7) · [Back to section index](#guide-part-1-index) · [Next: 1.9 →](#guide-section-1-9)
+
+---
+
+<a id="guide-section-1-9"></a>
 ### 1.9 Choose views, models, and methods by the kind of question
 
 | If you need to know… | First useful views | Often useful representations | Often useful analyses |
@@ -239,6 +302,11 @@ An analytical model can contribute to verification when the method and model are
 
 This table is a starting point, not a replacement for the [question-driven selection guide](#guide-questions) or the full reference catalogs.
 
+[← Previous: 1.8](#guide-section-1-8) · [Back to section index](#guide-part-1-index) · [Next: 1.10 →](#guide-section-1-10)
+
+---
+
+<a id="guide-section-1-10"></a>
 ### 1.10 A minimum standard for defensible analyses
 
 Before treating an analysis as decision evidence, a reviewer should be able to identify:
@@ -254,6 +322,11 @@ Before treating an analysis as decision evidence, a reviewer should be able to i
 
 A simple analysis does not require a huge report, but it **does require enough context to be challenged and reused correctly**. Use the [standard analysis report template](#src-an-49-standard-analysis-report-template) and the [minimum analysis discipline checklist](#src-an-2-minimum-analysis-discipline) when documenting consequential work.
 
+[← Previous: 1.9](#guide-section-1-9) · [Back to section index](#guide-part-1-index) · [Next: 1.11 →](#guide-section-1-11)
+
+---
+
+<a id="guide-section-1-11"></a>
 ### 1.11 How to study and apply the rest of this guide
 
 For a systematic learning path:
@@ -278,9 +351,30 @@ The V provides the **lifecycle context** for engineering decisions. Each phase b
 
 These are **relevant choices, not mandatory deliverables or a fixed one-way sequence**. A view can support many phases, and analyses should be revisited as available evidence and required fidelity change.
 
-### 1. Problem, opportunity, and mission analysis
+<a id="guide-part-2-index"></a>
+
+**In this part**
+
+- [2.1 Problem, opportunity, and mission analysis](#src-an-3-problem-opportunity-and-mission-analysis)
+- [2.2 Feasibility and concept exploration](#src-an-4-feasibility-and-concept-exploration)
+- [2.3 Stakeholder needs and Concept of Operations](#src-an-5-stakeholder-needs-and-concept-of-operations)
+- [2.4 System requirements definition](#src-an-6-system-requirements-definition)
+- [2.5 Architecture and high-level design](#src-an-7-architecture-and-high-level-design)
+- [2.6 Subsystem and detailed design](#src-an-8-subsystem-and-detailed-design)
+- [2.7 Implementation, build, procure, and configure](#src-an-9-implementation-build-procure-and-configure)
+- [2.8 Unit and component verification](#src-an-10-unit-and-component-verification)
+- [2.9 Integration and integration verification](#src-an-11-integration-and-integration-verification)
+- [2.10 System verification](#src-an-12-system-verification)
+- [2.11 System validation and transition](#src-an-13-system-validation-and-transition)
+- [2.12 Operations, support, improvement, and evolution](#src-an-14-operations-support-improvement-and-evolution)
+- [2.13 Retirement, disposal, replacement, and knowledge transfer](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer)
+
+[Back to main contents](#guide-contents)
+
+---
 
 <a id="src-an-3-problem-opportunity-and-mission-analysis"></a>
+### 2.1 Problem, opportunity, and mission analysis
 
 > **Guiding question:** Is the shortfall real, consequential, and worth addressing?
 
@@ -320,11 +414,12 @@ Decide whether intervention is warranted, define the outcome that matters, and d
 
 **Next handoff:** Use the problem statement, baseline measures, and gap evidence to compare candidate interventions rather than assuming a design is already needed.
 
+[Back to section index](#guide-part-2-index) · [Next: 2.2 →](#src-an-4-feasibility-and-concept-exploration)
+
 ---
 
-### 2. Feasibility and concept exploration
-
 <a id="src-an-4-feasibility-and-concept-exploration"></a>
+### 2.2 Feasibility and concept exploration
 
 > **Guiding question:** Which concepts are feasible and defensibly preferable?
 
@@ -366,11 +461,12 @@ Generate credible solution concepts, eliminate infeasible options, and justify a
 
 **Next handoff:** Carry the selected concept, rejected alternatives, assumptions, and key risks into operational concept and requirements work.
 
+[← Previous: 2.1](#src-an-3-problem-opportunity-and-mission-analysis) · [Back to section index](#guide-part-2-index) · [Next: 2.3 →](#src-an-5-stakeholder-needs-and-concept-of-operations)
+
 ---
 
-### 3. Stakeholder needs and Concept of Operations
-
 <a id="src-an-5-stakeholder-needs-and-concept-of-operations"></a>
+### 2.3 Stakeholder needs and Concept of Operations
 
 > **Guiding question:** How will people and organizations use the future capability?
 
@@ -412,11 +508,12 @@ Describe how people and organizations will use the future system, under what con
 
 **Next handoff:** Use the ConOps, roles, modes, and operational measures as the basis for verifiable stakeholder and system requirements.
 
+[← Previous: 2.2](#src-an-4-feasibility-and-concept-exploration) · [Back to section index](#guide-part-2-index) · [Next: 2.4 →](#src-an-6-system-requirements-definition)
+
 ---
 
-### 4. System requirements definition
-
 <a id="src-an-6-system-requirements-definition"></a>
+### 2.4 System requirements definition
 
 > **Guiding question:** What must the system demonstrably satisfy?
 
@@ -458,11 +555,12 @@ Translate stakeholder needs and operational scenarios into necessary, feasible, 
 
 **Next handoff:** Use the controlled requirement baseline and verification intentions to guide architecture choices and allocate performance budgets.
 
+[← Previous: 2.3](#src-an-5-stakeholder-needs-and-concept-of-operations) · [Back to section index](#guide-part-2-index) · [Next: 2.5 →](#src-an-7-architecture-and-high-level-design)
+
 ---
 
-### 5. Architecture and high-level design
-
 <a id="src-an-7-architecture-and-high-level-design"></a>
+### 2.5 Architecture and high-level design
 
 > **Guiding question:** Which architecture best satisfies requirements and constraints?
 
@@ -503,11 +601,12 @@ Select and justify a logical and physical structure that can satisfy the require
 
 **Next handoff:** Advance the selected structure and interface baseline into detailed specifications, resource allocations, and verification planning.
 
+[← Previous: 2.4](#src-an-6-system-requirements-definition) · [Back to section index](#guide-part-2-index) · [Next: 2.6 →](#src-an-8-subsystem-and-detailed-design)
+
 ---
 
-### 6. Subsystem and detailed design
-
 <a id="src-an-8-subsystem-and-detailed-design"></a>
+### 2.6 Subsystem and detailed design
 
 > **Guiding question:** Can each defined element be built, configured, maintained, and tested?
 
@@ -550,11 +649,12 @@ Refine the architecture into buildable, procurable, configurable, maintainable, 
 
 **Next handoff:** Release a controlled design baseline that can be realized, measured, integrated, and checked against its allocated requirements.
 
+[← Previous: 2.5](#src-an-7-architecture-and-high-level-design) · [Back to section index](#guide-part-2-index) · [Next: 2.7 →](#src-an-9-implementation-build-procure-and-configure)
+
 ---
 
-### 7. Implementation, build, procure, and configure
-
 <a id="src-an-9-implementation-build-procure-and-configure"></a>
+### 2.7 Implementation, build, procure, and configure
 
 > **Guiding question:** Can conforming elements be realized and delivered repeatably?
 
@@ -597,11 +697,12 @@ Realize the defined elements repeatably while controlling variation, supplier pe
 
 **Next handoff:** Hand off the actual configuration, quality records, and conforming elements to component-level verification.
 
+[← Previous: 2.6](#src-an-8-subsystem-and-detailed-design) · [Back to section index](#guide-part-2-index) · [Next: 2.8 →](#src-an-10-unit-and-component-verification)
+
 ---
 
-### 8. Unit and component verification
-
 <a id="src-an-10-unit-and-component-verification"></a>
+### 2.8 Unit and component verification
 
 > **Guiding question:** Does each lowest-level element meet its allocated requirements?
 
@@ -643,11 +744,12 @@ Demonstrate that each lowest-level realized element satisfies its allocated requ
 
 **Next handoff:** Release verified components for integration together with anomalies, uncertainty, and relevant configuration records.
 
+[← Previous: 2.7](#src-an-9-implementation-build-procure-and-configure) · [Back to section index](#guide-part-2-index) · [Next: 2.9 →](#src-an-11-integration-and-integration-verification)
+
 ---
 
-### 9. Integration and integration verification
-
 <a id="src-an-11-integration-and-integration-verification"></a>
+### 2.9 Integration and integration verification
 
 > **Guiding question:** Do combined elements interact correctly, including under fault conditions?
 
@@ -691,11 +793,12 @@ Combine elements in a risk-informed sequence and confirm that interfaces, intera
 
 **Next handoff:** Use the evidence from integrated increments to plan and execute system-level requirement verification.
 
+[← Previous: 2.8](#src-an-10-unit-and-component-verification) · [Back to section index](#guide-part-2-index) · [Next: 2.10 →](#src-an-12-system-verification)
+
 ---
 
-### 10. System verification
-
 <a id="src-an-12-system-verification"></a>
+### 2.10 System verification
 
 > **Guiding question:** Does the integrated system satisfy specified system requirements?
 
@@ -739,11 +842,12 @@ Provide objective evidence that the fully integrated system satisfies the specif
 
 **Next handoff:** Bring requirement-level verification status, residual noncompliances, and limitations into operational validation and transition decisions.
 
+[← Previous: 2.9](#src-an-11-integration-and-integration-verification) · [Back to section index](#guide-part-2-index) · [Next: 2.11 →](#src-an-13-system-validation-and-transition)
+
 ---
 
-### 11. System validation and transition
-
 <a id="src-an-13-system-validation-and-transition"></a>
+### 2.11 System validation and transition
 
 > **Guiding question:** Does the system actually meet stakeholder intent in relevant use?
 
@@ -786,11 +890,12 @@ Build confidence that the system accomplishes its intended use in its actual or 
 
 **Next handoff:** Carry validated operating constraints, support arrangements, and measurement plans into fielded operations.
 
+[← Previous: 2.10](#src-an-12-system-verification) · [Back to section index](#guide-part-2-index) · [Next: 2.12 →](#src-an-14-operations-support-improvement-and-evolution)
+
 ---
 
-### 12. Operations, support, improvement, and evolution
-
 <a id="src-an-14-operations-support-improvement-and-evolution"></a>
+### 2.12 Operations, support, improvement, and evolution
 
 > **Guiding question:** Is the fielded system effective, resilient, maintainable, and affordable?
 
@@ -833,11 +938,12 @@ Sustain mission effectiveness, safety, service, affordability, and adaptability 
 
 **Next handoff:** Feed observed performance, corrective actions, and new needs back into requirements, design, upgrades, or replacement decisions.
 
+[← Previous: 2.11](#src-an-13-system-validation-and-transition) · [Back to section index](#guide-part-2-index) · [Next: 2.13 →](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer)
+
 ---
 
-### 13. Retirement, disposal, replacement, and knowledge transfer
-
 <a id="src-an-15-retirement-disposal-replacement-and-knowledge-transfer"></a>
+### 2.13 Retirement, disposal, replacement, and knowledge transfer
 
 > **Guiding question:** How can the system exit or transition safely and with continuity?
 
@@ -881,6 +987,8 @@ Remove, replace, repurpose, archive, or dispose of the system without creating u
 
 **Next handoff:** Close commitments, preserve required data and lessons, and ensure safe continuity to successor capabilities.
 
+[← Previous: 2.12](#src-an-14-operations-support-improvement-and-evolution) · [Back to section index](#guide-part-2-index)
+
 ---
 
 ### Cross-phase analysis reference
@@ -912,13 +1020,48 @@ Remove, replace, repurpose, archive, or dispose of the system without creating u
 
 A view is a **purposeful answer to stakeholder concerns**. Selecting a view is therefore an engineering judgment: identify which aspect of the system must be understood, what representation would expose it, which analyses can test the associated claims, and what decisions the results will support.
 
+<a id="guide-view-index"></a>
+### View index
+
+**Mission, context, and intended operation**
+
+- [3.1 Enterprise / Mission / Strategic View](#guide-view-1-1)
+- [3.2 Stakeholder / Context View](#guide-view-1-2)
+- [3.3 Operational View](#guide-view-1-3)
+- [3.4 Capability View](#guide-view-1-4)
+
+**What the system does and how it is realized**
+
+- [3.5 Functional / Logical View](#guide-view-1-5)
+- [3.6 Behavioral / Dynamic View](#guide-view-1-6)
+- [3.7 Information / Data View](#guide-view-1-7)
+- [3.8 Service View](#guide-view-1-8)
+- [3.9 Physical / Structural View](#guide-view-1-9)
+- [3.10 Interface View](#guide-view-1-10)
+
+**Obligations, claims, and engineering evidence**
+
+- [3.11 Allocation / Traceability View](#guide-view-1-11)
+- [3.12 Requirements / Needs View](#guide-view-1-12)
+- [3.13 Verification, Validation, and Test View](#guide-view-1-13)
+- [3.14 Analysis / Performance / Simulation View](#guide-view-1-14)
+- [3.15 Safety / Security / Assurance View](#guide-view-1-15)
+
+**Fielding, sustainment, and change**
+
+- [3.16 Deployment / Installation / Operational Support View](#guide-view-1-16)
+- [3.17 Project / Lifecycle / Evolution View](#guide-view-1-17)
+
+**Reference material:** [Model and diagram family index](#guide-models) · [Cross-view guidance](#src-sv-part-iii--frameworks-and-cross-view-guidance) · [Main contents](#guide-contents)
+
+---
+
 <a id="src-sv-system-views"></a>
 ### Source taxonomy and modeling conventions
 
 Below is a broad taxonomy of **models and diagrams used in systems engineering / systems architecture**. It is notation-neutral where possible, but I’ll map common artifacts to **SysML, UML, UAF/DoDAF/MODAF/NAF, MBSE, safety, software, physical engineering, and operations** practices.
 
 A useful grounding principle: architecture is usually described through **multiple views governed by viewpoints**, rather than one “master diagram.” ISO/IEC/IEEE 42010 frames architecture descriptions around concerns, stakeholders, viewpoints, and views; viewpoint conventions can include model kinds, languages, notations, methods, and analysis techniques. ([IEEE Standards Association][SV-1]) SysML is a general-purpose MBSE language for modeling requirements, structure, behavior, analysis cases, and verification cases. ([OMG][SV-2]) UAF provides enterprise/system-of-systems architecture viewpoints such as Strategic, Operational, Services, Personnel, Resources, Security, Project, Standards, and Actual Resources. ([OMG][SV-3])
-
 
 
 <a id="src-sv-part-i--views-and-viewpoints"></a>
@@ -940,7 +1083,7 @@ These are the kinds of questions stakeholders, architects, engineers, reviewers,
 
 1. **Find the concern.** Start with the grouping and core question below; several views may apply to one question.
 2. **Work through the entry.** Each view gives a scenario, focus questions, representation families, analysis choices, and expected decision products.
-3. **Read the detailed questions in place.** Each original 20-question set and the primary model-family tables appear directly in the view entry. Follow related model and analysis-method links for additional material.
+3. **Use the Ask and Represent sections.** Each original 20-question set is grouped under Ask, and the primary model-family tables appear under Represent. Follow related model and analysis-method links for additional material.
 4. **Check connected views.** A context view does not replace an interface view, a functional view does not replace a behavioral view, and a verification view does not replace operational validation.
 
 ### Quick distinctions that often cause confusion
@@ -956,6 +1099,1798 @@ These are the kinds of questions stakeholders, architects, engineers, reviewers,
 | **Performance vs. Assurance** | Performance asks *how well the system behaves and with what margin*; assurance asks *what can go wrong and what supports confidence that risks are controlled*. |
 
 **Choose by question:** [Full question-driven selector](#guide-questions) · **Choose by lifecycle stage:** [Integrated V guide](#guide-lifecycle) · **Browse model families:** [Model index](#guide-models)
+
+---
+
+**View family — Mission, context, and intended operation**
+
+Start here when the team has not yet agreed on the problem, people, mission, or capability. These views keep the system definition anchored in operational need rather than a preferred design.
+
+<a id="src-sv-11-enterprise--mission--strategic-view"></a>
+<a id="guide-view-1-1"></a>
+### 3.1 Enterprise / Mission / Strategic View
+
+> **Core question:** Why does this system exist?
+
+**When to use it.** Open this view when the need for a system is being debated, a sponsor wants an outcome definition, or leaders must choose between intervention and doing nothing.
+
+#### Ask
+
+**Focus question:** What mission outcome is failing, how serious is the gap, and who can authorize the response?
+
+**Mission and strategic intent**
+
+1. What mission, business outcome, or strategic objective does this system support?
+2. What problem are we trying to solve?
+3. What opportunity are we trying to capture?
+4. What mission gaps or capability gaps exist today?
+5. What are the desired mission effects or business outcomes?
+6. Who owns the mission or strategic objective?
+7. What higher-level strategy does this system align with?
+
+**Success measures and capabilities**
+
+8. What would success look like at the enterprise or mission level?
+9. What are the key measures of effectiveness?
+10. What capabilities are required to achieve the mission?
+11. Which capabilities already exist, and which are missing?
+
+**Current state, future state, and transition**
+
+12. What is the future-state vision?
+13. What is the current-state architecture or operating model?
+14. What transition path moves us from current state to future state?
+
+**Alternatives, risk, and leadership decisions**
+
+15. What alternatives were considered?
+16. What strategic risks could prevent mission success?
+17. What external forces shape the strategy: market, policy, threat, regulation, technology?
+18. What assumptions are we making about the future environment?
+19. What decisions must leadership make?
+20. What happens if we do nothing?
+
+<a id="src-sv-supporting-model-and-diagram-classes"></a>
+#### Represent
+
+Map mission outcomes to measurable gaps and enabling capabilities; do not assume the organization needs a new product.
+
+**Relevant model families**
+
+- [Enterprise, mission, and strategic models](#src-sv-2-enterprise-mission-and-strategic-models)
+- [Capability models](#src-sv-5-capability-models)
+- [Project, program, and governance models](#src-sv-20-project-program-and-governance-models)
+
+<a id="src-sv-2-enterprise-mission-and-strategic-models"></a>
+##### Enterprise, mission, and strategic models
+
+These answer: **Why are we building or changing the system?**
+
+| Model / diagram                 | Purpose                                                         | Common notation / framework                                 |
+| ------------------------------- | --------------------------------------------------------------- | ----------------------------------------------------------- |
+| Mission model                   | Captures mission objectives, effects, outcomes, mission threads | UAF Strategic / Mission, DoDAF capability/operational views |
+| Business motivation model       | Goals, drivers, assessments, strategies, tactics                | BMM, ArchiMate, UAF Strategic                               |
+| Goal tree / objective hierarchy | Decomposes top-level objectives into measurable sub-objectives  | SysML requirements, KAOS, GSN-like structures               |
+| Capability map                  | Shows capabilities required by the enterprise or mission        | UAF Strategic, DoDAF CV, ArchiMate capability map           |
+| Capability decomposition        | Breaks capabilities into sub-capabilities                       | UAF, DoDAF CV-2                                             |
+| Capability-to-mission mapping   | Shows which capabilities support which missions or effects      | UAF Strategic / Operational                                 |
+| Roadmap / capability phasing    | Shows capability increments over time                           | UAF Project, DoDAF CV-3                                     |
+| Value stream map                | Shows value delivery flow across an enterprise                  | Lean, SAFe, ArchiMate                                       |
+| Outcome map / benefits map      | Links investments to outcomes and benefits                      | Benefits dependency network                                 |
+| Concept of operations summary   | Narrative plus diagrams describing intended use                 | CONOPS, OV-1/SOV-style diagrams                             |
+
+#### Evaluate
+
+Test whether the capability gap is real and sufficiently consequential to justify intervention.
+
+- **Start with:** [Mission/capability gap](#src-an-16-mission-needs-capability-and-gap-analysis); [Root cause](#src-an-19-root-cause-pareto-and-causal-analysis); [Trade-space and alternatives](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis).
+- **Extend the investigation when needed:** [Current-state process](#src-an-18-current-state-process-value-stream-and-bottleneck-analysis); [Feasibility](#src-an-23-feasibility-analysis); [Lifecycle cost](#src-an-25-cost-benefit-business-case-and-lifecycle-cost-analysis); [Risk and sensitivity](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis).
+
+#### Carry forward
+
+Mission gap statement, measures of effectiveness, decision owner, and rationale for considering change.
+
+**Typical outputs:** mission statement, operational problem, measures of effectiveness, capability gaps, future-state concept, transition roadmap.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Mission framing](#src-an-3-problem-opportunity-and-mission-analysis); [Concept exploration](#src-an-4-feasibility-and-concept-exploration).
+
+**Example in the service-system case:** A service center first establishes that long waits harm access to service before choosing additional staffing or automation.
+
+**Common mistake:** A preferred technology can be mistaken for a mission need.
+
+[Back to section index](#guide-view-index) · [Next: 3.2 →](#guide-view-1-2)
+
+---
+
+<a id="src-sv-12-stakeholder--context-view"></a>
+<a id="guide-view-1-2"></a>
+### 3.2 Stakeholder / Context View
+
+> **Core question:** Who and what surrounds the system?
+
+**When to use it.** Open this view when the system boundary, stakeholder set, external dependencies, or decision authority is unclear.
+
+#### Ask
+
+**Focus question:** Who uses, owns, operates, maintains, regulates, and depends on the system? What lies outside the boundary?
+
+**System boundary**
+
+1. What is the system of interest?
+2. Where is the system boundary?
+3. What is inside the system versus outside the system?
+
+**Stakeholders and responsibilities**
+
+4. Who are the stakeholders?
+5. Who are the users?
+6. Who are the operators?
+7. Who are the maintainers?
+8. Who are the owners, sponsors, regulators, and approvers?
+
+**External environment and dependencies**
+
+9. What external systems interact with this system?
+10. What organizations interact with this system?
+11. What physical, cyber, regulatory, and operational environments surround it?
+12. What external dependencies does the system have?
+13. What external constraints are imposed on the system?
+14. What assumptions are we making about external actors or systems?
+
+**Exchanges, concerns, and context changes**
+
+15. What interfaces cross the system boundary?
+16. What information, energy, material, money, or control flows cross the boundary?
+17. What stakeholder concerns must the architecture address?
+18. Which stakeholders have conflicting concerns?
+19. Which external entities are authoritative sources of data, commands, or policy?
+20. What context changes would break the architecture?
+
+<a id="src-sv-supporting-model-and-diagram-classes-1"></a>
+#### Represent
+
+Draw the boundary and exchanges with external actors; classify assumptions, responsibilities, and trust boundaries.
+
+**Relevant model families**
+
+- [Stakeholder, context, and environment models](#src-sv-3-stakeholder-context-and-environment-models)
+- [Operational architecture models](#src-sv-4-operational-architecture-models)
+- [Human, organizational, and personnel models](#src-sv-18-human-organizational-and-personnel-models)
+
+<a id="src-sv-3-stakeholder-context-and-environment-models"></a>
+##### Stakeholder, context, and environment models
+
+These answer: **What is the system of interest, what surrounds it, and who cares?**
+
+| Model / diagram               | Purpose                                                                   | Common notation                                      |
+| ----------------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------- |
+| System context diagram        | Shows system boundary and external actors/systems                         | SysML block/context diagram, C4 context, DFD context |
+| External systems diagram      | Shows neighboring systems and dependencies                                | UAF Resources, DoDAF SV/SvcV                         |
+| Stakeholder map               | Identifies stakeholders and relationships                                 | Rich picture, onion diagram                          |
+| Stakeholder concern matrix    | Maps stakeholders to concerns, decisions, and views                       | ISO 42010-style architecture description             |
+| Use environment model         | Captures physical, cyber, social, regulatory, and operational environment | SysML blocks, domain models                          |
+| Ecosystem map                 | Shows broader business, operational, or technical ecosystem               | Enterprise architecture, Wardley map                 |
+| Rich picture                  | Informal diagram of problem situation, actors, conflicts                  | Soft systems methodology                             |
+| Domain model                  | Key domain concepts and relationships                                     | UML class diagram, SysML block definition diagram    |
+| System boundary diagram       | Explicitly separates inside/outside responsibilities                      | Context diagram, interface control boundary          |
+| Assumption / constraint model | Captures environmental assumptions and imposed constraints                | Requirements model, decision log                     |
+
+#### Evaluate
+
+Challenge stakeholder coverage, ownership assumptions, external dependencies, and boundary changes.
+
+- **Start with:** [Stakeholder and boundary](#src-an-17-stakeholder-context-and-boundary-analysis); [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis).
+- **Extend the investigation when needed:** [Mission/capability gap](#src-an-16-mission-needs-capability-and-gap-analysis); [Human factors and staffing](#src-an-35-human-factors-workload-staffing-and-human-system-integration-analysis).
+
+#### Carry forward
+
+Agreed system-of-interest boundary, stakeholder concerns, external dependencies, and interface owners.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Mission framing](#src-an-3-problem-opportunity-and-mission-analysis); [ConOps](#src-an-5-stakeholder-needs-and-concept-of-operations); [Retirement](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer).
+
+**Example in the service-system case:** An external appointment service and facilities support remain outside the service-center boundary but influence reliability.
+
+**Common mistake:** An omitted external system or operator can invalidate the system model.
+
+[← Previous: 3.1](#guide-view-1-1) · [Back to section index](#guide-view-index) · [Next: 3.3 →](#guide-view-1-3)
+
+---
+
+<a id="src-sv-13-operational-view"></a>
+<a id="guide-view-1-3"></a>
+### 3.3 Operational View
+
+> **Core question:** How is the mission or work performed?
+
+**When to use it.** Open this view when you need to understand real work, user scenarios, operational tempo, normal and degraded procedures, or role handoffs.
+
+#### Ask
+
+**Focus question:** What work happens, who performs it, and in what order during normal, peak, and disrupted operation?
+
+**Activities, scenarios, and outcomes**
+
+1. Who performs the operational activities?
+2. What operational activities are performed?
+3. In what sequence are activities performed?
+4. What are the operational scenarios or mission threads?
+5. What triggers the operation?
+6. What are the expected operational outcomes?
+
+**Exchanges, decisions, and roles**
+
+7. What information is exchanged during the operation?
+8. What decisions are made by operators, users, or organizations?
+9. What roles participate in the operation?
+10. What organizations are involved?
+
+**Operating conditions and measures**
+
+11. What operational constraints exist?
+12. What rules of engagement, policies, or procedures apply?
+13. What are the normal operating conditions?
+14. What are the abnormal, degraded, emergency, or contingency operations?
+15. What operational tempo, workload, or throughput is expected?
+16. What operational measures of effectiveness apply?
+
+**Failures, handoffs, and workflow improvement**
+
+17. What are the failure points in the operation?
+18. Where are handoffs between people, systems, or organizations?
+19. Which operational activities are automated, manual, or mixed?
+20. Does the proposed system improve the operational workflow?
+
+<a id="src-sv-supporting-model-and-diagram-classes-2"></a>
+#### Represent
+
+Represent mission threads, workflows, actor handoffs, and scenarios before allocating to technology.
+
+**Relevant model families**
+
+- [Operational architecture models](#src-sv-4-operational-architecture-models)
+- [Behavioral and dynamic models](#src-sv-7-behavioral-and-dynamic-models)
+- [Human, organizational, and personnel models](#src-sv-18-human-organizational-and-personnel-models)
+- [Information and data architecture models](#src-sv-8-information-and-data-architecture-models)
+
+<a id="src-sv-4-operational-architecture-models"></a>
+##### Operational architecture models
+
+These answer: **How is work performed in the real world, independent of the solution design?**
+
+UAF and DoDAF distinguish operational perspectives from implementation/resource perspectives. UAF’s Operational viewpoint, for example, deals with operational performers and activities supporting capabilities. ([Mission Capabilities][SV-4])
+
+| Model / diagram                         | Purpose                                                     | Common notation / equivalent            |
+| --------------------------------------- | ----------------------------------------------------------- | --------------------------------------- |
+| Operational context diagram             | Operational actors, organizations, systems, and environment | DoDAF OV-1, UAF Operational             |
+| Operational node diagram                | Operational performers/nodes and relationships              | DoDAF OV-2                              |
+| Operational activity model              | Activities performed by operational actors                  | DoDAF OV-5, SysML activity              |
+| Operational activity decomposition      | Hierarchy of operational activities                         | Functional/activity tree                |
+| Operational workflow                    | End-to-end operational process                              | BPMN, activity diagram, IDEF0           |
+| Operational scenario                    | Story of a specific mission/use case                        | Sequence diagram, mission thread, OV-6c |
+| Mission thread                          | End-to-end operational sequence across performers           | UAF, DoDAF, sequence/activity           |
+| Use case diagram                        | User goals and system interactions                          | UML/SysML use case                      |
+| Operational event trace                 | Ordered events among operational entities                   | Sequence diagram, OV-6c                 |
+| Operational state model                 | Operational states, phases, and transitions                 | State machine, OV-6b                    |
+| Operational rules model                 | Business/mission rules constraining activities              | Decision table, DMN, rule catalog       |
+| Operational information exchange matrix | Who exchanges what information with whom                    | DoDAF OV-3, UAF information flows       |
+| Swimlane activity diagram               | Allocates activities to operational roles                   | BPMN, SysML activity partitions         |
+| Business process model                  | Operational/business process flow                           | BPMN, EPC, value stream                 |
+| Organization model                      | Organizational units, roles, command relationships          | Org chart, UAF Personnel/Operational    |
+| Role/responsibility matrix              | Responsibility assignment                                   | RACI, responsibility matrix             |
+| Human task model                        | Human actions, decisions, workload                          | Human factors task analysis             |
+| User journey map                        | User experience over time                                   | Service design / UX                     |
+
+<a id="src-sv-18-human-organizational-and-personnel-models"></a>
+##### Human, organizational, and personnel models
+
+These answer: **How do people, organizations, and responsibilities fit into the system?**
+
+| Model / diagram              | Purpose                                                 |
+| ---------------------------- | ------------------------------------------------------- |
+| Organization chart           | Formal organizational structure                         |
+| Role model                   | Roles, permissions, responsibilities                    |
+| RACI matrix                  | Responsible, accountable, consulted, informed           |
+| Personnel availability model | Staffing and shift coverage                             |
+| Skill matrix                 | Required and available competencies                     |
+| Human task analysis          | User tasks, steps, cognitive load                       |
+| Workload model               | Operator workload under scenarios                       |
+| Human reliability analysis   | Human error probabilities and contributors              |
+| HMI model                    | Operator displays, controls, interaction flows          |
+| Training model               | Training needs, qualification paths                     |
+| Crew/team interaction model  | Coordination among humans                               |
+| Procedure model              | Operational or maintenance procedures                   |
+| User journey map             | End-to-end human experience                             |
+| Service blueprint            | Frontstage/backstage interactions and support processes |
+
+#### Evaluate
+
+Assess workload, handoffs, operating constraints, and real user outcomes.
+
+- **Start with:** [Current-state process](#src-an-18-current-state-process-value-stream-and-bottleneck-analysis); [Demand forecasting](#src-an-20-demand-workload-and-forecasting-analysis); [Human factors and staffing](#src-an-35-human-factors-workload-staffing-and-human-system-integration-analysis).
+- **Extend the investigation when needed:** [Capacity and throughput](#src-an-21-capacity-throughput-utilization-and-constraint-analysis); [Queueing and waiting time](#src-an-22-queueing-and-waiting-time-analysis); [Functional allocation](#src-an-27-functional-analysis-and-allocation); [Simulation](#src-an-36-discrete-event-agent-based-system-dynamics-and-hybrid-simulation); [Operational validation](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis).
+
+#### Carry forward
+
+Concept of Operations, scenario set, activity responsibilities, peak workload, and operational success measures.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Mission framing](#src-an-3-problem-opportunity-and-mission-analysis); [ConOps](#src-an-5-stakeholder-needs-and-concept-of-operations); [Validation / transition](#src-an-13-system-validation-and-transition); [Operations](#src-an-14-operations-support-improvement-and-evolution).
+
+**Example in the service-system case:** Follow a customer from arrival to triage, service, completion, and exception handling.
+
+**Common mistake:** An operational workflow is not the same thing as a software component diagram.
+
+[← Previous: 3.2](#guide-view-1-2) · [Back to section index](#guide-view-index) · [Next: 3.4 →](#guide-view-1-4)
+
+---
+
+<a id="src-sv-14-capability-view"></a>
+<a id="guide-view-1-4"></a>
+### 3.4 Capability View
+
+> **Core question:** What abilities must the enterprise or system provide?
+
+**When to use it.** Open this view when leaders are asking what ability is missing or which investments enable operational outcomes.
+
+#### Ask
+
+**Focus question:** Which capabilities must exist, what is their present maturity, and which systems or people enable them?
+
+**Capability needs and priorities**
+
+1. What capabilities are required?
+2. What capability gaps exist?
+3. Which capabilities are mission-critical?
+4. Which capabilities are optional or future enhancements?
+
+**Decomposition, dependencies, and ownership**
+
+5. How are capabilities decomposed?
+6. Which capabilities depend on other capabilities?
+7. Which operational activities require each capability?
+8. Which systems or resources enable each capability?
+9. Which organizations own or deliver each capability?
+
+**Maturity and delivery increments**
+
+10. What capability level is required: basic, advanced, resilient, autonomous, scalable?
+11. What capability maturity exists today?
+12. What capability maturity is needed in the future?
+13. What capability increments will be delivered over time?
+14. Which capabilities are duplicated across the enterprise?
+15. Which capabilities are missing, weak, obsolete, or at risk?
+
+**Effectiveness, threats, and investment**
+
+16. What measures show whether a capability is effective?
+17. What threats or changes could degrade the capability?
+18. What investments are needed to improve the capability?
+19. What dependencies constrain capability delivery?
+20. How does this system contribute to enterprise capability?
+
+<a id="src-sv-supporting-model-and-diagram-classes-3"></a>
+#### Represent
+
+Build a capability map, dependency or gap map, and a sequence of capability increments.
+
+**Relevant model families**
+
+- [Capability models](#src-sv-5-capability-models)
+- [Enterprise, mission, and strategic models](#src-sv-2-enterprise-mission-and-strategic-models)
+- [Allocation, traceability, and consistency models](#src-sv-13-allocation-traceability-and-consistency-models)
+
+<a id="src-sv-5-capability-models"></a>
+##### Capability models
+
+These answer: **What abilities must the system or enterprise possess?**
+
+| Model / diagram                            | Purpose                                       | Common notation            |
+| ------------------------------------------ | --------------------------------------------- | -------------------------- |
+| Capability taxonomy                        | Hierarchical list of capabilities             | UAF Strategic, DoDAF CV-2  |
+| Capability map                             | Visual map of business/mission capabilities   | ArchiMate, UAF             |
+| Capability dependency model                | Shows dependencies among capabilities         | UAF, ArchiMate             |
+| Capability-to-operational-activity mapping | Connects capability to operations             | UAF/DoDAF matrices         |
+| Capability-to-system mapping               | Shows which systems enable which capabilities | UAF Resources, DoDAF CV/SV |
+| Capability gap analysis                    | Current vs needed capabilities                | Heat map, matrix           |
+| Capability increment roadmap               | Capability delivery over time                 | DoDAF CV-3, UAF Project    |
+| Capability maturity model                  | Capability levels and progression             | CMMI-like maturity models  |
+
+#### Evaluate
+
+Evaluate which capability gaps and dependencies deserve priority and investment.
+
+- **Start with:** [Mission/capability gap](#src-an-16-mission-needs-capability-and-gap-analysis); [Trade-space and alternatives](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis); [Performance budgets and margins](#src-an-30-performance-budgeting-margins-and-robustness-analysis).
+- **Extend the investigation when needed:** [Demand forecasting](#src-an-20-demand-workload-and-forecasting-analysis); [Functional allocation](#src-an-27-functional-analysis-and-allocation).
+
+#### Carry forward
+
+Prioritized capability gaps, capability-to-activity relationships, and investment increments.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Mission framing](#src-an-3-problem-opportunity-and-mission-analysis); [Concept exploration](#src-an-4-feasibility-and-concept-exploration); [ConOps](#src-an-5-stakeholder-needs-and-concept-of-operations).
+
+**Example in the service-system case:** “Serve peak arrivals promptly” is a capability; “deploy a kiosk” is only one possible implementation.
+
+**Common mistake:** Capabilities describe abilities, not necessarily components or departments.
+
+[← Previous: 3.3](#guide-view-1-3) · [Back to section index](#guide-view-index) · [Next: 3.5 →](#guide-view-1-5)
+
+---
+
+**View family — What the system does and how it is realized**
+
+Use these views to cross from operational activities into functional, behavioral, informational, service, structural, and interface definitions. They must remain mutually consistent.
+
+<a id="src-sv-15-functional--logical-view"></a>
+<a id="guide-view-1-5"></a>
+### 3.5 Functional / Logical View
+
+> **Core question:** What must the system do, independent of implementation?
+
+**When to use it.** Open this view when system responsibilities must be decomposed before assigning them to hardware, software, people, or services.
+
+#### Ask
+
+**Focus question:** What transformations and functions are necessary? How are they decomposed and connected?
+
+**Functions and decomposition**
+
+1. What functions must the system perform?
+2. What is the top-level system function?
+3. How are functions decomposed?
+
+**Inputs, outputs, controls, and resources**
+
+4. What inputs does each function consume?
+5. What outputs does each function produce?
+6. What controls or constraints govern each function?
+7. What resources or mechanisms enable each function?
+8. What functions transform information, energy, material, or signals?
+
+**Sequence, triggers, and requirements**
+
+9. Which functions are mandatory, optional, or conditional?
+10. Which functions happen sequentially?
+11. Which functions happen concurrently?
+12. Which functions are triggered by events?
+13. Which functions support which operational activities?
+14. Which requirements does each function satisfy?
+15. Which functions are safety-critical, security-critical, or mission-critical?
+
+**Allocation, interfaces, and completeness**
+
+16. Which functions are allocated to hardware, software, humans, services, or procedures?
+17. What functional dependencies exist?
+18. What functional interfaces exist?
+19. Are any functions missing, duplicated, or misplaced?
+20. Can the logical architecture support alternative physical implementations?
+
+<a id="src-sv-supporting-model-and-diagram-classes-4"></a>
+#### Represent
+
+Model functions, inputs, outputs, controls, dependencies, and proposed allocations without embedding unnecessary physical decisions.
+
+**Relevant model families**
+
+- [Functional architecture models](#src-sv-6-functional-architecture-models)
+- [Behavioral and dynamic models](#src-sv-7-behavioral-and-dynamic-models)
+- [Allocation, traceability, and consistency models](#src-sv-13-allocation-traceability-and-consistency-models)
+
+<a id="src-sv-6-functional-architecture-models"></a>
+##### Functional architecture models
+
+These answer: **What must the system do?**
+
+Functional architecture is often solution-independent or semi-logical: it decomposes required transformations and responsibilities before committing to physical implementation.
+
+| Model / diagram                        | Purpose                                                      | Common notation                               |
+| -------------------------------------- | ------------------------------------------------------------ | --------------------------------------------- |
+| Functional decomposition               | Breaks top-level functions into subfunctions                 | Function tree, FAST, SysML activity hierarchy |
+| Functional flow block diagram          | Sequences functions and alternatives                         | FFBD                                          |
+| Enhanced functional flow block diagram | Adds triggering, data, timing, control                       | EFFBD                                         |
+| IDEF0 model                            | Functions with inputs, controls, outputs, mechanisms         | IDEF0                                         |
+| Activity diagram                       | Functional behavior, flows, decisions, concurrency           | SysML/UML activity                            |
+| Data flow diagram                      | Functions/processes and data stores/flows                    | DFD                                           |
+| Function allocation matrix             | Allocates functions to components, roles, software, hardware | N², allocation table                          |
+| Functional interface diagram           | Interactions among functions                                 | N², activity/object flows                     |
+| Function-to-requirement trace          | Shows which functions satisfy which requirements             | Traceability matrix                           |
+| Function-to-state mapping              | Functions available in modes/states                          | Mode/function matrix                          |
+| Control flow model                     | Logic and decision flow among functions                      | Activity, flowchart, control block diagram    |
+| Signal flow diagram                    | Processing or control signal transformations                 | Signal flow graph, Simulink                   |
+| Logical architecture diagram           | Logical subsystems/functions before physical design          | SysML blocks, logical components              |
+| Functional chain / end-to-end thread   | Functions involved in a mission or feature                   | Activity/sequence hybrid                      |
+
+#### Evaluate
+
+Test functional completeness, allocation feasibility, and performance obligations.
+
+- **Start with:** [Functional allocation](#src-an-27-functional-analysis-and-allocation); [Requirements and traceability](#src-an-28-requirements-analysis-quality-allocation-and-traceability); [Performance budgets and margins](#src-an-30-performance-budgeting-margins-and-robustness-analysis).
+- **Extend the investigation when needed:** [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [Optimization](#src-an-37-optimization-allocation-scheduling-routing-and-network-analysis).
+
+#### Carry forward
+
+Functional decomposition, logical interfaces, and requirement-to-function relationships.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Concept exploration](#src-an-4-feasibility-and-concept-exploration); [Requirements definition](#src-an-6-system-requirements-definition); [Architecture](#src-an-7-architecture-and-high-level-design).
+
+**Example in the service-system case:** Separate “accept request,” “prioritize request,” and “provide service” before deciding which is manual or automated.
+
+**Common mistake:** A list of physical components does not substitute for a logical functional architecture.
+
+[← Previous: 3.4](#guide-view-1-4) · [Back to section index](#guide-view-index) · [Next: 3.6 →](#guide-view-1-6)
+
+---
+
+<a id="src-sv-16-behavioral--dynamic-view"></a>
+<a id="guide-view-1-6"></a>
+### 3.6 Behavioral / Dynamic View
+
+> **Core question:** How does the system behave over time?
+
+**When to use it.** Open this view when sequence, concurrency, state, timing, exception handling, or recovery behavior matters.
+
+#### Ask
+
+**Focus question:** What events cause state changes, and what happens when events arrive late, simultaneously, or not at all?
+
+**Events, states, and transitions**
+
+1. What events can occur?
+2. What states or modes can the system be in?
+3. What causes transitions between states?
+4. What behavior occurs in each state?
+5. What behavior occurs during transitions?
+
+**Scenarios and exception sequences**
+
+6. What are the normal behavior sequences?
+7. What are the abnormal or exception sequences?
+8. What happens when inputs arrive out of order?
+9. What happens when an expected event does not occur?
+
+**Timing and concurrency**
+
+10. What timing constraints apply?
+11. What concurrency exists?
+12. What synchronization is required?
+13. What race conditions or deadlocks are possible?
+
+**Lifecycle modes, faults, and stress**
+
+14. What are the startup, shutdown, reset, and recovery behaviors?
+15. What degraded modes exist?
+16. What emergency behaviors exist?
+17. How does the system respond to faults?
+18. How does the system respond to operator commands?
+19. How does the system behave under high load or stress?
+20. Is the behavior deterministic, probabilistic, adaptive, or emergent?
+
+<a id="src-sv-supporting-model-and-diagram-classes-5"></a>
+#### Represent
+
+Describe states, transitions, interactions, timing, and fault/recovery paths.
+
+**Relevant model families**
+
+- [Behavioral and dynamic models](#src-sv-7-behavioral-and-dynamic-models)
+- [Operational architecture models](#src-sv-4-operational-architecture-models)
+- [Verification, validation, and test models](#src-sv-14-verification-validation-and-test-models)
+
+<a id="src-sv-7-behavioral-and-dynamic-models"></a>
+##### Behavioral and dynamic models
+
+These answer: **How does the system behave over time?**
+
+| Model / diagram                 | Purpose                                           | Common notation                                        |
+| ------------------------------- | ------------------------------------------------- | ------------------------------------------------------ |
+| Sequence diagram                | Time-ordered messages among actors/components     | UML/SysML sequence                                     |
+| Communication diagram           | Interactions emphasizing links rather than time   | UML communication                                      |
+| State machine diagram           | States, events, transitions, guards, actions      | SysML/UML state machine                                |
+| State transition table          | Tabular state/event behavior                      | State table                                            |
+| Mode model                      | System modes and mode transitions                 | State machine, mode table                              |
+| Activity diagram                | Behavior flow, concurrency, decisions             | SysML/UML                                              |
+| Timing diagram                  | Value/state changes over time                     | UML timing diagram                                     |
+| Event trace diagram             | Events across entities                            | DoDAF OV-6c/SV-10c                                     |
+| Scenario model                  | Specific path through behavior                    | Use case scenario, sequence                            |
+| Interaction overview diagram    | High-level control among interactions             | UML                                                    |
+| Petri net                       | Concurrency, synchronization, resource contention | Petri net                                              |
+| Discrete event simulation model | Queueing, events, resource use                    | DES tools                                              |
+| System dynamics model           | Feedback loops, accumulations, delays             | Causal loop, stock-and-flow                            |
+| Agent-based model               | Autonomous agents and emergent behavior           | ABM                                                    |
+| Markov model                    | Probabilistic state transitions                   | Markov chain/MDP                                       |
+| Hybrid automaton                | Continuous plus discrete behavior                 | Formal methods/control                                 |
+| Executable architecture model   | Simulatable integrated structure/behavior         | SysML parametric/executable, Cameo, Rhapsody, Simulink |
+
+#### Evaluate
+
+Examine interactions, timing, exception paths, concurrency, and recovery behavior.
+
+- **Start with:** [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [FMEA/FMECA](#src-an-32-fmea-and-fmeca); [Simulation](#src-an-36-discrete-event-agent-based-system-dynamics-and-hybrid-simulation).
+- **Extend the investigation when needed:** [Functional allocation](#src-an-27-functional-analysis-and-allocation); [Fault-tree and safety](#src-an-33-fault-tree-event-tree-hazard-and-safety-control-analysis); [Security and resilience](#src-an-34-security-threat-vulnerability-and-resilience-analysis).
+
+#### Carry forward
+
+State and sequence models, timing constraints, degraded modes, and testable behavior rules.
+
+#### Apply
+
+**V lifecycle touchpoints:** [ConOps](#src-an-5-stakeholder-needs-and-concept-of-operations); [Architecture](#src-an-7-architecture-and-high-level-design); [Detailed design](#src-an-8-subsystem-and-detailed-design); [Component verification](#src-an-10-unit-and-component-verification); [Integration](#src-an-11-integration-and-integration-verification).
+
+**Example in the service-system case:** A request moves through received → queued → assigned → completed; a lost connection invokes recovery.
+
+**Common mistake:** A functional hierarchy shows what happens, but does not necessarily show when or in what state.
+
+[← Previous: 3.5](#guide-view-1-5) · [Back to section index](#guide-view-index) · [Next: 3.7 →](#guide-view-1-7)
+
+---
+
+<a id="src-sv-17-information--data-view"></a>
+<a id="guide-view-1-7"></a>
+### 3.7 Information / Data View
+
+> **Core question:** What information exists, flows, changes, and is governed?
+
+**When to use it.** Open this view when information semantics, quality, exchange, retention, ownership, or authoritative sources influence the system.
+
+#### Ask
+
+**Focus question:** What data exists, who owns it, how is it transformed, and what happens when it is missing or inconsistent?
+
+**Information and data entities**
+
+1. What data or information does the system use?
+2. What data does the system create?
+3. What data does the system store?
+4. What data does the system exchange?
+5. What are the key information entities?
+
+**Authority, ownership, access, and quality**
+
+6. What is the authoritative source for each data element?
+7. Who owns the data?
+8. Who can create, read, update, or delete the data?
+9. What data quality requirements apply?
+10. What data formats, schemas, or standards apply?
+11. What metadata is required?
+
+**Sensitivity, retention, and lineage**
+
+12. What data is sensitive, classified, regulated, or private?
+13. What data retention rules apply?
+14. What data lineage must be tracked?
+
+**Transformations, exchanges, and decision support**
+
+15. What transformations are applied to data?
+16. What information is exchanged between operational nodes or system components?
+17. What data is needed for decisions?
+18. What happens if data is missing, late, corrupted, stale, or inconsistent?
+19. What semantic definitions must be shared across stakeholders?
+20. Does the data model support the required operations and analytics?
+
+<a id="src-sv-supporting-model-and-diagram-classes-6"></a>
+#### Represent
+
+Model information entities, schemas, flows, lineage, and responsibilities.
+
+**Relevant model families**
+
+- [Information and data architecture models](#src-sv-8-information-and-data-architecture-models)
+- [Interface and integration models](#src-sv-11-interface-and-integration-models)
+- [Software architecture models](#src-sv-17-software-architecture-models)
+
+<a id="src-sv-8-information-and-data-architecture-models"></a>
+##### Information and data architecture models
+
+These answer: **What information exists, where it flows, and how it is structured?**
+
+| Model / diagram                           | Purpose                                            | Common notation                 |
+| ----------------------------------------- | -------------------------------------------------- | ------------------------------- |
+| Conceptual data model                     | Business/domain information concepts               | ERD, UML class, SysML blocks    |
+| Logical data model                        | Entities, attributes, relationships, normalization | ERD, class diagram              |
+| Physical data model                       | Database tables, indexes, schemas                  | ERD, SQL schema                 |
+| Information exchange model                | Information exchanged between nodes/systems        | DoDAF OV-3, SV-6, UAF exchanges |
+| Data flow diagram                         | Data movement through processes/stores             | DFD                             |
+| Data lineage diagram                      | Origin, transformation, and consumption of data    | Data governance tools           |
+| CRUD matrix                               | Create/read/update/delete responsibilities         | Matrix                          |
+| Information lifecycle model               | Creation, use, retention, archival, deletion       | Data governance                 |
+| Message schema model                      | Message structure and constraints                  | JSON Schema, XML Schema, ASN.1  |
+| Ontology / semantic model                 | Formal vocabulary and relationships                | OWL/RDF, knowledge graph        |
+| Taxonomy                                  | Classification hierarchy                           | Tree/hierarchy                  |
+| Data dictionary                           | Definitions of data elements                       | Tabular model                   |
+| Data ownership model                      | Data stewards, owners, authoritative sources       | Matrix                          |
+| Data quality model                        | Accuracy, completeness, timeliness, quality rules  | Rules and metrics               |
+| Information security classification model | Sensitivity, releasability, handling rules         | Security architecture           |
+
+#### Evaluate
+
+Test data consistency, ownership, integration, and protection obligations.
+
+- **Start with:** [Stakeholder and boundary](#src-an-17-stakeholder-context-and-boundary-analysis); [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [Security and resilience](#src-an-34-security-threat-vulnerability-and-resilience-analysis).
+- **Extend the investigation when needed:** [Demand forecasting](#src-an-20-demand-workload-and-forecasting-analysis); [Requirements and traceability](#src-an-28-requirements-analysis-quality-allocation-and-traceability).
+
+#### Carry forward
+
+Data definitions, authoritative sources, information exchange needs, and integrity/security constraints.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Architecture](#src-an-7-architecture-and-high-level-design); [Integration](#src-an-11-integration-and-integration-verification).
+
+**Example in the service-system case:** The appointment record and service-completion record need a consistent identity and source of truth.
+
+**Common mistake:** An information exchange is not fully specified by naming the sending and receiving applications.
+
+[← Previous: 3.6](#guide-view-1-6) · [Back to section index](#guide-view-index) · [Next: 3.8 →](#guide-view-1-8)
+
+---
+
+<a id="src-sv-18-service-view"></a>
+<a id="guide-view-1-8"></a>
+### 3.8 Service View
+
+> **Core question:** What services are provided and consumed?
+
+**When to use it.** Open this view when the system exposes or consumes services, contracts, APIs, or service-level commitments.
+
+#### Ask
+
+**Focus question:** Which providers and consumers exist? What contracts, dependencies, latency, and failure behavior apply?
+
+**Services and participants**
+
+1. What services does the system provide?
+2. What services does the system consume?
+3. Who are the service providers?
+4. Who are the service consumers?
+
+**Contracts, exchanges, and performance**
+
+5. What service contracts exist?
+6. What operations does each service expose?
+7. What messages, events, or APIs are exchanged?
+8. What service-level objectives apply?
+9. What availability, latency, throughput, or reliability is required?
+
+**Security, dependencies, and sourcing**
+
+10. What authentication and authorization are required?
+11. What service dependencies exist?
+12. What happens if a service is unavailable?
+13. What services are reused from elsewhere?
+14. What services are newly developed?
+15. What services are external or third-party?
+
+**Orchestration, governance, and alignment**
+
+16. What orchestration or choreography is required?
+17. What versioning strategy applies to services?
+18. How are services discovered, monitored, and governed?
+19. Which capabilities or operational activities does each service support?
+20. Are service boundaries aligned with ownership, data, and operational needs?
+
+<a id="src-sv-supporting-model-and-diagram-classes-7"></a>
+#### Represent
+
+Define services, operations, messages, orchestration, and service contracts.
+
+**Relevant model families**
+
+- [Service architecture models](#src-sv-9-service-architecture-models)
+- [Interface and integration models](#src-sv-11-interface-and-integration-models)
+- [Software architecture models](#src-sv-17-software-architecture-models)
+
+<a id="src-sv-9-service-architecture-models"></a>
+##### Service architecture models
+
+These answer: **What services are provided, consumed, orchestrated, and governed?**
+
+| Model / diagram             | Purpose                                             | Common notation                       |
+| --------------------------- | --------------------------------------------------- | ------------------------------------- |
+| Service context diagram     | Service providers, consumers, external dependencies | UAF Services, SOA                     |
+| Service taxonomy            | Catalog of services                                 | Service catalog                       |
+| Service interface diagram   | Operations, endpoints, messages, contracts          | UML/SysML interfaces, OpenAPI         |
+| Service dependency diagram  | Dependencies among services                         | C4 container/component, service graph |
+| Service orchestration model | Centralized workflow of service calls               | BPMN, sequence                        |
+| Service choreography model  | Peer-to-peer event/message interactions             | BPMN choreography, sequence           |
+| API model                   | REST/gRPC/event APIs and schemas                    | OpenAPI, AsyncAPI, protobuf           |
+| Event model                 | Published/subscribed events and topics              | Event storming, AsyncAPI              |
+| Service-level model         | SLAs, SLOs, SLIs                                    | Reliability engineering               |
+| Service deployment model    | Where services run                                  | Kubernetes, cloud architecture        |
+| Service ownership model     | Teams owning services                               | Team topology, RACI                   |
+| Service portfolio roadmap   | Lifecycle of services                               | UAF Project / EA                      |
+
+<a id="src-sv-17-software-architecture-models"></a>
+##### Software architecture models
+
+These answer: **How is the software organized, deployed, and evolved?**
+
+| Model / diagram                   | Purpose                                        | Common notation      |
+| --------------------------------- | ---------------------------------------------- | -------------------- |
+| C4 context diagram                | Software system in its environment             | C4                   |
+| C4 container diagram              | Applications, services, databases, runtimes    | C4                   |
+| C4 component diagram              | Internal components of a container             | C4/UML               |
+| C4 code diagram                   | Classes/modules when useful                    | UML/class            |
+| UML class diagram                 | Types, attributes, operations, relationships   | UML                  |
+| UML component diagram             | Software components and dependencies           | UML                  |
+| UML package diagram               | Namespace/module organization                  | UML                  |
+| Deployment diagram                | Software artifacts on nodes                    | UML                  |
+| Sequence diagram                  | Runtime interactions                           | UML/SysML            |
+| State diagram                     | Stateful software behavior                     | UML                  |
+| Entity relationship diagram       | Data persistence structure                     | ERD                  |
+| API diagram                       | Endpoints and API dependencies                 | OpenAPI, AsyncAPI    |
+| Event-driven architecture diagram | Producers, topics, consumers                   | Kafka/event diagrams |
+| Microservice dependency graph     | Runtime/service dependencies                   | Service graph        |
+| Layered architecture diagram      | Presentation/domain/data/infrastructure layers | Layer diagram        |
+| Hexagonal architecture diagram    | Ports/adapters                                 | Ports-and-adapters   |
+| Clean architecture diagram        | Dependency direction and layers                | Concentric/layered   |
+| Domain-driven design context map  | Bounded contexts and relationships             | DDD                  |
+| Build/deployment pipeline diagram | CI/CD flow                                     | DevOps               |
+| Observability model               | Logs, metrics, traces, alerts                  | SRE diagrams         |
+
+#### Evaluate
+
+Check service responsibilities, contract reliability, capacity, and security.
+
+- **Start with:** [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [Reliability/availability/maintainability](#src-an-31-reliability-availability-maintainability-and-supportability-analysis); [Security and resilience](#src-an-34-security-threat-vulnerability-and-resilience-analysis).
+- **Extend the investigation when needed:** [Demand forecasting](#src-an-20-demand-workload-and-forecasting-analysis); [Capacity and throughput](#src-an-21-capacity-throughput-utilization-and-constraint-analysis).
+
+#### Carry forward
+
+Service catalogue, consumer/provider dependencies, error behavior, and service-level expectations.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Architecture](#src-an-7-architecture-and-high-level-design).
+
+**Example in the service-system case:** A notification service may be external even though it participates in a user-facing workflow.
+
+**Common mistake:** A service boundary is not automatically identical to a team boundary or deployment container.
+
+[← Previous: 3.7](#guide-view-1-7) · [Back to section index](#guide-view-index) · [Next: 3.9 →](#guide-view-1-9)
+
+---
+
+<a id="src-sv-19-physical--structural-view"></a>
+<a id="guide-view-1-9"></a>
+### 3.9 Physical / Structural View
+
+> **Core question:** What is the system made of?
+
+**When to use it.** Open this view when you must decide what elements are built, purchased, installed, configured, or maintained.
+
+#### Ask
+
+**Focus question:** What is the product or resource breakdown, and which connections and constraints affect realizability?
+
+**Elements and composition**
+
+1. What are the major system elements?
+2. How is the system decomposed into subsystems, components, parts, or assemblies?
+3. What hardware exists?
+4. What software exists?
+5. What human elements, facilities, tools, or support equipment exist?
+
+**Connections, breakdown, and critical elements**
+
+6. What physical connections exist between elements?
+7. What logical connections exist between elements?
+8. What ports, connectors, buses, networks, or physical interfaces exist?
+9. What is the product breakdown structure?
+10. What are the critical components?
+
+**Sourcing, replacement, and physical constraints**
+
+11. What components are reused, acquired, modified, or newly developed?
+12. What components are replaceable, upgradeable, or configurable?
+13. What mass, volume, power, thermal, and environmental constraints apply?
+14. What redundancy or fault tolerance is built into the structure?
+15. What physical layout constraints exist?
+
+**Dependencies, allocations, and feasibility**
+
+16. What component dependencies exist?
+17. Which components perform which functions?
+18. Which requirements are allocated to which components?
+19. What variants or configurations exist?
+20. Is the structure feasible to build, integrate, test, maintain, and sustain?
+
+<a id="src-sv-supporting-model-and-diagram-classes-8"></a>
+#### Represent
+
+Represent assemblies, components, physical or logical connectors, resource budgets, and configurations.
+
+**Relevant model families**
+
+- [Physical, structural, and resource architecture models](#src-sv-10-physical-structural-and-resource-architecture-models)
+- [Software architecture models](#src-sv-17-software-architecture-models)
+- [Deployment, operations, sustainment, and lifecycle models](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models)
+
+<a id="src-sv-10-physical-structural-and-resource-architecture-models"></a>
+##### Physical, structural, and resource architecture models
+
+These answer: **What is the system made of?**
+
+SysML structure is commonly represented using block definition and internal block diagrams. SysML v2 is described by OMG as improving precision, expressiveness, usability, interoperability, and extensibility over SysML v1. ([OMG][SV-5])
+
+| Model / diagram                    | Purpose                                                  | Common notation               |
+| ---------------------------------- | -------------------------------------------------------- | ----------------------------- |
+| Product breakdown structure        | Hierarchical decomposition of product/system elements    | PBS                           |
+| System breakdown structure         | System/subsystem/component hierarchy                     | SBS, SysML BDD                |
+| Block definition diagram           | Types, parts, properties, associations                   | SysML BDD                     |
+| Internal block diagram             | Internal composition, ports, connectors, flows           | SysML IBD                     |
+| Component diagram                  | Software or logical components and dependencies          | UML component, C4 component   |
+| Deployment diagram                 | Nodes, devices, execution environments, artifacts        | UML deployment                |
+| Network topology diagram           | Nodes, links, routing, zones                             | Network architecture          |
+| Mechanical layout                  | Physical arrangement, geometry, packaging                | CAD, layout drawings          |
+| Electrical architecture            | Power, signals, buses, grounding                         | Schematics, wiring diagrams   |
+| Wiring/interconnect diagram        | Harnesses, connectors, pinouts                           | Electrical CAD, ICD           |
+| Piping and instrumentation diagram | Process equipment, sensors, control loops                | P&ID                          |
+| Bill of materials model            | Parts, assemblies, quantities                            | PLM/BOM                       |
+| Mass properties model              | Weight, center of gravity, inertia                       | CAD/analysis                  |
+| Thermal architecture               | Heat sources, sinks, thermal paths                       | Thermal network               |
+| Power architecture                 | Sources, loads, distribution, budgets                    | Power tree, load analysis     |
+| Communications architecture        | Radios, links, protocols, bandwidth                      | Link diagrams, network models |
+| Hardware/software allocation       | Maps software to processors/devices                      | Deployment/allocation matrix  |
+| Physical interface model           | Mechanical, electrical, thermal, fluid, human interfaces | ICD, interface diagrams       |
+| Facilities/site layout             | Buildings, rooms, racks, installation environment        | Site plan, rack elevation     |
+| Logistics/support equipment model  | Support systems, spares, tools                           | Supportability model          |
+
+#### Evaluate
+
+Evaluate physical feasibility, allocation choices, resource margins, and supportability.
+
+- **Start with:** [Functional allocation](#src-an-27-functional-analysis-and-allocation); [Performance budgets and margins](#src-an-30-performance-budgeting-margins-and-robustness-analysis); [Reliability/availability/maintainability](#src-an-31-reliability-availability-maintainability-and-supportability-analysis).
+- **Extend the investigation when needed:** [Trade-space and alternatives](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis); [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [FMEA/FMECA](#src-an-32-fmea-and-fmeca); [Fault-tree and safety](#src-an-33-fault-tree-event-tree-hazard-and-safety-control-analysis).
+
+#### Carry forward
+
+Element breakdown, component-to-function allocations, and physical resource constraints.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Concept exploration](#src-an-4-feasibility-and-concept-exploration); [Architecture](#src-an-7-architecture-and-high-level-design); [Detailed design](#src-an-8-subsystem-and-detailed-design); [Implementation](#src-an-9-implementation-build-procure-and-configure); [Integration](#src-an-11-integration-and-integration-verification).
+
+**Example in the service-system case:** Staffed positions, terminals, network connectivity, and a request-processing service are distinct system elements.
+
+**Common mistake:** A physically feasible decomposition can still fail operational or functional needs.
+
+[← Previous: 3.8](#guide-view-1-8) · [Back to section index](#guide-view-index) · [Next: 3.10 →](#guide-view-1-10)
+
+---
+
+<a id="src-sv-110-interface-view"></a>
+<a id="guide-view-1-10"></a>
+### 3.10 Interface View
+
+> **Core question:** How do system elements interact across boundaries?
+
+**When to use it.** Open this view when ownership, contracts, flow compatibility, or timing across system boundaries is a significant risk.
+
+#### Ask
+
+**Focus question:** Who exchanges what with whom? Under which schema, timing, protocol, and failure conditions?
+
+**Interface scope and ownership**
+
+1. What interfaces exist?
+2. Which interfaces cross the system boundary?
+3. Which interfaces are internal?
+4. Who owns each interface?
+
+**Connected elements and interface specifications**
+
+5. What elements are connected by each interface?
+6. What information, energy, force, material, signal, or control passes through each interface?
+7. What are the interface protocols, formats, and standards?
+8. What timing, latency, frequency, or synchronization constraints apply?
+9. What physical connector, pinout, or mechanical interface is required?
+10. What electrical characteristics apply?
+11. What API or message schema applies?
+
+**Errors, security, and dependencies**
+
+12. What error handling is required?
+13. What security controls apply at the interface?
+14. What happens if the interface fails?
+15. What interface assumptions are being made?
+16. What interface dependencies affect integration order?
+
+**Risk, documentation, and governance**
+
+17. Which interfaces are most volatile or risky?
+18. Are all interfaces documented in an ICD or equivalent?
+19. Are interface changes governed?
+20. Have both sides of every interface agreed to the contract?
+
+<a id="src-sv-supporting-model-and-diagram-classes-9"></a>
+#### Represent
+
+Document ports, connectors, interface control definitions, and integration dependencies.
+
+**Relevant model families**
+
+- [Interface and integration models](#src-sv-11-interface-and-integration-models)
+- [Information and data architecture models](#src-sv-8-information-and-data-architecture-models)
+- [Service architecture models](#src-sv-9-service-architecture-models)
+
+<a id="src-sv-11-interface-and-integration-models"></a>
+##### Interface and integration models
+
+These answer: **How do elements connect and interact?**
+
+| Model / diagram                  | Purpose                                          | Common notation                 |
+| -------------------------------- | ------------------------------------------------ | ------------------------------- |
+| Interface context diagram        | All external interfaces of system of interest    | Context + interface annotations |
+| Interface control document/model | Authoritative interface specification            | ICD                             |
+| N² diagram                       | Pairwise interactions among functions/components | N-squared                       |
+| Interface matrix                 | Interfaces by source/target/type                 | Matrix                          |
+| Port and connector diagram       | Ports, flows, connectors, item flows             | SysML IBD                       |
+| API contract                     | Operations, inputs, outputs, errors              | OpenAPI, gRPC, WSDL             |
+| Message sequence diagram         | Message timing and ordering                      | Sequence diagram                |
+| Protocol stack diagram           | Layered communication protocols                  | OSI-like stack                  |
+| Signal list / pinout model       | Electrical signals, pins, connectors             | Wiring tables                   |
+| Data exchange specification      | Exchanged data elements and formats              | XSD, JSON Schema, ASN.1         |
+| Mechanical interface drawing     | Mating dimensions, tolerances, loads             | CAD/drawing                     |
+| Human-machine interface flow     | Screens, controls, operator interactions         | Wireframes, UX flow             |
+| Integration dependency graph     | Build/integration order and dependencies         | Dependency graph                |
+| Interface risk matrix            | Volatility, ownership, criticality of interfaces | Matrix                          |
+
+#### Evaluate
+
+Examine interface compatibility, contract completeness, failure behavior, and integration risk.
+
+- **Start with:** [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [FMEA/FMECA](#src-an-32-fmea-and-fmeca); [Verification coverage and evidence closure](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis).
+- **Extend the investigation when needed:** [Performance budgets and margins](#src-an-30-performance-budgeting-margins-and-robustness-analysis); [Security and resilience](#src-an-34-security-threat-vulnerability-and-resilience-analysis).
+
+#### Carry forward
+
+Interface baseline, ICDs or equivalent contracts, and prioritized integration risks.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Requirements definition](#src-an-6-system-requirements-definition); [Architecture](#src-an-7-architecture-and-high-level-design); [Detailed design](#src-an-8-subsystem-and-detailed-design); [Integration](#src-an-11-integration-and-integration-verification).
+
+**Example in the service-system case:** The kiosk-to-queue interface must agree on request IDs, retry behavior, and stale updates.
+
+**Common mistake:** Two elements can each pass unit tests while their shared interface still fails.
+
+[← Previous: 3.9](#guide-view-1-9) · [Back to section index](#guide-view-index) · [Next: 3.11 →](#guide-view-1-11)
+
+---
+
+**View family — Obligations, claims, and engineering evidence**
+
+Use these views to connect needs to implementation, justify quantitative choices, identify assurance concerns, and establish objective evidence. They are relevant during definition and testing—not only at the end.
+
+<a id="src-sv-111-allocation--traceability-view"></a>
+<a id="guide-view-1-11"></a>
+### 3.11 Allocation / Traceability View
+
+> **Core question:** How do requirements, functions, behaviors, components, tests, and risks connect?
+
+**When to use it.** Open this view when you must establish completeness, consistency, accountability, or change impact across engineering artifacts.
+
+#### Ask
+
+**Focus question:** Which need produced this requirement? Which function, component, test, risk, and decision connect to it?
+
+**Trace links from needs to implementation**
+
+1. Which requirements trace to which stakeholder needs?
+2. Which requirements trace to which capabilities?
+3. Which functions satisfy which requirements?
+4. Which components perform which functions?
+5. Which behaviors realize which functions?
+6. Which interfaces support which functions or behaviors?
+
+**Evidence, risk, and assurance links**
+
+7. Which tests verify which requirements?
+8. Which analyses validate which performance claims?
+9. Which risks affect which requirements or components?
+10. Which hazards are controlled by which design features?
+11. Which security threats are mitigated by which controls?
+
+**Coverage and orphan checks**
+
+12. Are there requirements with no allocated function or component?
+13. Are there components with no allocated requirement?
+14. Are there functions with no operational justification?
+15. Are there tests with no requirement?
+16. Are there requirements with no verification method?
+
+**Allocation, change impact, and end-to-end traceability**
+
+17. Are allocations one-to-one, one-to-many, or many-to-many?
+18. Are trace links current after design changes?
+19. What is the impact of changing this requirement, function, interface, or component?
+20. Can we demonstrate end-to-end traceability from mission need to verified solution?
+
+<a id="src-sv-supporting-model-and-diagram-classes-10"></a>
+#### Represent
+
+Build typed requirement/function/element/test relationships and maintain bidirectional links.
+
+**Relevant model families**
+
+- [Allocation, traceability, and consistency models](#src-sv-13-allocation-traceability-and-consistency-models)
+- [Requirements and specification models](#src-sv-12-requirements-and-specification-models)
+- [Verification, validation, and test models](#src-sv-14-verification-validation-and-test-models)
+
+<a id="src-sv-13-allocation-traceability-and-consistency-models"></a>
+##### Allocation, traceability, and consistency models
+
+These answer: **How do the views connect?**
+
+| Model / diagram                     | Purpose                                                                   |
+| ----------------------------------- | ------------------------------------------------------------------------- |
+| Requirement-to-function allocation  | Shows what functions satisfy requirements                                 |
+| Function-to-component allocation    | Shows which components perform which functions                            |
+| Function-to-interface allocation    | Shows which interfaces support each function                              |
+| Behavior-to-structure allocation    | Maps activities/states/interactions to blocks/components                  |
+| Logical-to-physical allocation      | Maps logical architecture to physical implementation                      |
+| Operational-to-functional mapping   | Maps operational activities to system functions                           |
+| Capability-to-system mapping        | Maps capabilities to enabling systems/resources                           |
+| Requirement-to-verification mapping | Ensures every requirement is verified                                     |
+| Risk-to-requirement mapping         | Links risks and mitigations to requirements/design                        |
+| Hazard-to-control mapping           | Links hazards to safety controls                                          |
+| Decision-to-architecture mapping    | Links architecture decisions to affected elements                         |
+| Variant/configuration mapping       | Shows which elements appear in which product variants                     |
+| Traceability matrix                 | Tabular cross-reference among model elements                              |
+| Dependency graph                    | Network of dependencies among requirements, components, tests, interfaces |
+
+This is the “glue” of MBSE. Without allocation and traceability, the views become disconnected pictures.
+
+#### Evaluate
+
+Check completeness of requirement-to-design-to-evidence relationships and change impacts.
+
+- **Start with:** [Requirements and traceability](#src-an-28-requirements-analysis-quality-allocation-and-traceability); [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [Verification coverage and evidence closure](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis).
+- **Extend the investigation when needed:** [Functional allocation](#src-an-27-functional-analysis-and-allocation).
+
+#### Carry forward
+
+Traceability matrix, gap and orphan checks, and impact analysis for changes.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Requirements definition](#src-an-6-system-requirements-definition); [Architecture](#src-an-7-architecture-and-high-level-design); [Implementation](#src-an-9-implementation-build-procure-and-configure); [Retirement](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer).
+
+**Example in the service-system case:** A waiting-time requirement links to the service function, assigned positions, capacity analysis, and verification test.
+
+**Common mistake:** A list of links without defined relation types can appear complete while hiding inconsistencies.
+
+[← Previous: 3.10](#guide-view-1-10) · [Back to section index](#guide-view-index) · [Next: 3.12 →](#guide-view-1-12)
+
+---
+
+<a id="src-sv-112-requirements--needs-view"></a>
+<a id="guide-view-1-12"></a>
+### 3.12 Requirements / Needs View
+
+> **Core question:** What must the system satisfy?
+
+**When to use it.** Open this view when needs must be converted into specific, necessary, feasible, and verifiable obligations.
+
+#### Ask
+
+**Focus question:** What shall the system do and under what conditions, within what threshold or tolerance?
+
+**Needs and requirement types**
+
+1. What stakeholder needs have been identified?
+2. Are the needs clear and agreed upon?
+3. What are the system requirements?
+4. What are the functional requirements?
+5. What are the performance requirements?
+6. What are the interface requirements?
+7. What are the safety, security, reliability, maintainability, and usability requirements?
+8. What constraints are imposed by regulation, policy, environment, or standards?
+
+**Requirement quality and prioritization**
+
+9. Are requirements necessary?
+10. Are requirements unambiguous?
+11. Are requirements feasible?
+12. Are requirements verifiable?
+13. Are requirements atomic and properly scoped?
+14. Are requirements prioritized?
+
+**Assumptions, conflicts, derivation, and allocation**
+
+15. What assumptions underlie the requirements?
+16. Which requirements conflict with each other?
+17. Which requirements are derived from architecture or analysis?
+18. Which requirements are allocated to subsystems?
+
+**Acceptance and change**
+
+19. What acceptance criteria apply?
+20. What changes would invalidate or alter these requirements?
+
+<a id="src-sv-supporting-model-and-diagram-classes-11"></a>
+#### Represent
+
+Represent requirements hierarchy, performance and quality scenarios, allocations, and acceptance criteria.
+
+**Relevant model families**
+
+- [Requirements and specification models](#src-sv-12-requirements-and-specification-models)
+- [Stakeholder, context, and environment models](#src-sv-3-stakeholder-context-and-environment-models)
+- [Allocation, traceability, and consistency models](#src-sv-13-allocation-traceability-and-consistency-models)
+
+<a id="src-sv-12-requirements-and-specification-models"></a>
+##### Requirements and specification models
+
+These answer: **What must be true for the system to be acceptable?**
+
+| Model / diagram                | Purpose                                             | Common notation                  |
+| ------------------------------ | --------------------------------------------------- | -------------------------------- |
+| Requirements hierarchy         | Parent/child decomposition of requirements          | SysML requirement diagram, DOORS |
+| Requirement diagram            | Requirements and relationships                      | SysML requirement diagram        |
+| Stakeholder needs model        | Needs, expectations, problem statements             | Needs hierarchy                  |
+| Use case model                 | Functional goals and actors                         | UML/SysML use case               |
+| Quality attribute scenario     | Stimulus, environment, response, measure            | SEI-style QAS                    |
+| Constraint model               | Physical, regulatory, interface, design constraints | Requirements model               |
+| Measures model                 | MOEs, MOPs, TPMs, KPIs                              | Metrics tree                     |
+| Requirement-to-function trace  | Requirements satisfied by functions                 | Trace matrix                     |
+| Requirement-to-component trace | Requirements allocated to physical/logical elements | Trace matrix                     |
+| Requirement-to-test trace      | Verification coverage                               | VCRM/RTM                         |
+| Requirements dependency graph  | Derive/refine/satisfy/verify relationships          | SysML                            |
+| Requirements conflict matrix   | Identifies competing requirements                   | Trade/conflict matrix            |
+| Acceptance criteria model      | Conditions for acceptance                           | Testable criteria                |
+| Regulatory compliance matrix   | Requirements mapped to standards/regulations        | Compliance matrix                |
+
+#### Evaluate
+
+Challenge requirement necessity, measurability, feasibility, and verification readiness.
+
+- **Start with:** [Requirements and traceability](#src-an-28-requirements-analysis-quality-allocation-and-traceability); [Performance budgets and margins](#src-an-30-performance-budgeting-margins-and-robustness-analysis); [Verification coverage and evidence closure](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis).
+- **Extend the investigation when needed:** [Mission/capability gap](#src-an-16-mission-needs-capability-and-gap-analysis).
+
+#### Carry forward
+
+Baselined requirements, measurable thresholds, constraints, and verification intentions.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Requirements definition](#src-an-6-system-requirements-definition); [Detailed design](#src-an-8-subsystem-and-detailed-design); [System verification](#src-an-12-system-verification).
+
+**Example in the service-system case:** “At least 95% of requests begin service within 10 minutes during defined peak conditions” is measurable.
+
+**Common mistake:** “Fast and user-friendly” is not a verifiable system requirement without conditions and measures.
+
+[← Previous: 3.11](#guide-view-1-11) · [Back to section index](#guide-view-index) · [Next: 3.13 →](#guide-view-1-13)
+
+---
+
+<a id="src-sv-113-verification-validation-and-test-view"></a>
+<a id="guide-view-1-13"></a>
+### 3.13 Verification, Validation, and Test View
+
+> **Core question:** How will we prove the system is correct and useful?
+
+**When to use it.** Open this view when you must plan, conduct, or review verification/validation and decide whether evidence is sufficient.
+
+#### Ask
+
+**Focus question:** How will every requirement be demonstrated, and how will intended stakeholder outcomes be evaluated?
+
+**Verification methods and acceptance evidence**
+
+1. How will each requirement be verified?
+2. Will verification use inspection, analysis, demonstration, or test?
+3. What test cases are needed?
+4. What validation scenarios are needed?
+5. What evidence is required for acceptance?
+
+**Test environments, instrumentation, and criteria**
+
+6. What test environments are required?
+7. What simulators, emulators, test benches, or prototypes are required?
+8. What instrumentation is needed?
+9. What data must be collected during testing?
+10. What are the pass/fail criteria?
+
+**Coverage, cases, and regression**
+
+11. What requirements are not yet verifiable?
+12. What requirements lack test coverage?
+13. What functions, states, modes, and interfaces must be tested?
+14. What abnormal, degraded, fault, or emergency cases must be tested?
+15. What regression testing is required after changes?
+
+**Qualification, validation, and residual risk**
+
+16. What qualification or certification evidence is required?
+17. Who witnesses or approves verification?
+18. How will validation confirm stakeholder needs, not just requirements?
+19. What risks remain after verification?
+20. What is the relationship between model-based analysis, simulation, and physical test?
+
+<a id="src-sv-supporting-model-and-diagram-classes-12"></a>
+#### Represent
+
+Define test cases, test environments, coverage, verification cross-references, and operational validation scenarios.
+
+**Relevant model families**
+
+- [Verification, validation, and test models](#src-sv-14-verification-validation-and-test-models)
+- [Requirements and specification models](#src-sv-12-requirements-and-specification-models)
+- [Performance, analysis, and trade-study models](#src-sv-15-performance-analysis-and-trade-study-models)
+
+<a id="src-sv-14-verification-validation-and-test-models"></a>
+##### Verification, validation, and test models
+
+These answer: **How will we prove the system is right and fit for purpose?**
+
+| Model / diagram                      | Purpose                                                         | Common notation                            |
+| ------------------------------------ | --------------------------------------------------------------- | ------------------------------------------ |
+| Verification cross-reference matrix  | Requirements mapped to verification method and evidence         | VCRM                                       |
+| Test architecture                    | Test environments, equipment, simulators, interfaces            | Test system diagram                        |
+| Test case model                      | Test objectives, inputs, expected results                       | SysML verification case, test procedures   |
+| Verification case                    | Formal model of how a requirement is verified                   | SysML v2 verification cases                |
+| Validation scenario                  | Stakeholder/mission scenario used to validate need satisfaction | Operational scenario                       |
+| Test sequence diagram                | Ordered test interactions                                       | Sequence diagram                           |
+| Test coverage matrix                 | Coverage of requirements, states, functions, code               | Matrix                                     |
+| Inspection/analysis/demo/test matrix | Verification method by requirement                              | V&V matrix                                 |
+| Digital twin validation model        | Compares simulated vs observed system behavior                  | Simulation/data model                      |
+| Acceptance test model                | End-user acceptance flow                                        | UAT scripts, scenarios                     |
+| Qualification model                  | Qualification levels, environments, pass/fail criteria          | Qualification matrix                       |
+| Fault injection test model           | Tests failure handling and resilience                           | Fault model/test scenario                  |
+| Simulation testbench                 | Model used to execute scenarios                                 | Simulink, Modelica, SysML executable model |
+
+#### Evaluate
+
+Evaluate coverage, evidence sufficiency, and whether operational validation addresses the need.
+
+- **Start with:** [Experimental design / statistical verification](#src-an-40-design-of-experiments-hypothesis-testing-and-statistical-verification); [Verification coverage and evidence closure](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis); [Operational validation](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis).
+- **Extend the investigation when needed:** [Reliability demonstration](#src-an-41-reliability-demonstration-life-data-and-accelerated-testing-analysis).
+
+#### Carry forward
+
+Evidence plan, requirement-level closure, anomalies, and stakeholder acceptance findings.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Requirements definition](#src-an-6-system-requirements-definition); [Detailed design](#src-an-8-subsystem-and-detailed-design); [Component verification](#src-an-10-unit-and-component-verification); [Integration](#src-an-11-integration-and-integration-verification); [System verification](#src-an-12-system-verification); [Validation / transition](#src-an-13-system-validation-and-transition).
+
+**Example in the service-system case:** A controlled throughput test verifies capacity; a pilot with real users validates improved access.
+
+**Common mistake:** Passing technical tests does not by itself establish successful operation or user value.
+
+[← Previous: 3.12](#guide-view-1-12) · [Back to section index](#guide-view-index) · [Next: 3.14 →](#guide-view-1-14)
+
+---
+
+<a id="src-sv-114-analysis--performance--simulation-view"></a>
+<a id="guide-view-1-14"></a>
+### 3.14 Analysis / Performance / Simulation View
+
+> **Core question:** How well does the system perform, and what tradeoffs matter?
+
+**When to use it.** Open this view when a design claim requires numerical support or several alternatives must be compared quantitatively.
+
+#### Ask
+
+**Focus question:** What drives performance and cost, which assumptions dominate, and where is the margin?
+
+**Measures, budgets, and assumptions**
+
+1. What performance measures matter most?
+2. What are the key measures of effectiveness, performance, and technical performance?
+3. What budgets exist for mass, power, cost, latency, bandwidth, reliability, weight, volume, or energy?
+4. What constraints govern the analysis?
+5. What assumptions are built into the model?
+
+**Alternatives, drivers, and uncertainty**
+
+6. What alternatives are being compared?
+7. What trade space is being explored?
+8. What variables drive system performance?
+9. What sensitivities exist?
+10. What uncertainty exists?
+11. What probability distributions are assumed?
+
+**Simulation, fidelity, and margins**
+
+12. What simulations are required?
+13. What fidelity is needed for each analysis?
+14. Has the analysis model been validated?
+15. What margins exist?
+
+**Risks, bottlenecks, tradeoffs, and decisions**
+
+16. Which requirements are at risk based on analysis?
+17. What bottlenecks limit performance?
+18. What is the optimal or preferred architecture alternative?
+19. What are the cost, schedule, performance, and risk tradeoffs?
+20. How do analysis results affect requirements, architecture, or design decisions?
+
+<a id="src-sv-supporting-model-and-diagram-classes-13"></a>
+#### Represent
+
+Construct performance budgets, parametric models, trade spaces, simulations, and sensitivity models.
+
+**Relevant model families**
+
+- [Performance, analysis, and trade-study models](#src-sv-15-performance-analysis-and-trade-study-models)
+- [Behavioral and dynamic models](#src-sv-7-behavioral-and-dynamic-models)
+- [Safety, security, resilience, and assurance models](#src-sv-16-safety-security-resilience-and-assurance-models)
+
+<a id="src-sv-15-performance-analysis-and-trade-study-models"></a>
+##### Performance, analysis, and trade-study models
+
+These answer: **How well does the architecture perform, and which option is better?**
+
+| Model / diagram            | Purpose                                                     |
+| -------------------------- | ----------------------------------------------------------- |
+| Parametric diagram         | Equations and constraints among properties                  |
+| Performance budget         | Allocation of mass, power, latency, cost, reliability, etc. |
+| Trade space model          | Alternatives and decision variables                         |
+| Trade study matrix         | Compares alternatives against weighted criteria             |
+| Sensitivity analysis model | Shows which variables most affect outcomes                  |
+| Monte Carlo model          | Probabilistic performance/risk simulation                   |
+| Optimization model         | Objective functions, constraints, decision variables        |
+| Reliability block diagram  | System reliability from component reliabilities             |
+| Fault tree                 | Deductive analysis from top event to causes                 |
+| Event tree                 | Inductive analysis from initiating event to outcomes        |
+| FMEA/FMECA                 | Failure modes, effects, criticality, mitigations            |
+| Queueing model             | Waiting time, throughput, resource contention               |
+| Capacity model             | Demand vs capacity across resources                         |
+| Latency model              | End-to-end timing and delay                                 |
+| Throughput model           | Processing or flow rate                                     |
+| Availability model         | Uptime, maintainability, redundancy                         |
+| Maintainability model      | Repair time, access, support constraints                    |
+| Cost model                 | Lifecycle cost, acquisition, operations, sustainment        |
+| Schedule model             | Critical path, dependencies, milestones                     |
+| Risk model                 | Probability, impact, exposure, mitigations                  |
+| Physics-based model        | Mechanical, thermal, fluid, electrical, chemical behavior   |
+| Control model              | Plant, controller, feedback, stability                      |
+| Digital twin               | Runtime-connected model reflecting system state             |
+
+#### Evaluate
+
+Quantify performance, tradeoffs, uncertainty, and the robustness of selected margins.
+
+- **Start with:** [Capacity and throughput](#src-an-21-capacity-throughput-utilization-and-constraint-analysis); [Queueing and waiting time](#src-an-22-queueing-and-waiting-time-analysis); [Risk and sensitivity](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis).
+- **Extend the investigation when needed:** [Demand forecasting](#src-an-20-demand-workload-and-forecasting-analysis); [Trade-space and alternatives](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis); [Performance budgets and margins](#src-an-30-performance-budgeting-margins-and-robustness-analysis); [Reliability/availability/maintainability](#src-an-31-reliability-availability-maintainability-and-supportability-analysis); [Simulation](#src-an-36-discrete-event-agent-based-system-dynamics-and-hybrid-simulation); [Optimization](#src-an-37-optimization-allocation-scheduling-routing-and-network-analysis); [Experimental design / statistical verification](#src-an-40-design-of-experiments-hypothesis-testing-and-statistical-verification).
+
+#### Carry forward
+
+Predicted performance ranges, trade results, recommended resource targets, and model limitations.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Concept exploration](#src-an-4-feasibility-and-concept-exploration); [Requirements definition](#src-an-6-system-requirements-definition); [Architecture](#src-an-7-architecture-and-high-level-design); [Detailed design](#src-an-8-subsystem-and-detailed-design); [Component verification](#src-an-10-unit-and-component-verification); [System verification](#src-an-12-system-verification); [Validation / transition](#src-an-13-system-validation-and-transition); [Operations](#src-an-14-operations-support-improvement-and-evolution).
+
+**Example in the service-system case:** A queueing model predicts not only nominal throughput but the chance of waiting more than ten minutes.
+
+**Common mistake:** An average is not a percentile; a simulation result is not automatically a compliance certificate.
+
+[← Previous: 3.13](#guide-view-1-13) · [Back to section index](#guide-view-index) · [Next: 3.15 →](#guide-view-1-15)
+
+---
+
+<a id="src-sv-115-safety--security--assurance-view"></a>
+<a id="guide-view-1-15"></a>
+### 3.15 Safety / Security / Assurance View
+
+> **Core question:** How can the system cause harm, be compromised, or fail assurance expectations?
+
+**When to use it.** Open this view when failure, harm, attack, resilience, or assurance obligations may alter the architecture.
+
+#### Ask
+
+**Focus question:** Which failures or unsafe actions can occur, what causes them, and what control and evidence is required?
+
+**Hazards and failures**
+
+1. What hazards exist?
+2. What losses or unacceptable outcomes must be prevented?
+3. What failure modes exist?
+4. What causes could lead to those failures?
+5. What unsafe control actions are possible?
+
+**Threats, assets, and vulnerabilities**
+
+6. What threats exist?
+7. What assets need protection?
+8. What attack surfaces exist?
+9. What vulnerabilities are known or plausible?
+
+**Controls, derived requirements, and assurance**
+
+10. What mitigations or controls are required?
+11. What safety requirements are derived from hazard analysis?
+12. What security requirements are derived from threat analysis?
+13. What assurance claims must be made?
+14. What evidence supports those claims?
+15. What standards, regulations, or certification criteria apply?
+
+**Residual risk, degraded operation, and verification**
+
+16. What residual risks remain?
+17. Who has authority to accept residual risk?
+18. What happens in degraded, emergency, or compromised conditions?
+19. How are safety and security controls verified?
+20. Could a safety mitigation create a security weakness, or vice versa?
+
+<a id="src-sv-supporting-model-and-diagram-classes-14"></a>
+#### Represent
+
+Create hazard/threat analyses, failure-mode tables, fault trees, controls, and assurance relationships.
+
+**Relevant model families**
+
+- [Safety, security, resilience, and assurance models](#src-sv-16-safety-security-resilience-and-assurance-models)
+- [Requirements and specification models](#src-sv-12-requirements-and-specification-models)
+- [Verification, validation, and test models](#src-sv-14-verification-validation-and-test-models)
+
+<a id="src-sv-16-safety-security-resilience-and-assurance-models"></a>
+##### Safety, security, resilience, and assurance models
+
+These answer: **How can the system fail, be attacked, or behave unsafely, and how do we control that?**
+
+| Model / diagram               | Purpose                                               | Common notation                    |
+| ----------------------------- | ----------------------------------------------------- | ---------------------------------- |
+| Hazard analysis               | Identifies hazards and causes                         | PHA, FHA                           |
+| Fault tree analysis           | Top-down causal failure logic                         | FTA                                |
+| Event tree analysis           | Event progression and consequences                    | ETA                                |
+| FMEA/FMECA                    | Component/function failure modes and effects          | FMEA tables                        |
+| STPA control structure        | Unsafe control actions in socio-technical systems     | STPA                               |
+| Bow-tie diagram               | Threats, controls, consequences, mitigations          | Bow-tie                            |
+| Safety case                   | Structured argument for safety                        | GSN, CAE                           |
+| Goal Structuring Notation     | Claims, arguments, evidence                           | GSN                                |
+| Threat model                  | Assets, threats, attack paths, mitigations            | STRIDE, attack trees               |
+| Attack tree                   | Attacker goals decomposed into attack paths           | Security analysis                  |
+| Misuse/abuse case             | Malicious or unintended use scenarios                 | UML use case variant               |
+| Data flow threat model        | Trust boundaries, processes, data stores              | DFD + STRIDE                       |
+| Security architecture diagram | Zones, trust boundaries, controls                     | Zero trust, network/security views |
+| Cyber kill chain model        | Attack progression                                    | Lockheed kill chain, MITRE ATT&CK  |
+| Resilience model              | Degraded modes, recovery, graceful degradation        | State/mode model                   |
+| Business continuity model     | Continuity and recovery plans                         | BCP/DR diagrams                    |
+| Assurance case                | Structured argument for safety/security/certification | GSN/CAE                            |
+| Compliance model              | Controls mapped to regulations/standards              | Compliance matrix                  |
+
+#### Evaluate
+
+Identify failure and threat paths, assess controls, and verify assurance claims.
+
+- **Start with:** [FMEA/FMECA](#src-an-32-fmea-and-fmeca); [Fault-tree and safety](#src-an-33-fault-tree-event-tree-hazard-and-safety-control-analysis); [Security and resilience](#src-an-34-security-threat-vulnerability-and-resilience-analysis).
+- **Extend the investigation when needed:** [Risk and sensitivity](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis); [Reliability/availability/maintainability](#src-an-31-reliability-availability-maintainability-and-supportability-analysis); [Reliability demonstration](#src-an-41-reliability-demonstration-life-data-and-accelerated-testing-analysis); [Verification coverage and evidence closure](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis).
+
+#### Carry forward
+
+Risk and hazard registers, controls, derived requirements, verification and residual-risk decisions.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Concept exploration](#src-an-4-feasibility-and-concept-exploration); [Architecture](#src-an-7-architecture-and-high-level-design); [Detailed design](#src-an-8-subsystem-and-detailed-design); [Component verification](#src-an-10-unit-and-component-verification); [Integration](#src-an-11-integration-and-integration-verification); [System verification](#src-an-12-system-verification); [Operations](#src-an-14-operations-support-improvement-and-evolution); [Retirement](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer).
+
+**Example in the service-system case:** A network outage must not lose queued requests or expose personal information.
+
+**Common mistake:** A risk entry without a controlled mitigation and verification path is not an assurance argument.
+
+[← Previous: 3.14](#guide-view-1-14) · [Back to section index](#guide-view-index) · [Next: 3.16 →](#guide-view-1-16)
+
+---
+
+**View family — Fielding, sustainment, and change**
+
+Use these views to ensure that the chosen design can be deployed, supported, improved, replaced, and retired without losing mission continuity.
+
+<a id="src-sv-116-deployment--installation--operational-support-view"></a>
+<a id="guide-view-1-16"></a>
+### 3.16 Deployment / Installation / Operational Support View
+
+> **Core question:** How is the system fielded, operated, maintained, and supported?
+
+**When to use it.** Open this view when the system must be fielded, used, supported, maintained, upgraded, or recovered in service.
+
+#### Ask
+
+**Focus question:** Where is it deployed? Who operates and repairs it? What staffing, spares, training, and procedures are needed?
+
+**Deployment, installation, and configuration**
+
+1. Where will the system be deployed?
+2. What deployment environments exist?
+3. What installation steps are required?
+4. What site, facility, rack, network, or infrastructure dependencies exist?
+5. What configuration is deployed at each location?
+
+**Operations, monitoring, and personnel**
+
+6. What operational procedures are required?
+7. What monitoring is required?
+8. What alerts, logs, diagnostics, or telemetry are needed?
+9. Who operates the system?
+10. Who maintains the system?
+
+**Training, maintenance, and recovery**
+
+11. What training is required?
+12. What tools, spares, consumables, or support equipment are required?
+13. What maintenance concept applies?
+14. What failure detection and recovery procedures exist?
+15. What backup, restore, and disaster recovery approach is needed?
+
+**Service levels, change, and sustainment**
+
+16. What service levels must be maintained in operation?
+17. How will patches, upgrades, and configuration changes be managed?
+18. How will field issues be reported and resolved?
+19. What sustainment risks exist?
+20. What end-of-life, replacement, or decommissioning path exists?
+
+<a id="src-sv-supporting-model-and-diagram-classes-15"></a>
+#### Represent
+
+Describe deployment topology, support organization, operational procedures, and maintenance or logistics arrangements.
+
+**Relevant model families**
+
+- [Deployment, operations, sustainment, and lifecycle models](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models)
+- [Physical, structural, and resource architecture models](#src-sv-10-physical-structural-and-resource-architecture-models)
+- [Human, organizational, and personnel models](#src-sv-18-human-organizational-and-personnel-models)
+
+<a id="src-sv-19-deployment-operations-sustainment-and-lifecycle-models"></a>
+##### Deployment, operations, sustainment, and lifecycle models
+
+These answer: **How is the system fielded, operated, maintained, upgraded, and retired?**
+
+| Model / diagram                                | Purpose                                        |
+| ---------------------------------------------- | ---------------------------------------------- |
+| Deployment architecture                        | Where elements are installed or hosted         |
+| Installation diagram                           | Site, rack, facility, mounting, cabling        |
+| Operational support model                      | Support organizations, tools, spares           |
+| Maintenance concept                            | Preventive/corrective maintenance approach     |
+| Reliability/availability/maintainability model | RAM performance and sustainment                |
+| Logistics support analysis                     | Spares, tools, supply chain, repair levels     |
+| Configuration model                            | Baselines, variants, options, serial numbers   |
+| Release roadmap                                | Versions and release increments                |
+| Migration roadmap                              | Transition from current to future architecture |
+| Technology roadmap                             | Planned technology insertion                   |
+| Obsolescence model                             | End-of-life parts, support risks               |
+| Disposal/decommissioning model                 | Retirement and disposal process                |
+| Incident response model                        | Detect, respond, recover                       |
+| Operations runbook                             | Operational procedures and recovery steps      |
+| Monitoring architecture                        | Sensors, telemetry, logs, dashboards           |
+| SLA/SLO model                                  | Operational service targets                    |
+
+#### Evaluate
+
+Test operational readiness, staffing and maintenance resilience, and lifecycle support burden.
+
+- **Start with:** [Reliability/availability/maintainability](#src-an-31-reliability-availability-maintainability-and-supportability-analysis); [Human factors and staffing](#src-an-35-human-factors-workload-staffing-and-human-system-integration-analysis); [Maintenance and replacement](#src-an-44-maintenance-replacement-and-renewal-analysis).
+- **Extend the investigation when needed:** [Capacity and throughput](#src-an-21-capacity-throughput-utilization-and-constraint-analysis); [Queueing and waiting time](#src-an-22-queueing-and-waiting-time-analysis); [Inventory and logistics](#src-an-38-inventory-spare-parts-supply-network-and-logistics-analysis); [Statistical process control](#src-an-39-statistical-process-control-process-capability-and-measurement-system-analysis); [Continuous improvement](#src-an-45-lean-six-sigma-continuous-improvement-and-productivity-analysis); [Retirement and transition](#src-an-46-retirement-reverse-logistics-data-disposition-and-transition-analysis).
+
+#### Carry forward
+
+Deployment baseline, support plan, training and staffing requirements, service continuity measures.
+
+#### Apply
+
+**V lifecycle touchpoints:** [ConOps](#src-an-5-stakeholder-needs-and-concept-of-operations); [Implementation](#src-an-9-implementation-build-procure-and-configure); [Validation / transition](#src-an-13-system-validation-and-transition); [Operations](#src-an-14-operations-support-improvement-and-evolution); [Retirement](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer).
+
+**Example in the service-system case:** A six-position design requires trained operators, terminals, maintenance support, and shift coverage.
+
+**Common mistake:** A design that passes verification may fail in operation if support resources are absent.
+
+[← Previous: 3.15](#guide-view-1-15) · [Back to section index](#guide-view-index) · [Next: 3.17 →](#guide-view-1-17)
+
+---
+
+<a id="src-sv-117-project--lifecycle--evolution-view"></a>
+<a id="guide-view-1-17"></a>
+### 3.17 Project / Lifecycle / Evolution View
+
+> **Core question:** How will the system change over time?
+
+**When to use it.** Open this view when delivery increments, change, governance, modernization, or retirement need to be coordinated.
+
+#### Ask
+
+**Focus question:** How will the system transition over time, what decisions govern changes, and when is replacement justified?
+
+**Lifecycle, increments, and baselines**
+
+1. What lifecycle phase is the system in?
+2. What increments, releases, blocks, spirals, or versions are planned?
+3. What capabilities are delivered in each increment?
+4. What architecture baseline applies now?
+5. What future architecture baselines are planned?
+
+**Migration, dependencies, and technology**
+
+6. What migration path moves from current architecture to target architecture?
+7. What dependencies drive delivery sequence?
+8. What technology insertion points exist?
+9. What obsolescence risks exist?
+10. What standards or policies must be adopted over time?
+
+**Decisions, assumptions, and risk**
+
+11. What decisions are pending?
+12. What design decisions have already been made?
+13. What assumptions must be revisited later?
+14. What risks affect schedule, cost, scope, or technical feasibility?
+
+**Variants, governance, adaptation, and retirement**
+
+15. What configuration variants must be managed?
+16. What product line or family evolution is expected?
+17. What governance process controls architecture change?
+18. What reviews, gates, or approvals are required?
+19. How will the architecture adapt to new threats, users, missions, or technologies?
+20. What is the retirement or replacement strategy?
+
+<a id="src-sv-supporting-model-and-diagram-classes-16"></a>
+#### Represent
+
+Build delivery roadmaps, configuration/decision baselines, program dependencies, and retirement plans.
+
+**Relevant model families**
+
+- [Project, program, and governance models](#src-sv-20-project-program-and-governance-models)
+- [Deployment, operations, sustainment, and lifecycle models](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models)
+- [Enterprise, mission, and strategic models](#src-sv-2-enterprise-mission-and-strategic-models)
+
+<a id="src-sv-20-project-program-and-governance-models"></a>
+##### Project, program, and governance models
+
+These answer: **How is the architecture delivered and governed?**
+
+| Model / diagram                     | Purpose                                            |
+| ----------------------------------- | -------------------------------------------------- |
+| Work breakdown structure            | Deliverable/work decomposition                     |
+| Product breakdown structure         | Product structure for planning                     |
+| Integrated master schedule          | Time-phased activities and dependencies            |
+| Gantt chart                         | Schedule visualization                             |
+| PERT/critical path network          | Dependency and duration analysis                   |
+| Risk register/model                 | Risks, probability, impact, mitigations            |
+| Decision log                        | Architecture decisions and rationale               |
+| Architecture decision record        | Decision, context, consequences                    |
+| Governance model                    | Review boards, authorities, approval paths         |
+| Standards profile                   | Applicable standards and constraints               |
+| Compliance matrix                   | Compliance status by requirement/standard          |
+| Technical performance measure model | TPM tracking over time                             |
+| Earned value model                  | Cost/schedule performance                          |
+| Roadmap                             | Capability, release, technology, or migration path |
+| Portfolio map                       | Systems/projects and investment relationships      |
+
+#### Evaluate
+
+Assess alternative transition paths, delivery risks, change impacts, and replacement conditions.
+
+- **Start with:** [Trade-space and alternatives](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis); [Risk and sensitivity](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis); [Retirement and transition](#src-an-46-retirement-reverse-logistics-data-disposition-and-transition-analysis).
+- **Extend the investigation when needed:** [Lifecycle cost](#src-an-25-cost-benefit-business-case-and-lifecycle-cost-analysis); [Optimization](#src-an-37-optimization-allocation-scheduling-routing-and-network-analysis); [Inventory and logistics](#src-an-38-inventory-spare-parts-supply-network-and-logistics-analysis); [Maintenance and replacement](#src-an-44-maintenance-replacement-and-renewal-analysis); [Continuous improvement](#src-an-45-lean-six-sigma-continuous-improvement-and-productivity-analysis).
+
+#### Carry forward
+
+Release and transition plan, change-impact trail, decision gates, and lifecycle risks.
+
+#### Apply
+
+**V lifecycle touchpoints:** [Concept exploration](#src-an-4-feasibility-and-concept-exploration); [Implementation](#src-an-9-implementation-build-procure-and-configure); [Validation / transition](#src-an-13-system-validation-and-transition); [Operations](#src-an-14-operations-support-improvement-and-evolution); [Retirement](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer).
+
+**Example in the service-system case:** A service center may phase deployment by site, learn from pilots, and eventually migrate to a successor system.
+
+**Common mistake:** The first fielded configuration is not the end of system engineering.
+
+[← Previous: 3.16](#guide-view-1-16) · [Back to section index](#guide-view-index)
+
+---
 
 <a id="guide-models"></a>
 <a id="src-sv-part-ii--model-and-diagram-class-reference"></a>
@@ -990,1415 +2925,6 @@ This index covers **all 19 model/diagram families**. Their full model-type and n
 The cross-view guidance below preserves [ISO/IEC/IEEE 42010's architecture-description framing](#src-sv-isoiecieee-42010-framing), [UAF / DoDAF-style families](#src-sv-uaf--dodaf-style-architecture-families), [SysML v1 diagrams](#src-sv-sysml-v1-diagram-families), and [SysML v2 modeling emphases](#src-sv-sysml-v2-model-emphasis). These are overlapping sets of conventions and modeling capabilities, not identical taxonomies.
 
 Further reference aids: [cross-view model hierarchy](#src-sv-22-cross-view-master-hierarchy-of-model-types), [diagram selection by question](#src-sv-24-which-diagram-should-i-use-by-question), and [minimal complete architecture package](#src-sv-25-minimal-complete-architecture-package-for-a-serious-system).
-
-### Jump to a view
-
-- **Mission, context, intended operation:** [Strategic](#guide-view-1-1) · [Stakeholder / Context](#guide-view-1-2) · [Operational](#guide-view-1-3) · [Capability](#guide-view-1-4)
-- **System definition and realization:** [Functional](#guide-view-1-5) · [Behavioral](#guide-view-1-6) · [Information](#guide-view-1-7) · [Service](#guide-view-1-8) · [Physical](#guide-view-1-9) · [Interface](#guide-view-1-10)
-- **Obligations and evidence:** [Traceability](#guide-view-1-11) · [Requirements](#guide-view-1-12) · [Verification / Validation](#guide-view-1-13) · [Performance](#guide-view-1-14) · [Safety / Security](#guide-view-1-15)
-- **Deployment and evolution:** [Deployment / Support](#guide-view-1-16) · [Project / Lifecycle](#guide-view-1-17)
-
-### Mission, context, and intended operation
-
-Start here when the team has not yet agreed on the problem, people, mission, or capability. These views keep the system definition anchored in operational need rather than a preferred design.
-
-<a id="src-sv-11-enterprise--mission--strategic-view"></a>
-<a id="guide-view-1-1"></a>
-#### Enterprise / Mission / Strategic View
-
-> **Core question:** Why does this system exist?
-
-**When to use it.** Open this view when the need for a system is being debated, a sponsor wants an outcome definition, or leaders must choose between intervention and doing nothing.
-
-**Work through the view**
-
-1. **Ask:** What mission outcome is failing, how serious is the gap, and who can authorize the response?
-2. **Represent:** Map mission outcomes to measurable gaps and enabling capabilities; do not assume the organization needs a new product.
-   - **Relevant model families:** [Enterprise, mission, and strategic models](#src-sv-2-enterprise-mission-and-strategic-models); [Capability models](#src-sv-5-capability-models); [Project and governance models](#src-sv-20-project-program-and-governance-models).
-3. **Evaluate:** Test whether the capability gap is real and sufficiently consequential to justify intervention.
-   - **Start with:** [Mission/capability gap](#src-an-16-mission-needs-capability-and-gap-analysis); [Root cause](#src-an-19-root-cause-pareto-and-causal-analysis); [Trade-space and alternatives](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis).
-   - **Extend the investigation when needed:** [Current-state process](#src-an-18-current-state-process-value-stream-and-bottleneck-analysis); [Feasibility](#src-an-23-feasibility-analysis); [Lifecycle cost](#src-an-25-cost-benefit-business-case-and-lifecycle-cost-analysis); [Risk and sensitivity](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis).
-
-4. **Carry forward:** Mission gap statement, measures of effectiveness, decision owner, and rationale for considering change.
-
-**Example in the service-system case:** A service center first establishes that long waits harm access to service before choosing additional staffing or automation.
-
-**Common mistake:** A preferred technology can be mistaken for a mission need.
-
-**V lifecycle touchpoints:** [Mission framing](#src-an-3-problem-opportunity-and-mission-analysis); [Concept exploration](#src-an-4-feasibility-and-concept-exploration).
-
-##### Detailed engagement questions
-
-1. What mission, business outcome, or strategic objective does this system support?
-2. What problem are we trying to solve?
-3. What opportunity are we trying to capture?
-4. What mission gaps or capability gaps exist today?
-5. What are the desired mission effects or business outcomes?
-6. Who owns the mission or strategic objective?
-7. What higher-level strategy does this system align with?
-8. What would success look like at the enterprise or mission level?
-9. What are the key measures of effectiveness?
-10. What capabilities are required to achieve the mission?
-11. Which capabilities already exist, and which are missing?
-12. What is the future-state vision?
-13. What is the current-state architecture or operating model?
-14. What transition path moves us from current state to future state?
-15. What alternatives were considered?
-16. What strategic risks could prevent mission success?
-17. What external forces shape the strategy: market, policy, threat, regulation, technology?
-18. What assumptions are we making about the future environment?
-19. What decisions must leadership make?
-20. What happens if we do nothing?
-
-<a id="src-sv-supporting-model-and-diagram-classes"></a>
-##### Models and diagrams
-
-- [Enterprise, mission, and strategic models](#src-sv-2-enterprise-mission-and-strategic-models)
-- [Capability models](#src-sv-5-capability-models)
-- [Project, program, and governance models](#src-sv-20-project-program-and-governance-models)
-
-<a id="src-sv-2-enterprise-mission-and-strategic-models"></a>
-###### Enterprise, mission, and strategic models
-
-These answer: **Why are we building or changing the system?**
-
-| Model / diagram                 | Purpose                                                         | Common notation / framework                                 |
-| ------------------------------- | --------------------------------------------------------------- | ----------------------------------------------------------- |
-| Mission model                   | Captures mission objectives, effects, outcomes, mission threads | UAF Strategic / Mission, DoDAF capability/operational views |
-| Business motivation model       | Goals, drivers, assessments, strategies, tactics                | BMM, ArchiMate, UAF Strategic                               |
-| Goal tree / objective hierarchy | Decomposes top-level objectives into measurable sub-objectives  | SysML requirements, KAOS, GSN-like structures               |
-| Capability map                  | Shows capabilities required by the enterprise or mission        | UAF Strategic, DoDAF CV, ArchiMate capability map           |
-| Capability decomposition        | Breaks capabilities into sub-capabilities                       | UAF, DoDAF CV-2                                             |
-| Capability-to-mission mapping   | Shows which capabilities support which missions or effects      | UAF Strategic / Operational                                 |
-| Roadmap / capability phasing    | Shows capability increments over time                           | UAF Project, DoDAF CV-3                                     |
-| Value stream map                | Shows value delivery flow across an enterprise                  | Lean, SAFe, ArchiMate                                       |
-| Outcome map / benefits map      | Links investments to outcomes and benefits                      | Benefits dependency network                                 |
-| Concept of operations summary   | Narrative plus diagrams describing intended use                 | CONOPS, OV-1/SOV-style diagrams                             |
-
-**Typical outputs:** mission statement, operational problem, measures of effectiveness, capability gaps, future-state concept, transition roadmap.
-
-<a id="src-sv-12-stakeholder--context-view"></a>
-<a id="guide-view-1-2"></a>
-#### Stakeholder / Context View
-
-> **Core question:** Who and what surrounds the system?
-
-**When to use it.** Open this view when the system boundary, stakeholder set, external dependencies, or decision authority is unclear.
-
-**Work through the view**
-
-1. **Ask:** Who uses, owns, operates, maintains, regulates, and depends on the system? What lies outside the boundary?
-2. **Represent:** Draw the boundary and exchanges with external actors; classify assumptions, responsibilities, and trust boundaries.
-   - **Relevant model families:** [Stakeholder, context, and environment models](#src-sv-3-stakeholder-context-and-environment-models); [Operational architecture models](#src-sv-4-operational-architecture-models); [Human and organization models](#src-sv-18-human-organizational-and-personnel-models).
-3. **Evaluate:** Challenge stakeholder coverage, ownership assumptions, external dependencies, and boundary changes.
-   - **Start with:** [Stakeholder and boundary](#src-an-17-stakeholder-context-and-boundary-analysis); [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis).
-   - **Extend the investigation when needed:** [Mission/capability gap](#src-an-16-mission-needs-capability-and-gap-analysis); [Human factors and staffing](#src-an-35-human-factors-workload-staffing-and-human-system-integration-analysis).
-
-4. **Carry forward:** Agreed system-of-interest boundary, stakeholder concerns, external dependencies, and interface owners.
-
-**Example in the service-system case:** An external appointment service and facilities support remain outside the service-center boundary but influence reliability.
-
-**Common mistake:** An omitted external system or operator can invalidate the system model.
-
-**V lifecycle touchpoints:** [Mission framing](#src-an-3-problem-opportunity-and-mission-analysis); [ConOps](#src-an-5-stakeholder-needs-and-concept-of-operations); [Retirement](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer).
-
-##### Detailed engagement questions
-
-1. What is the system of interest?
-2. Where is the system boundary?
-3. What is inside the system versus outside the system?
-4. Who are the stakeholders?
-5. Who are the users?
-6. Who are the operators?
-7. Who are the maintainers?
-8. Who are the owners, sponsors, regulators, and approvers?
-9. What external systems interact with this system?
-10. What organizations interact with this system?
-11. What physical, cyber, regulatory, and operational environments surround it?
-12. What external dependencies does the system have?
-13. What external constraints are imposed on the system?
-14. What assumptions are we making about external actors or systems?
-15. What interfaces cross the system boundary?
-16. What information, energy, material, money, or control flows cross the boundary?
-17. What stakeholder concerns must the architecture address?
-18. Which stakeholders have conflicting concerns?
-19. Which external entities are authoritative sources of data, commands, or policy?
-20. What context changes would break the architecture?
-
-<a id="src-sv-supporting-model-and-diagram-classes-1"></a>
-##### Models and diagrams
-
-- [Stakeholder, context, and environment models](#src-sv-3-stakeholder-context-and-environment-models)
-- [Operational architecture models](#src-sv-4-operational-architecture-models)
-- [Human, organizational, and personnel models](#src-sv-18-human-organizational-and-personnel-models)
-
-<a id="src-sv-3-stakeholder-context-and-environment-models"></a>
-###### Stakeholder, context, and environment models
-
-These answer: **What is the system of interest, what surrounds it, and who cares?**
-
-| Model / diagram               | Purpose                                                                   | Common notation                                      |
-| ----------------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------- |
-| System context diagram        | Shows system boundary and external actors/systems                         | SysML block/context diagram, C4 context, DFD context |
-| External systems diagram      | Shows neighboring systems and dependencies                                | UAF Resources, DoDAF SV/SvcV                         |
-| Stakeholder map               | Identifies stakeholders and relationships                                 | Rich picture, onion diagram                          |
-| Stakeholder concern matrix    | Maps stakeholders to concerns, decisions, and views                       | ISO 42010-style architecture description             |
-| Use environment model         | Captures physical, cyber, social, regulatory, and operational environment | SysML blocks, domain models                          |
-| Ecosystem map                 | Shows broader business, operational, or technical ecosystem               | Enterprise architecture, Wardley map                 |
-| Rich picture                  | Informal diagram of problem situation, actors, conflicts                  | Soft systems methodology                             |
-| Domain model                  | Key domain concepts and relationships                                     | UML class diagram, SysML block definition diagram    |
-| System boundary diagram       | Explicitly separates inside/outside responsibilities                      | Context diagram, interface control boundary          |
-| Assumption / constraint model | Captures environmental assumptions and imposed constraints                | Requirements model, decision log                     |
-
-<a id="src-sv-13-operational-view"></a>
-<a id="guide-view-1-3"></a>
-#### Operational View
-
-> **Core question:** How is the mission or work performed?
-
-**When to use it.** Open this view when you need to understand real work, user scenarios, operational tempo, normal and degraded procedures, or role handoffs.
-
-**Work through the view**
-
-1. **Ask:** What work happens, who performs it, and in what order during normal, peak, and disrupted operation?
-2. **Represent:** Represent mission threads, workflows, actor handoffs, and scenarios before allocating to technology.
-   - **Relevant model families:** [Operational architecture models](#src-sv-4-operational-architecture-models); [Behavioral and dynamic models](#src-sv-7-behavioral-and-dynamic-models); [Human and organization models](#src-sv-18-human-organizational-and-personnel-models); [Information and data models](#src-sv-8-information-and-data-architecture-models).
-3. **Evaluate:** Assess workload, handoffs, operating constraints, and real user outcomes.
-   - **Start with:** [Current-state process](#src-an-18-current-state-process-value-stream-and-bottleneck-analysis); [Demand forecasting](#src-an-20-demand-workload-and-forecasting-analysis); [Human factors and staffing](#src-an-35-human-factors-workload-staffing-and-human-system-integration-analysis).
-   - **Extend the investigation when needed:** [Capacity and throughput](#src-an-21-capacity-throughput-utilization-and-constraint-analysis); [Queueing and waiting time](#src-an-22-queueing-and-waiting-time-analysis); [Functional allocation](#src-an-27-functional-analysis-and-allocation); [Simulation](#src-an-36-discrete-event-agent-based-system-dynamics-and-hybrid-simulation); [Operational validation](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis).
-
-4. **Carry forward:** Concept of Operations, scenario set, activity responsibilities, peak workload, and operational success measures.
-
-**Example in the service-system case:** Follow a customer from arrival to triage, service, completion, and exception handling.
-
-**Common mistake:** An operational workflow is not the same thing as a software component diagram.
-
-**V lifecycle touchpoints:** [Mission framing](#src-an-3-problem-opportunity-and-mission-analysis); [ConOps](#src-an-5-stakeholder-needs-and-concept-of-operations); [Validation / transition](#src-an-13-system-validation-and-transition); [Operations](#src-an-14-operations-support-improvement-and-evolution).
-
-##### Detailed engagement questions
-
-1. Who performs the operational activities?
-2. What operational activities are performed?
-3. In what sequence are activities performed?
-4. What are the operational scenarios or mission threads?
-5. What triggers the operation?
-6. What are the expected operational outcomes?
-7. What information is exchanged during the operation?
-8. What decisions are made by operators, users, or organizations?
-9. What roles participate in the operation?
-10. What organizations are involved?
-11. What operational constraints exist?
-12. What rules of engagement, policies, or procedures apply?
-13. What are the normal operating conditions?
-14. What are the abnormal, degraded, emergency, or contingency operations?
-15. What operational tempo, workload, or throughput is expected?
-16. What operational measures of effectiveness apply?
-17. What are the failure points in the operation?
-18. Where are handoffs between people, systems, or organizations?
-19. Which operational activities are automated, manual, or mixed?
-20. Does the proposed system improve the operational workflow?
-
-<a id="src-sv-supporting-model-and-diagram-classes-2"></a>
-##### Models and diagrams
-
-- [Operational architecture models](#src-sv-4-operational-architecture-models)
-- [Behavioral and dynamic models](#src-sv-7-behavioral-and-dynamic-models)
-- [Human, organizational, and personnel models](#src-sv-18-human-organizational-and-personnel-models)
-- [Information and data architecture models](#src-sv-8-information-and-data-architecture-models)
-
-<a id="src-sv-4-operational-architecture-models"></a>
-###### Operational architecture models
-
-These answer: **How is work performed in the real world, independent of the solution design?**
-
-UAF and DoDAF distinguish operational perspectives from implementation/resource perspectives. UAF’s Operational viewpoint, for example, deals with operational performers and activities supporting capabilities. ([Mission Capabilities][SV-4])
-
-| Model / diagram                         | Purpose                                                     | Common notation / equivalent            |
-| --------------------------------------- | ----------------------------------------------------------- | --------------------------------------- |
-| Operational context diagram             | Operational actors, organizations, systems, and environment | DoDAF OV-1, UAF Operational             |
-| Operational node diagram                | Operational performers/nodes and relationships              | DoDAF OV-2                              |
-| Operational activity model              | Activities performed by operational actors                  | DoDAF OV-5, SysML activity              |
-| Operational activity decomposition      | Hierarchy of operational activities                         | Functional/activity tree                |
-| Operational workflow                    | End-to-end operational process                              | BPMN, activity diagram, IDEF0           |
-| Operational scenario                    | Story of a specific mission/use case                        | Sequence diagram, mission thread, OV-6c |
-| Mission thread                          | End-to-end operational sequence across performers           | UAF, DoDAF, sequence/activity           |
-| Use case diagram                        | User goals and system interactions                          | UML/SysML use case                      |
-| Operational event trace                 | Ordered events among operational entities                   | Sequence diagram, OV-6c                 |
-| Operational state model                 | Operational states, phases, and transitions                 | State machine, OV-6b                    |
-| Operational rules model                 | Business/mission rules constraining activities              | Decision table, DMN, rule catalog       |
-| Operational information exchange matrix | Who exchanges what information with whom                    | DoDAF OV-3, UAF information flows       |
-| Swimlane activity diagram               | Allocates activities to operational roles                   | BPMN, SysML activity partitions         |
-| Business process model                  | Operational/business process flow                           | BPMN, EPC, value stream                 |
-| Organization model                      | Organizational units, roles, command relationships          | Org chart, UAF Personnel/Operational    |
-| Role/responsibility matrix              | Responsibility assignment                                   | RACI, responsibility matrix             |
-| Human task model                        | Human actions, decisions, workload                          | Human factors task analysis             |
-| User journey map                        | User experience over time                                   | Service design / UX                     |
-
-<a id="src-sv-18-human-organizational-and-personnel-models"></a>
-###### Human, organizational, and personnel models
-
-These answer: **How do people, organizations, and responsibilities fit into the system?**
-
-| Model / diagram              | Purpose                                                 |
-| ---------------------------- | ------------------------------------------------------- |
-| Organization chart           | Formal organizational structure                         |
-| Role model                   | Roles, permissions, responsibilities                    |
-| RACI matrix                  | Responsible, accountable, consulted, informed           |
-| Personnel availability model | Staffing and shift coverage                             |
-| Skill matrix                 | Required and available competencies                     |
-| Human task analysis          | User tasks, steps, cognitive load                       |
-| Workload model               | Operator workload under scenarios                       |
-| Human reliability analysis   | Human error probabilities and contributors              |
-| HMI model                    | Operator displays, controls, interaction flows          |
-| Training model               | Training needs, qualification paths                     |
-| Crew/team interaction model  | Coordination among humans                               |
-| Procedure model              | Operational or maintenance procedures                   |
-| User journey map             | End-to-end human experience                             |
-| Service blueprint            | Frontstage/backstage interactions and support processes |
-
-<a id="src-sv-14-capability-view"></a>
-<a id="guide-view-1-4"></a>
-#### Capability View
-
-> **Core question:** What abilities must the enterprise or system provide?
-
-**When to use it.** Open this view when leaders are asking what ability is missing or which investments enable operational outcomes.
-
-**Work through the view**
-
-1. **Ask:** Which capabilities must exist, what is their present maturity, and which systems or people enable them?
-2. **Represent:** Build a capability map, dependency or gap map, and a sequence of capability increments.
-   - **Relevant model families:** [Capability models](#src-sv-5-capability-models); [Enterprise, mission, and strategic models](#src-sv-2-enterprise-mission-and-strategic-models); [Allocation and traceability models](#src-sv-13-allocation-traceability-and-consistency-models).
-3. **Evaluate:** Evaluate which capability gaps and dependencies deserve priority and investment.
-   - **Start with:** [Mission/capability gap](#src-an-16-mission-needs-capability-and-gap-analysis); [Trade-space and alternatives](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis); [Performance budgets and margins](#src-an-30-performance-budgeting-margins-and-robustness-analysis).
-   - **Extend the investigation when needed:** [Demand forecasting](#src-an-20-demand-workload-and-forecasting-analysis); [Functional allocation](#src-an-27-functional-analysis-and-allocation).
-
-4. **Carry forward:** Prioritized capability gaps, capability-to-activity relationships, and investment increments.
-
-**Example in the service-system case:** “Serve peak arrivals promptly” is a capability; “deploy a kiosk” is only one possible implementation.
-
-**Common mistake:** Capabilities describe abilities, not necessarily components or departments.
-
-**V lifecycle touchpoints:** [Mission framing](#src-an-3-problem-opportunity-and-mission-analysis); [Concept exploration](#src-an-4-feasibility-and-concept-exploration); [ConOps](#src-an-5-stakeholder-needs-and-concept-of-operations).
-
-##### Detailed engagement questions
-
-1. What capabilities are required?
-2. What capability gaps exist?
-3. Which capabilities are mission-critical?
-4. Which capabilities are optional or future enhancements?
-5. How are capabilities decomposed?
-6. Which capabilities depend on other capabilities?
-7. Which operational activities require each capability?
-8. Which systems or resources enable each capability?
-9. Which organizations own or deliver each capability?
-10. What capability level is required: basic, advanced, resilient, autonomous, scalable?
-11. What capability maturity exists today?
-12. What capability maturity is needed in the future?
-13. What capability increments will be delivered over time?
-14. Which capabilities are duplicated across the enterprise?
-15. Which capabilities are missing, weak, obsolete, or at risk?
-16. What measures show whether a capability is effective?
-17. What threats or changes could degrade the capability?
-18. What investments are needed to improve the capability?
-19. What dependencies constrain capability delivery?
-20. How does this system contribute to enterprise capability?
-
-<a id="src-sv-supporting-model-and-diagram-classes-3"></a>
-##### Models and diagrams
-
-- [Capability models](#src-sv-5-capability-models)
-- [Enterprise, mission, and strategic models](#src-sv-2-enterprise-mission-and-strategic-models)
-- [Allocation, traceability, and consistency models](#src-sv-13-allocation-traceability-and-consistency-models)
-
-<a id="src-sv-5-capability-models"></a>
-###### Capability models
-
-These answer: **What abilities must the system or enterprise possess?**
-
-| Model / diagram                            | Purpose                                       | Common notation            |
-| ------------------------------------------ | --------------------------------------------- | -------------------------- |
-| Capability taxonomy                        | Hierarchical list of capabilities             | UAF Strategic, DoDAF CV-2  |
-| Capability map                             | Visual map of business/mission capabilities   | ArchiMate, UAF             |
-| Capability dependency model                | Shows dependencies among capabilities         | UAF, ArchiMate             |
-| Capability-to-operational-activity mapping | Connects capability to operations             | UAF/DoDAF matrices         |
-| Capability-to-system mapping               | Shows which systems enable which capabilities | UAF Resources, DoDAF CV/SV |
-| Capability gap analysis                    | Current vs needed capabilities                | Heat map, matrix           |
-| Capability increment roadmap               | Capability delivery over time                 | DoDAF CV-3, UAF Project    |
-| Capability maturity model                  | Capability levels and progression             | CMMI-like maturity models  |
-
-### What the system does and how it is realized
-
-Use these views to cross from operational activities into functional, behavioral, informational, service, structural, and interface definitions. They must remain mutually consistent.
-
-<a id="src-sv-15-functional--logical-view"></a>
-<a id="guide-view-1-5"></a>
-#### Functional / Logical View
-
-> **Core question:** What must the system do, independent of implementation?
-
-**When to use it.** Open this view when system responsibilities must be decomposed before assigning them to hardware, software, people, or services.
-
-**Work through the view**
-
-1. **Ask:** What transformations and functions are necessary? How are they decomposed and connected?
-2. **Represent:** Model functions, inputs, outputs, controls, dependencies, and proposed allocations without embedding unnecessary physical decisions.
-   - **Relevant model families:** [Functional architecture models](#src-sv-6-functional-architecture-models); [Behavioral and dynamic models](#src-sv-7-behavioral-and-dynamic-models); [Allocation and traceability models](#src-sv-13-allocation-traceability-and-consistency-models).
-3. **Evaluate:** Test functional completeness, allocation feasibility, and performance obligations.
-   - **Start with:** [Functional allocation](#src-an-27-functional-analysis-and-allocation); [Requirements and traceability](#src-an-28-requirements-analysis-quality-allocation-and-traceability); [Performance budgets and margins](#src-an-30-performance-budgeting-margins-and-robustness-analysis).
-   - **Extend the investigation when needed:** [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [Optimization](#src-an-37-optimization-allocation-scheduling-routing-and-network-analysis).
-
-4. **Carry forward:** Functional decomposition, logical interfaces, and requirement-to-function relationships.
-
-**Example in the service-system case:** Separate “accept request,” “prioritize request,” and “provide service” before deciding which is manual or automated.
-
-**Common mistake:** A list of physical components does not substitute for a logical functional architecture.
-
-**V lifecycle touchpoints:** [Concept exploration](#src-an-4-feasibility-and-concept-exploration); [Requirements definition](#src-an-6-system-requirements-definition); [Architecture](#src-an-7-architecture-and-high-level-design).
-
-##### Detailed engagement questions
-
-1. What functions must the system perform?
-2. What is the top-level system function?
-3. How are functions decomposed?
-4. What inputs does each function consume?
-5. What outputs does each function produce?
-6. What controls or constraints govern each function?
-7. What resources or mechanisms enable each function?
-8. What functions transform information, energy, material, or signals?
-9. Which functions are mandatory, optional, or conditional?
-10. Which functions happen sequentially?
-11. Which functions happen concurrently?
-12. Which functions are triggered by events?
-13. Which functions support which operational activities?
-14. Which requirements does each function satisfy?
-15. Which functions are safety-critical, security-critical, or mission-critical?
-16. Which functions are allocated to hardware, software, humans, services, or procedures?
-17. What functional dependencies exist?
-18. What functional interfaces exist?
-19. Are any functions missing, duplicated, or misplaced?
-20. Can the logical architecture support alternative physical implementations?
-
-<a id="src-sv-supporting-model-and-diagram-classes-4"></a>
-##### Models and diagrams
-
-- [Functional architecture models](#src-sv-6-functional-architecture-models)
-- [Behavioral and dynamic models](#src-sv-7-behavioral-and-dynamic-models)
-- [Allocation, traceability, and consistency models](#src-sv-13-allocation-traceability-and-consistency-models)
-
-<a id="src-sv-6-functional-architecture-models"></a>
-###### Functional architecture models
-
-These answer: **What must the system do?**
-
-Functional architecture is often solution-independent or semi-logical: it decomposes required transformations and responsibilities before committing to physical implementation.
-
-| Model / diagram                        | Purpose                                                      | Common notation                               |
-| -------------------------------------- | ------------------------------------------------------------ | --------------------------------------------- |
-| Functional decomposition               | Breaks top-level functions into subfunctions                 | Function tree, FAST, SysML activity hierarchy |
-| Functional flow block diagram          | Sequences functions and alternatives                         | FFBD                                          |
-| Enhanced functional flow block diagram | Adds triggering, data, timing, control                       | EFFBD                                         |
-| IDEF0 model                            | Functions with inputs, controls, outputs, mechanisms         | IDEF0                                         |
-| Activity diagram                       | Functional behavior, flows, decisions, concurrency           | SysML/UML activity                            |
-| Data flow diagram                      | Functions/processes and data stores/flows                    | DFD                                           |
-| Function allocation matrix             | Allocates functions to components, roles, software, hardware | N², allocation table                          |
-| Functional interface diagram           | Interactions among functions                                 | N², activity/object flows                     |
-| Function-to-requirement trace          | Shows which functions satisfy which requirements             | Traceability matrix                           |
-| Function-to-state mapping              | Functions available in modes/states                          | Mode/function matrix                          |
-| Control flow model                     | Logic and decision flow among functions                      | Activity, flowchart, control block diagram    |
-| Signal flow diagram                    | Processing or control signal transformations                 | Signal flow graph, Simulink                   |
-| Logical architecture diagram           | Logical subsystems/functions before physical design          | SysML blocks, logical components              |
-| Functional chain / end-to-end thread   | Functions involved in a mission or feature                   | Activity/sequence hybrid                      |
-
-<a id="src-sv-16-behavioral--dynamic-view"></a>
-<a id="guide-view-1-6"></a>
-#### Behavioral / Dynamic View
-
-> **Core question:** How does the system behave over time?
-
-**When to use it.** Open this view when sequence, concurrency, state, timing, exception handling, or recovery behavior matters.
-
-**Work through the view**
-
-1. **Ask:** What events cause state changes, and what happens when events arrive late, simultaneously, or not at all?
-2. **Represent:** Describe states, transitions, interactions, timing, and fault/recovery paths.
-   - **Relevant model families:** [Behavioral and dynamic models](#src-sv-7-behavioral-and-dynamic-models); [Operational architecture models](#src-sv-4-operational-architecture-models); [Verification, validation, and test models](#src-sv-14-verification-validation-and-test-models).
-3. **Evaluate:** Examine interactions, timing, exception paths, concurrency, and recovery behavior.
-   - **Start with:** [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [FMEA/FMECA](#src-an-32-fmea-and-fmeca); [Simulation](#src-an-36-discrete-event-agent-based-system-dynamics-and-hybrid-simulation).
-   - **Extend the investigation when needed:** [Functional allocation](#src-an-27-functional-analysis-and-allocation); [Fault-tree and safety](#src-an-33-fault-tree-event-tree-hazard-and-safety-control-analysis); [Security and resilience](#src-an-34-security-threat-vulnerability-and-resilience-analysis).
-
-4. **Carry forward:** State and sequence models, timing constraints, degraded modes, and testable behavior rules.
-
-**Example in the service-system case:** A request moves through received → queued → assigned → completed; a lost connection invokes recovery.
-
-**Common mistake:** A functional hierarchy shows what happens, but does not necessarily show when or in what state.
-
-**V lifecycle touchpoints:** [ConOps](#src-an-5-stakeholder-needs-and-concept-of-operations); [Architecture](#src-an-7-architecture-and-high-level-design); [Detailed design](#src-an-8-subsystem-and-detailed-design); [Component verification](#src-an-10-unit-and-component-verification); [Integration](#src-an-11-integration-and-integration-verification).
-
-##### Detailed engagement questions
-
-1. What events can occur?
-2. What states or modes can the system be in?
-3. What causes transitions between states?
-4. What behavior occurs in each state?
-5. What behavior occurs during transitions?
-6. What are the normal behavior sequences?
-7. What are the abnormal or exception sequences?
-8. What happens when inputs arrive out of order?
-9. What happens when an expected event does not occur?
-10. What timing constraints apply?
-11. What concurrency exists?
-12. What synchronization is required?
-13. What race conditions or deadlocks are possible?
-14. What are the startup, shutdown, reset, and recovery behaviors?
-15. What degraded modes exist?
-16. What emergency behaviors exist?
-17. How does the system respond to faults?
-18. How does the system respond to operator commands?
-19. How does the system behave under high load or stress?
-20. Is the behavior deterministic, probabilistic, adaptive, or emergent?
-
-<a id="src-sv-supporting-model-and-diagram-classes-5"></a>
-##### Models and diagrams
-
-- [Behavioral and dynamic models](#src-sv-7-behavioral-and-dynamic-models)
-- [Operational architecture models](#src-sv-4-operational-architecture-models)
-- [Verification, validation, and test models](#src-sv-14-verification-validation-and-test-models)
-
-<a id="src-sv-7-behavioral-and-dynamic-models"></a>
-###### Behavioral and dynamic models
-
-These answer: **How does the system behave over time?**
-
-| Model / diagram                 | Purpose                                           | Common notation                                        |
-| ------------------------------- | ------------------------------------------------- | ------------------------------------------------------ |
-| Sequence diagram                | Time-ordered messages among actors/components     | UML/SysML sequence                                     |
-| Communication diagram           | Interactions emphasizing links rather than time   | UML communication                                      |
-| State machine diagram           | States, events, transitions, guards, actions      | SysML/UML state machine                                |
-| State transition table          | Tabular state/event behavior                      | State table                                            |
-| Mode model                      | System modes and mode transitions                 | State machine, mode table                              |
-| Activity diagram                | Behavior flow, concurrency, decisions             | SysML/UML                                              |
-| Timing diagram                  | Value/state changes over time                     | UML timing diagram                                     |
-| Event trace diagram             | Events across entities                            | DoDAF OV-6c/SV-10c                                     |
-| Scenario model                  | Specific path through behavior                    | Use case scenario, sequence                            |
-| Interaction overview diagram    | High-level control among interactions             | UML                                                    |
-| Petri net                       | Concurrency, synchronization, resource contention | Petri net                                              |
-| Discrete event simulation model | Queueing, events, resource use                    | DES tools                                              |
-| System dynamics model           | Feedback loops, accumulations, delays             | Causal loop, stock-and-flow                            |
-| Agent-based model               | Autonomous agents and emergent behavior           | ABM                                                    |
-| Markov model                    | Probabilistic state transitions                   | Markov chain/MDP                                       |
-| Hybrid automaton                | Continuous plus discrete behavior                 | Formal methods/control                                 |
-| Executable architecture model   | Simulatable integrated structure/behavior         | SysML parametric/executable, Cameo, Rhapsody, Simulink |
-
-<a id="src-sv-17-information--data-view"></a>
-<a id="guide-view-1-7"></a>
-#### Information / Data View
-
-> **Core question:** What information exists, flows, changes, and is governed?
-
-**When to use it.** Open this view when information semantics, quality, exchange, retention, ownership, or authoritative sources influence the system.
-
-**Work through the view**
-
-1. **Ask:** What data exists, who owns it, how is it transformed, and what happens when it is missing or inconsistent?
-2. **Represent:** Model information entities, schemas, flows, lineage, and responsibilities.
-   - **Relevant model families:** [Information and data models](#src-sv-8-information-and-data-architecture-models); [Interface and integration models](#src-sv-11-interface-and-integration-models); [Software architecture models](#src-sv-17-software-architecture-models).
-3. **Evaluate:** Test data consistency, ownership, integration, and protection obligations.
-   - **Start with:** [Stakeholder and boundary](#src-an-17-stakeholder-context-and-boundary-analysis); [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [Security and resilience](#src-an-34-security-threat-vulnerability-and-resilience-analysis).
-   - **Extend the investigation when needed:** [Demand forecasting](#src-an-20-demand-workload-and-forecasting-analysis); [Requirements and traceability](#src-an-28-requirements-analysis-quality-allocation-and-traceability).
-
-4. **Carry forward:** Data definitions, authoritative sources, information exchange needs, and integrity/security constraints.
-
-**Example in the service-system case:** The appointment record and service-completion record need a consistent identity and source of truth.
-
-**Common mistake:** An information exchange is not fully specified by naming the sending and receiving applications.
-
-**V lifecycle touchpoints:** [Architecture](#src-an-7-architecture-and-high-level-design); [Integration](#src-an-11-integration-and-integration-verification).
-
-##### Detailed engagement questions
-
-1. What data or information does the system use?
-2. What data does the system create?
-3. What data does the system store?
-4. What data does the system exchange?
-5. What are the key information entities?
-6. What is the authoritative source for each data element?
-7. Who owns the data?
-8. Who can create, read, update, or delete the data?
-9. What data quality requirements apply?
-10. What data formats, schemas, or standards apply?
-11. What metadata is required?
-12. What data is sensitive, classified, regulated, or private?
-13. What data retention rules apply?
-14. What data lineage must be tracked?
-15. What transformations are applied to data?
-16. What information is exchanged between operational nodes or system components?
-17. What data is needed for decisions?
-18. What happens if data is missing, late, corrupted, stale, or inconsistent?
-19. What semantic definitions must be shared across stakeholders?
-20. Does the data model support the required operations and analytics?
-
-<a id="src-sv-supporting-model-and-diagram-classes-6"></a>
-##### Models and diagrams
-
-- [Information and data architecture models](#src-sv-8-information-and-data-architecture-models)
-- [Interface and integration models](#src-sv-11-interface-and-integration-models)
-- [Software architecture models](#src-sv-17-software-architecture-models)
-
-<a id="src-sv-8-information-and-data-architecture-models"></a>
-###### Information and data architecture models
-
-These answer: **What information exists, where it flows, and how it is structured?**
-
-| Model / diagram                           | Purpose                                            | Common notation                 |
-| ----------------------------------------- | -------------------------------------------------- | ------------------------------- |
-| Conceptual data model                     | Business/domain information concepts               | ERD, UML class, SysML blocks    |
-| Logical data model                        | Entities, attributes, relationships, normalization | ERD, class diagram              |
-| Physical data model                       | Database tables, indexes, schemas                  | ERD, SQL schema                 |
-| Information exchange model                | Information exchanged between nodes/systems        | DoDAF OV-3, SV-6, UAF exchanges |
-| Data flow diagram                         | Data movement through processes/stores             | DFD                             |
-| Data lineage diagram                      | Origin, transformation, and consumption of data    | Data governance tools           |
-| CRUD matrix                               | Create/read/update/delete responsibilities         | Matrix                          |
-| Information lifecycle model               | Creation, use, retention, archival, deletion       | Data governance                 |
-| Message schema model                      | Message structure and constraints                  | JSON Schema, XML Schema, ASN.1  |
-| Ontology / semantic model                 | Formal vocabulary and relationships                | OWL/RDF, knowledge graph        |
-| Taxonomy                                  | Classification hierarchy                           | Tree/hierarchy                  |
-| Data dictionary                           | Definitions of data elements                       | Tabular model                   |
-| Data ownership model                      | Data stewards, owners, authoritative sources       | Matrix                          |
-| Data quality model                        | Accuracy, completeness, timeliness, quality rules  | Rules and metrics               |
-| Information security classification model | Sensitivity, releasability, handling rules         | Security architecture           |
-
-<a id="src-sv-18-service-view"></a>
-<a id="guide-view-1-8"></a>
-#### Service View
-
-> **Core question:** What services are provided and consumed?
-
-**When to use it.** Open this view when the system exposes or consumes services, contracts, APIs, or service-level commitments.
-
-**Work through the view**
-
-1. **Ask:** Which providers and consumers exist? What contracts, dependencies, latency, and failure behavior apply?
-2. **Represent:** Define services, operations, messages, orchestration, and service contracts.
-   - **Relevant model families:** [Service architecture models](#src-sv-9-service-architecture-models); [Interface and integration models](#src-sv-11-interface-and-integration-models); [Software architecture models](#src-sv-17-software-architecture-models).
-3. **Evaluate:** Check service responsibilities, contract reliability, capacity, and security.
-   - **Start with:** [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [Reliability/availability/maintainability](#src-an-31-reliability-availability-maintainability-and-supportability-analysis); [Security and resilience](#src-an-34-security-threat-vulnerability-and-resilience-analysis).
-   - **Extend the investigation when needed:** [Demand forecasting](#src-an-20-demand-workload-and-forecasting-analysis); [Capacity and throughput](#src-an-21-capacity-throughput-utilization-and-constraint-analysis).
-
-4. **Carry forward:** Service catalogue, consumer/provider dependencies, error behavior, and service-level expectations.
-
-**Example in the service-system case:** A notification service may be external even though it participates in a user-facing workflow.
-
-**Common mistake:** A service boundary is not automatically identical to a team boundary or deployment container.
-
-**V lifecycle touchpoints:** [Architecture](#src-an-7-architecture-and-high-level-design).
-
-##### Detailed engagement questions
-
-1. What services does the system provide?
-2. What services does the system consume?
-3. Who are the service providers?
-4. Who are the service consumers?
-5. What service contracts exist?
-6. What operations does each service expose?
-7. What messages, events, or APIs are exchanged?
-8. What service-level objectives apply?
-9. What availability, latency, throughput, or reliability is required?
-10. What authentication and authorization are required?
-11. What service dependencies exist?
-12. What happens if a service is unavailable?
-13. What services are reused from elsewhere?
-14. What services are newly developed?
-15. What services are external or third-party?
-16. What orchestration or choreography is required?
-17. What versioning strategy applies to services?
-18. How are services discovered, monitored, and governed?
-19. Which capabilities or operational activities does each service support?
-20. Are service boundaries aligned with ownership, data, and operational needs?
-
-<a id="src-sv-supporting-model-and-diagram-classes-7"></a>
-##### Models and diagrams
-
-- [Service architecture models](#src-sv-9-service-architecture-models)
-- [Interface and integration models](#src-sv-11-interface-and-integration-models)
-- [Software architecture models](#src-sv-17-software-architecture-models)
-
-<a id="src-sv-9-service-architecture-models"></a>
-###### Service architecture models
-
-These answer: **What services are provided, consumed, orchestrated, and governed?**
-
-| Model / diagram             | Purpose                                             | Common notation                       |
-| --------------------------- | --------------------------------------------------- | ------------------------------------- |
-| Service context diagram     | Service providers, consumers, external dependencies | UAF Services, SOA                     |
-| Service taxonomy            | Catalog of services                                 | Service catalog                       |
-| Service interface diagram   | Operations, endpoints, messages, contracts          | UML/SysML interfaces, OpenAPI         |
-| Service dependency diagram  | Dependencies among services                         | C4 container/component, service graph |
-| Service orchestration model | Centralized workflow of service calls               | BPMN, sequence                        |
-| Service choreography model  | Peer-to-peer event/message interactions             | BPMN choreography, sequence           |
-| API model                   | REST/gRPC/event APIs and schemas                    | OpenAPI, AsyncAPI, protobuf           |
-| Event model                 | Published/subscribed events and topics              | Event storming, AsyncAPI              |
-| Service-level model         | SLAs, SLOs, SLIs                                    | Reliability engineering               |
-| Service deployment model    | Where services run                                  | Kubernetes, cloud architecture        |
-| Service ownership model     | Teams owning services                               | Team topology, RACI                   |
-| Service portfolio roadmap   | Lifecycle of services                               | UAF Project / EA                      |
-
-<a id="src-sv-17-software-architecture-models"></a>
-###### Software architecture models
-
-These answer: **How is the software organized, deployed, and evolved?**
-
-| Model / diagram                   | Purpose                                        | Common notation      |
-| --------------------------------- | ---------------------------------------------- | -------------------- |
-| C4 context diagram                | Software system in its environment             | C4                   |
-| C4 container diagram              | Applications, services, databases, runtimes    | C4                   |
-| C4 component diagram              | Internal components of a container             | C4/UML               |
-| C4 code diagram                   | Classes/modules when useful                    | UML/class            |
-| UML class diagram                 | Types, attributes, operations, relationships   | UML                  |
-| UML component diagram             | Software components and dependencies           | UML                  |
-| UML package diagram               | Namespace/module organization                  | UML                  |
-| Deployment diagram                | Software artifacts on nodes                    | UML                  |
-| Sequence diagram                  | Runtime interactions                           | UML/SysML            |
-| State diagram                     | Stateful software behavior                     | UML                  |
-| Entity relationship diagram       | Data persistence structure                     | ERD                  |
-| API diagram                       | Endpoints and API dependencies                 | OpenAPI, AsyncAPI    |
-| Event-driven architecture diagram | Producers, topics, consumers                   | Kafka/event diagrams |
-| Microservice dependency graph     | Runtime/service dependencies                   | Service graph        |
-| Layered architecture diagram      | Presentation/domain/data/infrastructure layers | Layer diagram        |
-| Hexagonal architecture diagram    | Ports/adapters                                 | Ports-and-adapters   |
-| Clean architecture diagram        | Dependency direction and layers                | Concentric/layered   |
-| Domain-driven design context map  | Bounded contexts and relationships             | DDD                  |
-| Build/deployment pipeline diagram | CI/CD flow                                     | DevOps               |
-| Observability model               | Logs, metrics, traces, alerts                  | SRE diagrams         |
-
-<a id="src-sv-19-physical--structural-view"></a>
-<a id="guide-view-1-9"></a>
-#### Physical / Structural View
-
-> **Core question:** What is the system made of?
-
-**When to use it.** Open this view when you must decide what elements are built, purchased, installed, configured, or maintained.
-
-**Work through the view**
-
-1. **Ask:** What is the product or resource breakdown, and which connections and constraints affect realizability?
-2. **Represent:** Represent assemblies, components, physical or logical connectors, resource budgets, and configurations.
-   - **Relevant model families:** [Physical and resource models](#src-sv-10-physical-structural-and-resource-architecture-models); [Software architecture models](#src-sv-17-software-architecture-models); [Deployment and sustainment models](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models).
-3. **Evaluate:** Evaluate physical feasibility, allocation choices, resource margins, and supportability.
-   - **Start with:** [Functional allocation](#src-an-27-functional-analysis-and-allocation); [Performance budgets and margins](#src-an-30-performance-budgeting-margins-and-robustness-analysis); [Reliability/availability/maintainability](#src-an-31-reliability-availability-maintainability-and-supportability-analysis).
-   - **Extend the investigation when needed:** [Trade-space and alternatives](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis); [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [FMEA/FMECA](#src-an-32-fmea-and-fmeca); [Fault-tree and safety](#src-an-33-fault-tree-event-tree-hazard-and-safety-control-analysis).
-
-4. **Carry forward:** Element breakdown, component-to-function allocations, and physical resource constraints.
-
-**Example in the service-system case:** Staffed positions, terminals, network connectivity, and a request-processing service are distinct system elements.
-
-**Common mistake:** A physically feasible decomposition can still fail operational or functional needs.
-
-**V lifecycle touchpoints:** [Concept exploration](#src-an-4-feasibility-and-concept-exploration); [Architecture](#src-an-7-architecture-and-high-level-design); [Detailed design](#src-an-8-subsystem-and-detailed-design); [Implementation](#src-an-9-implementation-build-procure-and-configure); [Integration](#src-an-11-integration-and-integration-verification).
-
-##### Detailed engagement questions
-
-1. What are the major system elements?
-2. How is the system decomposed into subsystems, components, parts, or assemblies?
-3. What hardware exists?
-4. What software exists?
-5. What human elements, facilities, tools, or support equipment exist?
-6. What physical connections exist between elements?
-7. What logical connections exist between elements?
-8. What ports, connectors, buses, networks, or physical interfaces exist?
-9. What is the product breakdown structure?
-10. What are the critical components?
-11. What components are reused, acquired, modified, or newly developed?
-12. What components are replaceable, upgradeable, or configurable?
-13. What mass, volume, power, thermal, and environmental constraints apply?
-14. What redundancy or fault tolerance is built into the structure?
-15. What physical layout constraints exist?
-16. What component dependencies exist?
-17. Which components perform which functions?
-18. Which requirements are allocated to which components?
-19. What variants or configurations exist?
-20. Is the structure feasible to build, integrate, test, maintain, and sustain?
-
-<a id="src-sv-supporting-model-and-diagram-classes-8"></a>
-##### Models and diagrams
-
-- [Physical, structural, and resource architecture models](#src-sv-10-physical-structural-and-resource-architecture-models)
-- [Software architecture models](#src-sv-17-software-architecture-models)
-- [Deployment, operations, sustainment, and lifecycle models](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models)
-
-<a id="src-sv-10-physical-structural-and-resource-architecture-models"></a>
-###### Physical, structural, and resource architecture models
-
-These answer: **What is the system made of?**
-
-SysML structure is commonly represented using block definition and internal block diagrams. SysML v2 is described by OMG as improving precision, expressiveness, usability, interoperability, and extensibility over SysML v1. ([OMG][SV-5])
-
-| Model / diagram                    | Purpose                                                  | Common notation               |
-| ---------------------------------- | -------------------------------------------------------- | ----------------------------- |
-| Product breakdown structure        | Hierarchical decomposition of product/system elements    | PBS                           |
-| System breakdown structure         | System/subsystem/component hierarchy                     | SBS, SysML BDD                |
-| Block definition diagram           | Types, parts, properties, associations                   | SysML BDD                     |
-| Internal block diagram             | Internal composition, ports, connectors, flows           | SysML IBD                     |
-| Component diagram                  | Software or logical components and dependencies          | UML component, C4 component   |
-| Deployment diagram                 | Nodes, devices, execution environments, artifacts        | UML deployment                |
-| Network topology diagram           | Nodes, links, routing, zones                             | Network architecture          |
-| Mechanical layout                  | Physical arrangement, geometry, packaging                | CAD, layout drawings          |
-| Electrical architecture            | Power, signals, buses, grounding                         | Schematics, wiring diagrams   |
-| Wiring/interconnect diagram        | Harnesses, connectors, pinouts                           | Electrical CAD, ICD           |
-| Piping and instrumentation diagram | Process equipment, sensors, control loops                | P&ID                          |
-| Bill of materials model            | Parts, assemblies, quantities                            | PLM/BOM                       |
-| Mass properties model              | Weight, center of gravity, inertia                       | CAD/analysis                  |
-| Thermal architecture               | Heat sources, sinks, thermal paths                       | Thermal network               |
-| Power architecture                 | Sources, loads, distribution, budgets                    | Power tree, load analysis     |
-| Communications architecture        | Radios, links, protocols, bandwidth                      | Link diagrams, network models |
-| Hardware/software allocation       | Maps software to processors/devices                      | Deployment/allocation matrix  |
-| Physical interface model           | Mechanical, electrical, thermal, fluid, human interfaces | ICD, interface diagrams       |
-| Facilities/site layout             | Buildings, rooms, racks, installation environment        | Site plan, rack elevation     |
-| Logistics/support equipment model  | Support systems, spares, tools                           | Supportability model          |
-
-<a id="src-sv-110-interface-view"></a>
-<a id="guide-view-1-10"></a>
-#### Interface View
-
-> **Core question:** How do system elements interact across boundaries?
-
-**When to use it.** Open this view when ownership, contracts, flow compatibility, or timing across system boundaries is a significant risk.
-
-**Work through the view**
-
-1. **Ask:** Who exchanges what with whom? Under which schema, timing, protocol, and failure conditions?
-2. **Represent:** Document ports, connectors, interface control definitions, and integration dependencies.
-   - **Relevant model families:** [Interface and integration models](#src-sv-11-interface-and-integration-models); [Information and data models](#src-sv-8-information-and-data-architecture-models); [Service architecture models](#src-sv-9-service-architecture-models).
-3. **Evaluate:** Examine interface compatibility, contract completeness, failure behavior, and integration risk.
-   - **Start with:** [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [FMEA/FMECA](#src-an-32-fmea-and-fmeca); [Verification coverage and evidence closure](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis).
-   - **Extend the investigation when needed:** [Performance budgets and margins](#src-an-30-performance-budgeting-margins-and-robustness-analysis); [Security and resilience](#src-an-34-security-threat-vulnerability-and-resilience-analysis).
-
-4. **Carry forward:** Interface baseline, ICDs or equivalent contracts, and prioritized integration risks.
-
-**Example in the service-system case:** The kiosk-to-queue interface must agree on request IDs, retry behavior, and stale updates.
-
-**Common mistake:** Two elements can each pass unit tests while their shared interface still fails.
-
-**V lifecycle touchpoints:** [Requirements definition](#src-an-6-system-requirements-definition); [Architecture](#src-an-7-architecture-and-high-level-design); [Detailed design](#src-an-8-subsystem-and-detailed-design); [Integration](#src-an-11-integration-and-integration-verification).
-
-##### Detailed engagement questions
-
-1. What interfaces exist?
-2. Which interfaces cross the system boundary?
-3. Which interfaces are internal?
-4. Who owns each interface?
-5. What elements are connected by each interface?
-6. What information, energy, force, material, signal, or control passes through each interface?
-7. What are the interface protocols, formats, and standards?
-8. What timing, latency, frequency, or synchronization constraints apply?
-9. What physical connector, pinout, or mechanical interface is required?
-10. What electrical characteristics apply?
-11. What API or message schema applies?
-12. What error handling is required?
-13. What security controls apply at the interface?
-14. What happens if the interface fails?
-15. What interface assumptions are being made?
-16. What interface dependencies affect integration order?
-17. Which interfaces are most volatile or risky?
-18. Are all interfaces documented in an ICD or equivalent?
-19. Are interface changes governed?
-20. Have both sides of every interface agreed to the contract?
-
-<a id="src-sv-supporting-model-and-diagram-classes-9"></a>
-##### Models and diagrams
-
-- [Interface and integration models](#src-sv-11-interface-and-integration-models)
-- [Information and data architecture models](#src-sv-8-information-and-data-architecture-models)
-- [Service architecture models](#src-sv-9-service-architecture-models)
-
-<a id="src-sv-11-interface-and-integration-models"></a>
-###### Interface and integration models
-
-These answer: **How do elements connect and interact?**
-
-| Model / diagram                  | Purpose                                          | Common notation                 |
-| -------------------------------- | ------------------------------------------------ | ------------------------------- |
-| Interface context diagram        | All external interfaces of system of interest    | Context + interface annotations |
-| Interface control document/model | Authoritative interface specification            | ICD                             |
-| N² diagram                       | Pairwise interactions among functions/components | N-squared                       |
-| Interface matrix                 | Interfaces by source/target/type                 | Matrix                          |
-| Port and connector diagram       | Ports, flows, connectors, item flows             | SysML IBD                       |
-| API contract                     | Operations, inputs, outputs, errors              | OpenAPI, gRPC, WSDL             |
-| Message sequence diagram         | Message timing and ordering                      | Sequence diagram                |
-| Protocol stack diagram           | Layered communication protocols                  | OSI-like stack                  |
-| Signal list / pinout model       | Electrical signals, pins, connectors             | Wiring tables                   |
-| Data exchange specification      | Exchanged data elements and formats              | XSD, JSON Schema, ASN.1         |
-| Mechanical interface drawing     | Mating dimensions, tolerances, loads             | CAD/drawing                     |
-| Human-machine interface flow     | Screens, controls, operator interactions         | Wireframes, UX flow             |
-| Integration dependency graph     | Build/integration order and dependencies         | Dependency graph                |
-| Interface risk matrix            | Volatility, ownership, criticality of interfaces | Matrix                          |
-
-### Obligations, claims, and engineering evidence
-
-Use these views to connect needs to implementation, justify quantitative choices, identify assurance concerns, and establish objective evidence. They are relevant during definition and testing—not only at the end.
-
-<a id="src-sv-111-allocation--traceability-view"></a>
-<a id="guide-view-1-11"></a>
-#### Allocation / Traceability View
-
-> **Core question:** How do requirements, functions, behaviors, components, tests, and risks connect?
-
-**When to use it.** Open this view when you must establish completeness, consistency, accountability, or change impact across engineering artifacts.
-
-**Work through the view**
-
-1. **Ask:** Which need produced this requirement? Which function, component, test, risk, and decision connect to it?
-2. **Represent:** Build typed requirement/function/element/test relationships and maintain bidirectional links.
-   - **Relevant model families:** [Allocation and traceability models](#src-sv-13-allocation-traceability-and-consistency-models); [Requirements and specification models](#src-sv-12-requirements-and-specification-models); [Verification, validation, and test models](#src-sv-14-verification-validation-and-test-models).
-3. **Evaluate:** Check completeness of requirement-to-design-to-evidence relationships and change impacts.
-   - **Start with:** [Requirements and traceability](#src-an-28-requirements-analysis-quality-allocation-and-traceability); [Interface and integration](#src-an-29-interface-dependency-and-integration-analysis); [Verification coverage and evidence closure](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis).
-   - **Extend the investigation when needed:** [Functional allocation](#src-an-27-functional-analysis-and-allocation).
-
-4. **Carry forward:** Traceability matrix, gap and orphan checks, and impact analysis for changes.
-
-**Example in the service-system case:** A waiting-time requirement links to the service function, assigned positions, capacity analysis, and verification test.
-
-**Common mistake:** A list of links without defined relation types can appear complete while hiding inconsistencies.
-
-**V lifecycle touchpoints:** [Requirements definition](#src-an-6-system-requirements-definition); [Architecture](#src-an-7-architecture-and-high-level-design); [Implementation](#src-an-9-implementation-build-procure-and-configure); [Retirement](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer).
-
-##### Detailed engagement questions
-
-1. Which requirements trace to which stakeholder needs?
-2. Which requirements trace to which capabilities?
-3. Which functions satisfy which requirements?
-4. Which components perform which functions?
-5. Which behaviors realize which functions?
-6. Which interfaces support which functions or behaviors?
-7. Which tests verify which requirements?
-8. Which analyses validate which performance claims?
-9. Which risks affect which requirements or components?
-10. Which hazards are controlled by which design features?
-11. Which security threats are mitigated by which controls?
-12. Are there requirements with no allocated function or component?
-13. Are there components with no allocated requirement?
-14. Are there functions with no operational justification?
-15. Are there tests with no requirement?
-16. Are there requirements with no verification method?
-17. Are allocations one-to-one, one-to-many, or many-to-many?
-18. Are trace links current after design changes?
-19. What is the impact of changing this requirement, function, interface, or component?
-20. Can we demonstrate end-to-end traceability from mission need to verified solution?
-
-<a id="src-sv-supporting-model-and-diagram-classes-10"></a>
-##### Models and diagrams
-
-- [Allocation, traceability, and consistency models](#src-sv-13-allocation-traceability-and-consistency-models)
-- [Requirements and specification models](#src-sv-12-requirements-and-specification-models)
-- [Verification, validation, and test models](#src-sv-14-verification-validation-and-test-models)
-
-<a id="src-sv-13-allocation-traceability-and-consistency-models"></a>
-###### Allocation, traceability, and consistency models
-
-These answer: **How do the views connect?**
-
-| Model / diagram                     | Purpose                                                                   |
-| ----------------------------------- | ------------------------------------------------------------------------- |
-| Requirement-to-function allocation  | Shows what functions satisfy requirements                                 |
-| Function-to-component allocation    | Shows which components perform which functions                            |
-| Function-to-interface allocation    | Shows which interfaces support each function                              |
-| Behavior-to-structure allocation    | Maps activities/states/interactions to blocks/components                  |
-| Logical-to-physical allocation      | Maps logical architecture to physical implementation                      |
-| Operational-to-functional mapping   | Maps operational activities to system functions                           |
-| Capability-to-system mapping        | Maps capabilities to enabling systems/resources                           |
-| Requirement-to-verification mapping | Ensures every requirement is verified                                     |
-| Risk-to-requirement mapping         | Links risks and mitigations to requirements/design                        |
-| Hazard-to-control mapping           | Links hazards to safety controls                                          |
-| Decision-to-architecture mapping    | Links architecture decisions to affected elements                         |
-| Variant/configuration mapping       | Shows which elements appear in which product variants                     |
-| Traceability matrix                 | Tabular cross-reference among model elements                              |
-| Dependency graph                    | Network of dependencies among requirements, components, tests, interfaces |
-
-This is the “glue” of MBSE. Without allocation and traceability, the views become disconnected pictures.
-
-<a id="src-sv-112-requirements--needs-view"></a>
-<a id="guide-view-1-12"></a>
-#### Requirements / Needs View
-
-> **Core question:** What must the system satisfy?
-
-**When to use it.** Open this view when needs must be converted into specific, necessary, feasible, and verifiable obligations.
-
-**Work through the view**
-
-1. **Ask:** What shall the system do and under what conditions, within what threshold or tolerance?
-2. **Represent:** Represent requirements hierarchy, performance and quality scenarios, allocations, and acceptance criteria.
-   - **Relevant model families:** [Requirements and specification models](#src-sv-12-requirements-and-specification-models); [Stakeholder, context, and environment models](#src-sv-3-stakeholder-context-and-environment-models); [Allocation and traceability models](#src-sv-13-allocation-traceability-and-consistency-models).
-3. **Evaluate:** Challenge requirement necessity, measurability, feasibility, and verification readiness.
-   - **Start with:** [Requirements and traceability](#src-an-28-requirements-analysis-quality-allocation-and-traceability); [Performance budgets and margins](#src-an-30-performance-budgeting-margins-and-robustness-analysis); [Verification coverage and evidence closure](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis).
-   - **Extend the investigation when needed:** [Mission/capability gap](#src-an-16-mission-needs-capability-and-gap-analysis).
-
-4. **Carry forward:** Baselined requirements, measurable thresholds, constraints, and verification intentions.
-
-**Example in the service-system case:** “At least 95% of requests begin service within 10 minutes during defined peak conditions” is measurable.
-
-**Common mistake:** “Fast and user-friendly” is not a verifiable system requirement without conditions and measures.
-
-**V lifecycle touchpoints:** [Requirements definition](#src-an-6-system-requirements-definition); [Detailed design](#src-an-8-subsystem-and-detailed-design); [System verification](#src-an-12-system-verification).
-
-##### Detailed engagement questions
-
-1. What stakeholder needs have been identified?
-2. Are the needs clear and agreed upon?
-3. What are the system requirements?
-4. What are the functional requirements?
-5. What are the performance requirements?
-6. What are the interface requirements?
-7. What are the safety, security, reliability, maintainability, and usability requirements?
-8. What constraints are imposed by regulation, policy, environment, or standards?
-9. Are requirements necessary?
-10. Are requirements unambiguous?
-11. Are requirements feasible?
-12. Are requirements verifiable?
-13. Are requirements atomic and properly scoped?
-14. Are requirements prioritized?
-15. What assumptions underlie the requirements?
-16. Which requirements conflict with each other?
-17. Which requirements are derived from architecture or analysis?
-18. Which requirements are allocated to subsystems?
-19. What acceptance criteria apply?
-20. What changes would invalidate or alter these requirements?
-
-<a id="src-sv-supporting-model-and-diagram-classes-11"></a>
-##### Models and diagrams
-
-- [Requirements and specification models](#src-sv-12-requirements-and-specification-models)
-- [Stakeholder, context, and environment models](#src-sv-3-stakeholder-context-and-environment-models)
-- [Allocation, traceability, and consistency models](#src-sv-13-allocation-traceability-and-consistency-models)
-
-<a id="src-sv-12-requirements-and-specification-models"></a>
-###### Requirements and specification models
-
-These answer: **What must be true for the system to be acceptable?**
-
-| Model / diagram                | Purpose                                             | Common notation                  |
-| ------------------------------ | --------------------------------------------------- | -------------------------------- |
-| Requirements hierarchy         | Parent/child decomposition of requirements          | SysML requirement diagram, DOORS |
-| Requirement diagram            | Requirements and relationships                      | SysML requirement diagram        |
-| Stakeholder needs model        | Needs, expectations, problem statements             | Needs hierarchy                  |
-| Use case model                 | Functional goals and actors                         | UML/SysML use case               |
-| Quality attribute scenario     | Stimulus, environment, response, measure            | SEI-style QAS                    |
-| Constraint model               | Physical, regulatory, interface, design constraints | Requirements model               |
-| Measures model                 | MOEs, MOPs, TPMs, KPIs                              | Metrics tree                     |
-| Requirement-to-function trace  | Requirements satisfied by functions                 | Trace matrix                     |
-| Requirement-to-component trace | Requirements allocated to physical/logical elements | Trace matrix                     |
-| Requirement-to-test trace      | Verification coverage                               | VCRM/RTM                         |
-| Requirements dependency graph  | Derive/refine/satisfy/verify relationships          | SysML                            |
-| Requirements conflict matrix   | Identifies competing requirements                   | Trade/conflict matrix            |
-| Acceptance criteria model      | Conditions for acceptance                           | Testable criteria                |
-| Regulatory compliance matrix   | Requirements mapped to standards/regulations        | Compliance matrix                |
-
-<a id="src-sv-113-verification-validation-and-test-view"></a>
-<a id="guide-view-1-13"></a>
-#### Verification, Validation, and Test View
-
-> **Core question:** How will we prove the system is correct and useful?
-
-**When to use it.** Open this view when you must plan, conduct, or review verification/validation and decide whether evidence is sufficient.
-
-**Work through the view**
-
-1. **Ask:** How will every requirement be demonstrated, and how will intended stakeholder outcomes be evaluated?
-2. **Represent:** Define test cases, test environments, coverage, verification cross-references, and operational validation scenarios.
-   - **Relevant model families:** [Verification, validation, and test models](#src-sv-14-verification-validation-and-test-models); [Requirements and specification models](#src-sv-12-requirements-and-specification-models); [Performance and trade-study models](#src-sv-15-performance-analysis-and-trade-study-models).
-3. **Evaluate:** Evaluate coverage, evidence sufficiency, and whether operational validation addresses the need.
-   - **Start with:** [Experimental design / statistical verification](#src-an-40-design-of-experiments-hypothesis-testing-and-statistical-verification); [Verification coverage and evidence closure](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis); [Operational validation](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis).
-   - **Extend the investigation when needed:** [Reliability demonstration](#src-an-41-reliability-demonstration-life-data-and-accelerated-testing-analysis).
-
-4. **Carry forward:** Evidence plan, requirement-level closure, anomalies, and stakeholder acceptance findings.
-
-**Example in the service-system case:** A controlled throughput test verifies capacity; a pilot with real users validates improved access.
-
-**Common mistake:** Passing technical tests does not by itself establish successful operation or user value.
-
-**V lifecycle touchpoints:** [Requirements definition](#src-an-6-system-requirements-definition); [Detailed design](#src-an-8-subsystem-and-detailed-design); [Component verification](#src-an-10-unit-and-component-verification); [Integration](#src-an-11-integration-and-integration-verification); [System verification](#src-an-12-system-verification); [Validation / transition](#src-an-13-system-validation-and-transition).
-
-##### Detailed engagement questions
-
-1. How will each requirement be verified?
-2. Will verification use inspection, analysis, demonstration, or test?
-3. What test cases are needed?
-4. What validation scenarios are needed?
-5. What evidence is required for acceptance?
-6. What test environments are required?
-7. What simulators, emulators, test benches, or prototypes are required?
-8. What instrumentation is needed?
-9. What data must be collected during testing?
-10. What are the pass/fail criteria?
-11. What requirements are not yet verifiable?
-12. What requirements lack test coverage?
-13. What functions, states, modes, and interfaces must be tested?
-14. What abnormal, degraded, fault, or emergency cases must be tested?
-15. What regression testing is required after changes?
-16. What qualification or certification evidence is required?
-17. Who witnesses or approves verification?
-18. How will validation confirm stakeholder needs, not just requirements?
-19. What risks remain after verification?
-20. What is the relationship between model-based analysis, simulation, and physical test?
-
-<a id="src-sv-supporting-model-and-diagram-classes-12"></a>
-##### Models and diagrams
-
-- [Verification, validation, and test models](#src-sv-14-verification-validation-and-test-models)
-- [Requirements and specification models](#src-sv-12-requirements-and-specification-models)
-- [Performance, analysis, and trade-study models](#src-sv-15-performance-analysis-and-trade-study-models)
-
-<a id="src-sv-14-verification-validation-and-test-models"></a>
-###### Verification, validation, and test models
-
-These answer: **How will we prove the system is right and fit for purpose?**
-
-| Model / diagram                      | Purpose                                                         | Common notation                            |
-| ------------------------------------ | --------------------------------------------------------------- | ------------------------------------------ |
-| Verification cross-reference matrix  | Requirements mapped to verification method and evidence         | VCRM                                       |
-| Test architecture                    | Test environments, equipment, simulators, interfaces            | Test system diagram                        |
-| Test case model                      | Test objectives, inputs, expected results                       | SysML verification case, test procedures   |
-| Verification case                    | Formal model of how a requirement is verified                   | SysML v2 verification cases                |
-| Validation scenario                  | Stakeholder/mission scenario used to validate need satisfaction | Operational scenario                       |
-| Test sequence diagram                | Ordered test interactions                                       | Sequence diagram                           |
-| Test coverage matrix                 | Coverage of requirements, states, functions, code               | Matrix                                     |
-| Inspection/analysis/demo/test matrix | Verification method by requirement                              | V&V matrix                                 |
-| Digital twin validation model        | Compares simulated vs observed system behavior                  | Simulation/data model                      |
-| Acceptance test model                | End-user acceptance flow                                        | UAT scripts, scenarios                     |
-| Qualification model                  | Qualification levels, environments, pass/fail criteria          | Qualification matrix                       |
-| Fault injection test model           | Tests failure handling and resilience                           | Fault model/test scenario                  |
-| Simulation testbench                 | Model used to execute scenarios                                 | Simulink, Modelica, SysML executable model |
-
-<a id="src-sv-114-analysis--performance--simulation-view"></a>
-<a id="guide-view-1-14"></a>
-#### Analysis / Performance / Simulation View
-
-> **Core question:** How well does the system perform, and what tradeoffs matter?
-
-**When to use it.** Open this view when a design claim requires numerical support or several alternatives must be compared quantitatively.
-
-**Work through the view**
-
-1. **Ask:** What drives performance and cost, which assumptions dominate, and where is the margin?
-2. **Represent:** Construct performance budgets, parametric models, trade spaces, simulations, and sensitivity models.
-   - **Relevant model families:** [Performance and trade-study models](#src-sv-15-performance-analysis-and-trade-study-models); [Behavioral and dynamic models](#src-sv-7-behavioral-and-dynamic-models); [Safety, security, and assurance models](#src-sv-16-safety-security-resilience-and-assurance-models).
-3. **Evaluate:** Quantify performance, tradeoffs, uncertainty, and the robustness of selected margins.
-   - **Start with:** [Capacity and throughput](#src-an-21-capacity-throughput-utilization-and-constraint-analysis); [Queueing and waiting time](#src-an-22-queueing-and-waiting-time-analysis); [Risk and sensitivity](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis).
-   - **Extend the investigation when needed:** [Demand forecasting](#src-an-20-demand-workload-and-forecasting-analysis); [Trade-space and alternatives](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis); [Performance budgets and margins](#src-an-30-performance-budgeting-margins-and-robustness-analysis); [Reliability/availability/maintainability](#src-an-31-reliability-availability-maintainability-and-supportability-analysis); [Simulation](#src-an-36-discrete-event-agent-based-system-dynamics-and-hybrid-simulation); [Optimization](#src-an-37-optimization-allocation-scheduling-routing-and-network-analysis); [Experimental design / statistical verification](#src-an-40-design-of-experiments-hypothesis-testing-and-statistical-verification).
-
-4. **Carry forward:** Predicted performance ranges, trade results, recommended resource targets, and model limitations.
-
-**Example in the service-system case:** A queueing model predicts not only nominal throughput but the chance of waiting more than ten minutes.
-
-**Common mistake:** An average is not a percentile; a simulation result is not automatically a compliance certificate.
-
-**V lifecycle touchpoints:** [Concept exploration](#src-an-4-feasibility-and-concept-exploration); [Requirements definition](#src-an-6-system-requirements-definition); [Architecture](#src-an-7-architecture-and-high-level-design); [Detailed design](#src-an-8-subsystem-and-detailed-design); [Component verification](#src-an-10-unit-and-component-verification); [System verification](#src-an-12-system-verification); [Validation / transition](#src-an-13-system-validation-and-transition); [Operations](#src-an-14-operations-support-improvement-and-evolution).
-
-##### Detailed engagement questions
-
-1. What performance measures matter most?
-2. What are the key measures of effectiveness, performance, and technical performance?
-3. What budgets exist for mass, power, cost, latency, bandwidth, reliability, weight, volume, or energy?
-4. What constraints govern the analysis?
-5. What assumptions are built into the model?
-6. What alternatives are being compared?
-7. What trade space is being explored?
-8. What variables drive system performance?
-9. What sensitivities exist?
-10. What uncertainty exists?
-11. What probability distributions are assumed?
-12. What simulations are required?
-13. What fidelity is needed for each analysis?
-14. Has the analysis model been validated?
-15. What margins exist?
-16. Which requirements are at risk based on analysis?
-17. What bottlenecks limit performance?
-18. What is the optimal or preferred architecture alternative?
-19. What are the cost, schedule, performance, and risk tradeoffs?
-20. How do analysis results affect requirements, architecture, or design decisions?
-
-<a id="src-sv-supporting-model-and-diagram-classes-13"></a>
-##### Models and diagrams
-
-- [Performance, analysis, and trade-study models](#src-sv-15-performance-analysis-and-trade-study-models)
-- [Behavioral and dynamic models](#src-sv-7-behavioral-and-dynamic-models)
-- [Safety, security, resilience, and assurance models](#src-sv-16-safety-security-resilience-and-assurance-models)
-
-<a id="src-sv-15-performance-analysis-and-trade-study-models"></a>
-###### Performance, analysis, and trade-study models
-
-These answer: **How well does the architecture perform, and which option is better?**
-
-| Model / diagram            | Purpose                                                     |
-| -------------------------- | ----------------------------------------------------------- |
-| Parametric diagram         | Equations and constraints among properties                  |
-| Performance budget         | Allocation of mass, power, latency, cost, reliability, etc. |
-| Trade space model          | Alternatives and decision variables                         |
-| Trade study matrix         | Compares alternatives against weighted criteria             |
-| Sensitivity analysis model | Shows which variables most affect outcomes                  |
-| Monte Carlo model          | Probabilistic performance/risk simulation                   |
-| Optimization model         | Objective functions, constraints, decision variables        |
-| Reliability block diagram  | System reliability from component reliabilities             |
-| Fault tree                 | Deductive analysis from top event to causes                 |
-| Event tree                 | Inductive analysis from initiating event to outcomes        |
-| FMEA/FMECA                 | Failure modes, effects, criticality, mitigations            |
-| Queueing model             | Waiting time, throughput, resource contention               |
-| Capacity model             | Demand vs capacity across resources                         |
-| Latency model              | End-to-end timing and delay                                 |
-| Throughput model           | Processing or flow rate                                     |
-| Availability model         | Uptime, maintainability, redundancy                         |
-| Maintainability model      | Repair time, access, support constraints                    |
-| Cost model                 | Lifecycle cost, acquisition, operations, sustainment        |
-| Schedule model             | Critical path, dependencies, milestones                     |
-| Risk model                 | Probability, impact, exposure, mitigations                  |
-| Physics-based model        | Mechanical, thermal, fluid, electrical, chemical behavior   |
-| Control model              | Plant, controller, feedback, stability                      |
-| Digital twin               | Runtime-connected model reflecting system state             |
-
-<a id="src-sv-115-safety--security--assurance-view"></a>
-<a id="guide-view-1-15"></a>
-#### Safety / Security / Assurance View
-
-> **Core question:** How can the system cause harm, be compromised, or fail assurance expectations?
-
-**When to use it.** Open this view when failure, harm, attack, resilience, or assurance obligations may alter the architecture.
-
-**Work through the view**
-
-1. **Ask:** Which failures or unsafe actions can occur, what causes them, and what control and evidence is required?
-2. **Represent:** Create hazard/threat analyses, failure-mode tables, fault trees, controls, and assurance relationships.
-   - **Relevant model families:** [Safety, security, and assurance models](#src-sv-16-safety-security-resilience-and-assurance-models); [Requirements and specification models](#src-sv-12-requirements-and-specification-models); [Verification, validation, and test models](#src-sv-14-verification-validation-and-test-models).
-3. **Evaluate:** Identify failure and threat paths, assess controls, and verify assurance claims.
-   - **Start with:** [FMEA/FMECA](#src-an-32-fmea-and-fmeca); [Fault-tree and safety](#src-an-33-fault-tree-event-tree-hazard-and-safety-control-analysis); [Security and resilience](#src-an-34-security-threat-vulnerability-and-resilience-analysis).
-   - **Extend the investigation when needed:** [Risk and sensitivity](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis); [Reliability/availability/maintainability](#src-an-31-reliability-availability-maintainability-and-supportability-analysis); [Reliability demonstration](#src-an-41-reliability-demonstration-life-data-and-accelerated-testing-analysis); [Verification coverage and evidence closure](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis).
-
-4. **Carry forward:** Risk and hazard registers, controls, derived requirements, verification and residual-risk decisions.
-
-**Example in the service-system case:** A network outage must not lose queued requests or expose personal information.
-
-**Common mistake:** A risk entry without a controlled mitigation and verification path is not an assurance argument.
-
-**V lifecycle touchpoints:** [Concept exploration](#src-an-4-feasibility-and-concept-exploration); [Architecture](#src-an-7-architecture-and-high-level-design); [Detailed design](#src-an-8-subsystem-and-detailed-design); [Component verification](#src-an-10-unit-and-component-verification); [Integration](#src-an-11-integration-and-integration-verification); [System verification](#src-an-12-system-verification); [Operations](#src-an-14-operations-support-improvement-and-evolution); [Retirement](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer).
-
-##### Detailed engagement questions
-
-1. What hazards exist?
-2. What losses or unacceptable outcomes must be prevented?
-3. What failure modes exist?
-4. What causes could lead to those failures?
-5. What unsafe control actions are possible?
-6. What threats exist?
-7. What assets need protection?
-8. What attack surfaces exist?
-9. What vulnerabilities are known or plausible?
-10. What mitigations or controls are required?
-11. What safety requirements are derived from hazard analysis?
-12. What security requirements are derived from threat analysis?
-13. What assurance claims must be made?
-14. What evidence supports those claims?
-15. What standards, regulations, or certification criteria apply?
-16. What residual risks remain?
-17. Who has authority to accept residual risk?
-18. What happens in degraded, emergency, or compromised conditions?
-19. How are safety and security controls verified?
-20. Could a safety mitigation create a security weakness, or vice versa?
-
-<a id="src-sv-supporting-model-and-diagram-classes-14"></a>
-##### Models and diagrams
-
-- [Safety, security, resilience, and assurance models](#src-sv-16-safety-security-resilience-and-assurance-models)
-- [Requirements and specification models](#src-sv-12-requirements-and-specification-models)
-- [Verification, validation, and test models](#src-sv-14-verification-validation-and-test-models)
-
-<a id="src-sv-16-safety-security-resilience-and-assurance-models"></a>
-###### Safety, security, resilience, and assurance models
-
-These answer: **How can the system fail, be attacked, or behave unsafely, and how do we control that?**
-
-| Model / diagram               | Purpose                                               | Common notation                    |
-| ----------------------------- | ----------------------------------------------------- | ---------------------------------- |
-| Hazard analysis               | Identifies hazards and causes                         | PHA, FHA                           |
-| Fault tree analysis           | Top-down causal failure logic                         | FTA                                |
-| Event tree analysis           | Event progression and consequences                    | ETA                                |
-| FMEA/FMECA                    | Component/function failure modes and effects          | FMEA tables                        |
-| STPA control structure        | Unsafe control actions in socio-technical systems     | STPA                               |
-| Bow-tie diagram               | Threats, controls, consequences, mitigations          | Bow-tie                            |
-| Safety case                   | Structured argument for safety                        | GSN, CAE                           |
-| Goal Structuring Notation     | Claims, arguments, evidence                           | GSN                                |
-| Threat model                  | Assets, threats, attack paths, mitigations            | STRIDE, attack trees               |
-| Attack tree                   | Attacker goals decomposed into attack paths           | Security analysis                  |
-| Misuse/abuse case             | Malicious or unintended use scenarios                 | UML use case variant               |
-| Data flow threat model        | Trust boundaries, processes, data stores              | DFD + STRIDE                       |
-| Security architecture diagram | Zones, trust boundaries, controls                     | Zero trust, network/security views |
-| Cyber kill chain model        | Attack progression                                    | Lockheed kill chain, MITRE ATT&CK  |
-| Resilience model              | Degraded modes, recovery, graceful degradation        | State/mode model                   |
-| Business continuity model     | Continuity and recovery plans                         | BCP/DR diagrams                    |
-| Assurance case                | Structured argument for safety/security/certification | GSN/CAE                            |
-| Compliance model              | Controls mapped to regulations/standards              | Compliance matrix                  |
-
-### Fielding, sustainment, and change
-
-Use these views to ensure that the chosen design can be deployed, supported, improved, replaced, and retired without losing mission continuity.
-
-<a id="src-sv-116-deployment--installation--operational-support-view"></a>
-<a id="guide-view-1-16"></a>
-#### Deployment / Installation / Operational Support View
-
-> **Core question:** How is the system fielded, operated, maintained, and supported?
-
-**When to use it.** Open this view when the system must be fielded, used, supported, maintained, upgraded, or recovered in service.
-
-**Work through the view**
-
-1. **Ask:** Where is it deployed? Who operates and repairs it? What staffing, spares, training, and procedures are needed?
-2. **Represent:** Describe deployment topology, support organization, operational procedures, and maintenance or logistics arrangements.
-   - **Relevant model families:** [Deployment and sustainment models](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models); [Physical and resource models](#src-sv-10-physical-structural-and-resource-architecture-models); [Human and organization models](#src-sv-18-human-organizational-and-personnel-models).
-3. **Evaluate:** Test operational readiness, staffing and maintenance resilience, and lifecycle support burden.
-   - **Start with:** [Reliability/availability/maintainability](#src-an-31-reliability-availability-maintainability-and-supportability-analysis); [Human factors and staffing](#src-an-35-human-factors-workload-staffing-and-human-system-integration-analysis); [Maintenance and replacement](#src-an-44-maintenance-replacement-and-renewal-analysis).
-   - **Extend the investigation when needed:** [Capacity and throughput](#src-an-21-capacity-throughput-utilization-and-constraint-analysis); [Queueing and waiting time](#src-an-22-queueing-and-waiting-time-analysis); [Inventory and logistics](#src-an-38-inventory-spare-parts-supply-network-and-logistics-analysis); [Statistical process control](#src-an-39-statistical-process-control-process-capability-and-measurement-system-analysis); [Continuous improvement](#src-an-45-lean-six-sigma-continuous-improvement-and-productivity-analysis); [Retirement and transition](#src-an-46-retirement-reverse-logistics-data-disposition-and-transition-analysis).
-
-4. **Carry forward:** Deployment baseline, support plan, training and staffing requirements, service continuity measures.
-
-**Example in the service-system case:** A six-position design requires trained operators, terminals, maintenance support, and shift coverage.
-
-**Common mistake:** A design that passes verification may fail in operation if support resources are absent.
-
-**V lifecycle touchpoints:** [ConOps](#src-an-5-stakeholder-needs-and-concept-of-operations); [Implementation](#src-an-9-implementation-build-procure-and-configure); [Validation / transition](#src-an-13-system-validation-and-transition); [Operations](#src-an-14-operations-support-improvement-and-evolution); [Retirement](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer).
-
-##### Detailed engagement questions
-
-1. Where will the system be deployed?
-2. What deployment environments exist?
-3. What installation steps are required?
-4. What site, facility, rack, network, or infrastructure dependencies exist?
-5. What configuration is deployed at each location?
-6. What operational procedures are required?
-7. What monitoring is required?
-8. What alerts, logs, diagnostics, or telemetry are needed?
-9. Who operates the system?
-10. Who maintains the system?
-11. What training is required?
-12. What tools, spares, consumables, or support equipment are required?
-13. What maintenance concept applies?
-14. What failure detection and recovery procedures exist?
-15. What backup, restore, and disaster recovery approach is needed?
-16. What service levels must be maintained in operation?
-17. How will patches, upgrades, and configuration changes be managed?
-18. How will field issues be reported and resolved?
-19. What sustainment risks exist?
-20. What end-of-life, replacement, or decommissioning path exists?
-
-<a id="src-sv-supporting-model-and-diagram-classes-15"></a>
-##### Models and diagrams
-
-- [Deployment, operations, sustainment, and lifecycle models](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models)
-- [Physical, structural, and resource architecture models](#src-sv-10-physical-structural-and-resource-architecture-models)
-- [Human, organizational, and personnel models](#src-sv-18-human-organizational-and-personnel-models)
-
-<a id="src-sv-19-deployment-operations-sustainment-and-lifecycle-models"></a>
-###### Deployment, operations, sustainment, and lifecycle models
-
-These answer: **How is the system fielded, operated, maintained, upgraded, and retired?**
-
-| Model / diagram                                | Purpose                                        |
-| ---------------------------------------------- | ---------------------------------------------- |
-| Deployment architecture                        | Where elements are installed or hosted         |
-| Installation diagram                           | Site, rack, facility, mounting, cabling        |
-| Operational support model                      | Support organizations, tools, spares           |
-| Maintenance concept                            | Preventive/corrective maintenance approach     |
-| Reliability/availability/maintainability model | RAM performance and sustainment                |
-| Logistics support analysis                     | Spares, tools, supply chain, repair levels     |
-| Configuration model                            | Baselines, variants, options, serial numbers   |
-| Release roadmap                                | Versions and release increments                |
-| Migration roadmap                              | Transition from current to future architecture |
-| Technology roadmap                             | Planned technology insertion                   |
-| Obsolescence model                             | End-of-life parts, support risks               |
-| Disposal/decommissioning model                 | Retirement and disposal process                |
-| Incident response model                        | Detect, respond, recover                       |
-| Operations runbook                             | Operational procedures and recovery steps      |
-| Monitoring architecture                        | Sensors, telemetry, logs, dashboards           |
-| SLA/SLO model                                  | Operational service targets                    |
-
-<a id="src-sv-117-project--lifecycle--evolution-view"></a>
-<a id="guide-view-1-17"></a>
-#### Project / Lifecycle / Evolution View
-
-> **Core question:** How will the system change over time?
-
-**When to use it.** Open this view when delivery increments, change, governance, modernization, or retirement need to be coordinated.
-
-**Work through the view**
-
-1. **Ask:** How will the system transition over time, what decisions govern changes, and when is replacement justified?
-2. **Represent:** Build delivery roadmaps, configuration/decision baselines, program dependencies, and retirement plans.
-   - **Relevant model families:** [Project and governance models](#src-sv-20-project-program-and-governance-models); [Deployment and sustainment models](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models); [Enterprise, mission, and strategic models](#src-sv-2-enterprise-mission-and-strategic-models).
-3. **Evaluate:** Assess alternative transition paths, delivery risks, change impacts, and replacement conditions.
-   - **Start with:** [Trade-space and alternatives](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis); [Risk and sensitivity](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis); [Retirement and transition](#src-an-46-retirement-reverse-logistics-data-disposition-and-transition-analysis).
-   - **Extend the investigation when needed:** [Lifecycle cost](#src-an-25-cost-benefit-business-case-and-lifecycle-cost-analysis); [Optimization](#src-an-37-optimization-allocation-scheduling-routing-and-network-analysis); [Inventory and logistics](#src-an-38-inventory-spare-parts-supply-network-and-logistics-analysis); [Maintenance and replacement](#src-an-44-maintenance-replacement-and-renewal-analysis); [Continuous improvement](#src-an-45-lean-six-sigma-continuous-improvement-and-productivity-analysis).
-
-4. **Carry forward:** Release and transition plan, change-impact trail, decision gates, and lifecycle risks.
-
-**Example in the service-system case:** A service center may phase deployment by site, learn from pilots, and eventually migrate to a successor system.
-
-**Common mistake:** The first fielded configuration is not the end of system engineering.
-
-**V lifecycle touchpoints:** [Concept exploration](#src-an-4-feasibility-and-concept-exploration); [Implementation](#src-an-9-implementation-build-procure-and-configure); [Validation / transition](#src-an-13-system-validation-and-transition); [Operations](#src-an-14-operations-support-improvement-and-evolution); [Retirement](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer).
-
-##### Detailed engagement questions
-
-1. What lifecycle phase is the system in?
-2. What increments, releases, blocks, spirals, or versions are planned?
-3. What capabilities are delivered in each increment?
-4. What architecture baseline applies now?
-5. What future architecture baselines are planned?
-6. What migration path moves from current architecture to target architecture?
-7. What dependencies drive delivery sequence?
-8. What technology insertion points exist?
-9. What obsolescence risks exist?
-10. What standards or policies must be adopted over time?
-11. What decisions are pending?
-12. What design decisions have already been made?
-13. What assumptions must be revisited later?
-14. What risks affect schedule, cost, scope, or technical feasibility?
-15. What configuration variants must be managed?
-16. What product line or family evolution is expected?
-17. What governance process controls architecture change?
-18. What reviews, gates, or approvals are required?
-19. How will the architecture adapt to new threats, users, missions, or technologies?
-20. What is the retirement or replacement strategy?
-
-<a id="src-sv-supporting-model-and-diagram-classes-16"></a>
-##### Models and diagrams
-
-- [Project, program, and governance models](#src-sv-20-project-program-and-governance-models)
-- [Deployment, operations, sustainment, and lifecycle models](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models)
-- [Enterprise, mission, and strategic models](#src-sv-2-enterprise-mission-and-strategic-models)
-
-<a id="src-sv-20-project-program-and-governance-models"></a>
-###### Project, program, and governance models
-
-These answer: **How is the architecture delivered and governed?**
-
-| Model / diagram                     | Purpose                                            |
-| ----------------------------------- | -------------------------------------------------- |
-| Work breakdown structure            | Deliverable/work decomposition                     |
-| Product breakdown structure         | Product structure for planning                     |
-| Integrated master schedule          | Time-phased activities and dependencies            |
-| Gantt chart                         | Schedule visualization                             |
-| PERT/critical path network          | Dependency and duration analysis                   |
-| Risk register/model                 | Risks, probability, impact, mitigations            |
-| Decision log                        | Architecture decisions and rationale               |
-| Architecture decision record        | Decision, context, consequences                    |
-| Governance model                    | Review boards, authorities, approval paths         |
-| Standards profile                   | Applicable standards and constraints               |
-| Compliance matrix                   | Compliance status by requirement/standard          |
-| Technical performance measure model | TPM tracking over time                             |
-| Earned value model                  | Cost/schedule performance                          |
-| Roadmap                             | Capability, release, technology, or migration path |
-| Portfolio map                       | Systems/projects and investment relationships      |
-
----
-
 
 <a id="src-sv-part-iii--frameworks-and-cross-view-guidance"></a>
 
@@ -2744,39 +3270,64 @@ That set gives coverage across **why, who, what, how, with what, how well, how s
 
 The complete method catalog below covers **all 31 consolidated analysis families**. Each source method describes purpose, justification, procedure, inputs, outputs, revelations, limits, and links to other analyses. The lifecycle and model associations below are integrated suggestions, not restrictions.
 
-| Method (full description) | V lifecycle stages where the integrated guide highlights it | Related model families |
-| --- | --- | --- |
-| [Mission, needs, capability, and gap analysis](#src-an-16-mission-needs-capability-and-gap-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations) | [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M5](#src-sv-5-capability-models) |
-| [Stakeholder, context, and boundary analysis](#src-an-17-stakeholder-context-and-boundary-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations) | [M3](#src-sv-3-stakeholder-context-and-environment-models), [M8](#src-sv-8-information-and-data-architecture-models), [M18](#src-sv-18-human-organizational-and-personnel-models) |
-| [Current-state process, value-stream, and bottleneck analysis](#src-an-18-current-state-process-value-stream-and-bottleneck-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis) | [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M4](#src-sv-4-operational-architecture-models) |
-| [Root-cause, Pareto, and causal analysis](#src-an-19-root-cause-pareto-and-causal-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P14](#src-an-14-operations-support-improvement-and-evolution) | [M3](#src-sv-3-stakeholder-context-and-environment-models) |
-| [Demand, workload, and forecasting analysis](#src-an-20-demand-workload-and-forecasting-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P14](#src-an-14-operations-support-improvement-and-evolution) | [M4](#src-sv-4-operational-architecture-models), [M9](#src-sv-9-service-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M18](#src-sv-18-human-organizational-and-personnel-models) |
-| [Capacity, throughput, utilization, and constraint analysis](#src-an-21-capacity-throughput-utilization-and-constraint-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P9](#src-an-9-implementation-build-procure-and-configure), [P14](#src-an-14-operations-support-improvement-and-evolution) | [M4](#src-sv-4-operational-architecture-models), [M9](#src-sv-9-service-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models) |
-| [Queueing and waiting-time analysis](#src-an-22-queueing-and-waiting-time-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P14](#src-an-14-operations-support-improvement-and-evolution) | [M4](#src-sv-4-operational-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models) |
-| [Feasibility analysis](#src-an-23-feasibility-analysis) | [P4](#src-an-4-feasibility-and-concept-exploration) | [M2](#src-sv-2-enterprise-mission-and-strategic-models) |
-| [Analysis of alternatives, trade-space, and multi-criteria decision analysis](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis) | [P4](#src-an-4-feasibility-and-concept-exploration), [P7](#src-an-7-architecture-and-high-level-design) | [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M5](#src-sv-5-capability-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M20](#src-sv-20-project-program-and-governance-models) |
-| [Cost-benefit, business-case, and lifecycle-cost analysis](#src-an-25-cost-benefit-business-case-and-lifecycle-cost-analysis) | [P4](#src-an-4-feasibility-and-concept-exploration), [P14](#src-an-14-operations-support-improvement-and-evolution), [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer) | [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M20](#src-sv-20-project-program-and-governance-models) |
-| [Risk, opportunity, uncertainty, sensitivity, and Monte Carlo analysis](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P4](#src-an-4-feasibility-and-concept-exploration), [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer) | [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models), [M20](#src-sv-20-project-program-and-governance-models) |
-| [Functional analysis and allocation](#src-an-27-functional-analysis-and-allocation) | [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P6](#src-an-6-system-requirements-definition), [P7](#src-an-7-architecture-and-high-level-design) | [M4](#src-sv-4-operational-architecture-models), [M5](#src-sv-5-capability-models), [M6](#src-sv-6-functional-architecture-models), [M7](#src-sv-7-behavioral-and-dynamic-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M12](#src-sv-12-requirements-and-specification-models), [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M17](#src-sv-17-software-architecture-models) |
-| [Requirements analysis, quality, allocation, and traceability](#src-an-28-requirements-analysis-quality-allocation-and-traceability) | [P6](#src-an-6-system-requirements-definition) | [M5](#src-sv-5-capability-models), [M6](#src-sv-6-functional-architecture-models), [M12](#src-sv-12-requirements-and-specification-models), [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M17](#src-sv-17-software-architecture-models) |
-| [Interface, dependency, and integration analysis](#src-an-29-interface-dependency-and-integration-analysis) | [P6](#src-an-6-system-requirements-definition), [P7](#src-an-7-architecture-and-high-level-design), [P8](#src-an-8-subsystem-and-detailed-design), [P11](#src-an-11-integration-and-integration-verification) | [M3](#src-sv-3-stakeholder-context-and-environment-models), [M6](#src-sv-6-functional-architecture-models), [M7](#src-sv-7-behavioral-and-dynamic-models), [M8](#src-sv-8-information-and-data-architecture-models), [M9](#src-sv-9-service-architecture-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M11](#src-sv-11-interface-and-integration-models), [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M17](#src-sv-17-software-architecture-models) |
-| [Performance budgeting, margins, and robustness analysis](#src-an-30-performance-budgeting-margins-and-robustness-analysis) | [P6](#src-an-6-system-requirements-definition), [P7](#src-an-7-architecture-and-high-level-design), [P8](#src-an-8-subsystem-and-detailed-design), [P10](#src-an-10-unit-and-component-verification), [P11](#src-an-11-integration-and-integration-verification), [P12](#src-an-12-system-verification) | [M5](#src-sv-5-capability-models), [M6](#src-sv-6-functional-architecture-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M11](#src-sv-11-interface-and-integration-models), [M12](#src-sv-12-requirements-and-specification-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models) |
-| [Reliability, availability, maintainability, and supportability analysis](#src-an-31-reliability-availability-maintainability-and-supportability-analysis) | [P4](#src-an-4-feasibility-and-concept-exploration), [P7](#src-an-7-architecture-and-high-level-design), [P12](#src-an-12-system-verification), [P14](#src-an-14-operations-support-improvement-and-evolution) | [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models), [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models) |
-| [FMEA and FMECA](#src-an-32-fmea-and-fmeca) | [P8](#src-an-8-subsystem-and-detailed-design), [P11](#src-an-11-integration-and-integration-verification) | [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models) |
-| [Fault-tree, event-tree, hazard, and safety-control analysis](#src-an-33-fault-tree-event-tree-hazard-and-safety-control-analysis) | [P4](#src-an-4-feasibility-and-concept-exploration), [P7](#src-an-7-architecture-and-high-level-design), [P8](#src-an-8-subsystem-and-detailed-design), [P12](#src-an-12-system-verification) | [M7](#src-sv-7-behavioral-and-dynamic-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models) |
-| [Security threat, vulnerability, and resilience analysis](#src-an-34-security-threat-vulnerability-and-resilience-analysis) | [P4](#src-an-4-feasibility-and-concept-exploration), [P7](#src-an-7-architecture-and-high-level-design), [P8](#src-an-8-subsystem-and-detailed-design), [P11](#src-an-11-integration-and-integration-verification), [P12](#src-an-12-system-verification) | [M8](#src-sv-8-information-and-data-architecture-models), [M9](#src-sv-9-service-architecture-models), [M11](#src-sv-11-interface-and-integration-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models), [M17](#src-sv-17-software-architecture-models) |
-| [Human factors, workload, staffing, and human-system integration analysis](#src-an-35-human-factors-workload-staffing-and-human-system-integration-analysis) | [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P13](#src-an-13-system-validation-and-transition) | [M3](#src-sv-3-stakeholder-context-and-environment-models), [M4](#src-sv-4-operational-architecture-models), [M18](#src-sv-18-human-organizational-and-personnel-models) |
-| [Discrete-event, agent-based, system-dynamics, and hybrid simulation](#src-an-36-discrete-event-agent-based-system-dynamics-and-hybrid-simulation) | [P7](#src-an-7-architecture-and-high-level-design) | [M4](#src-sv-4-operational-architecture-models), [M7](#src-sv-7-behavioral-and-dynamic-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models) |
-| [Optimization, allocation, scheduling, routing, and network analysis](#src-an-37-optimization-allocation-scheduling-routing-and-network-analysis) | [P7](#src-an-7-architecture-and-high-level-design), [P9](#src-an-9-implementation-build-procure-and-configure) | [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M20](#src-sv-20-project-program-and-governance-models) |
-| [Inventory, spare-parts, supply-network, and logistics analysis](#src-an-38-inventory-spare-parts-supply-network-and-logistics-analysis) | [P9](#src-an-9-implementation-build-procure-and-configure), [P14](#src-an-14-operations-support-improvement-and-evolution), [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer) | [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models), [M20](#src-sv-20-project-program-and-governance-models) |
-| [Statistical process control, process capability, and measurement-system analysis](#src-an-39-statistical-process-control-process-capability-and-measurement-system-analysis) | [P8](#src-an-8-subsystem-and-detailed-design), [P9](#src-an-9-implementation-build-procure-and-configure), [P10](#src-an-10-unit-and-component-verification), [P14](#src-an-14-operations-support-improvement-and-evolution) | [M8](#src-sv-8-information-and-data-architecture-models), [M17](#src-sv-17-software-architecture-models), [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models) |
-| [Design of experiments, hypothesis testing, and statistical verification](#src-an-40-design-of-experiments-hypothesis-testing-and-statistical-verification) | [P8](#src-an-8-subsystem-and-detailed-design), [P10](#src-an-10-unit-and-component-verification), [P12](#src-an-12-system-verification) | [M14](#src-sv-14-verification-validation-and-test-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models) |
-| [Reliability demonstration, life-data, and accelerated-testing analysis](#src-an-41-reliability-demonstration-life-data-and-accelerated-testing-analysis) | [P10](#src-an-10-unit-and-component-verification), [P12](#src-an-12-system-verification) | [M14](#src-sv-14-verification-validation-and-test-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models) |
-| [Verification planning, coverage, evidence sufficiency, and closure analysis](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis) | [P6](#src-an-6-system-requirements-definition), [P10](#src-an-10-unit-and-component-verification), [P11](#src-an-11-integration-and-integration-verification), [P12](#src-an-12-system-verification), [P13](#src-an-13-system-validation-and-transition) | [M7](#src-sv-7-behavioral-and-dynamic-models), [M11](#src-sv-11-interface-and-integration-models), [M12](#src-sv-12-requirements-and-specification-models), [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M14](#src-sv-14-verification-validation-and-test-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models) |
-| [Validation, operational evaluation, pilot, and benefit-realization analysis](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis) | [P13](#src-an-13-system-validation-and-transition) | [M4](#src-sv-4-operational-architecture-models), [M14](#src-sv-14-verification-validation-and-test-models), [M18](#src-sv-18-human-organizational-and-personnel-models) |
-| [Maintenance, replacement, and renewal analysis](#src-an-44-maintenance-replacement-and-renewal-analysis) | [P14](#src-an-14-operations-support-improvement-and-evolution), [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer) | [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models), [M20](#src-sv-20-project-program-and-governance-models) |
-| [Lean, Six Sigma, continuous-improvement, and productivity analysis](#src-an-45-lean-six-sigma-continuous-improvement-and-productivity-analysis) | [P14](#src-an-14-operations-support-improvement-and-evolution) | [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models), [M20](#src-sv-20-project-program-and-governance-models) |
-| [Retirement, reverse-logistics, data-disposition, and transition analysis](#src-an-46-retirement-reverse-logistics-data-disposition-and-transition-analysis) | [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer) | [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models), [M20](#src-sv-20-project-program-and-governance-models) |
+<a id="guide-analysis-index"></a>
+### Analysis index
+
+**Problem and operational understanding**
+
+- [4.1 Mission, needs, capability, and gap analysis](#src-an-16-mission-needs-capability-and-gap-analysis)
+- [4.2 Stakeholder, context, and boundary analysis](#src-an-17-stakeholder-context-and-boundary-analysis)
+- [4.3 Current-state process, value-stream, and bottleneck analysis](#src-an-18-current-state-process-value-stream-and-bottleneck-analysis)
+- [4.4 Root-cause, Pareto, and causal analysis](#src-an-19-root-cause-pareto-and-causal-analysis)
+- [4.5 Demand, workload, and forecasting analysis](#src-an-20-demand-workload-and-forecasting-analysis)
+
+**Performance and decision analysis**
+
+- [4.6 Capacity, throughput, utilization, and constraint analysis](#src-an-21-capacity-throughput-utilization-and-constraint-analysis)
+- [4.7 Queueing and waiting-time analysis](#src-an-22-queueing-and-waiting-time-analysis)
+- [4.8 Feasibility analysis](#src-an-23-feasibility-analysis)
+- [4.9 Analysis of alternatives, trade-space, and multi-criteria decision analysis](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis)
+- [4.10 Cost-benefit, business-case, and lifecycle-cost analysis](#src-an-25-cost-benefit-business-case-and-lifecycle-cost-analysis)
+- [4.11 Risk, opportunity, uncertainty, sensitivity, and Monte Carlo analysis](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis)
+
+**Requirements and architecture analysis**
+
+- [4.12 Functional analysis and allocation](#src-an-27-functional-analysis-and-allocation)
+- [4.13 Requirements analysis, quality, allocation, and traceability](#src-an-28-requirements-analysis-quality-allocation-and-traceability)
+- [4.14 Interface, dependency, and integration analysis](#src-an-29-interface-dependency-and-integration-analysis)
+- [4.15 Performance budgeting, margins, and robustness analysis](#src-an-30-performance-budgeting-margins-and-robustness-analysis)
+
+**Reliability, safety, security, and human factors**
+
+- [4.16 Reliability, availability, maintainability, and supportability analysis](#src-an-31-reliability-availability-maintainability-and-supportability-analysis)
+- [4.17 FMEA and FMECA](#src-an-32-fmea-and-fmeca)
+- [4.18 Fault-tree, event-tree, hazard, and safety-control analysis](#src-an-33-fault-tree-event-tree-hazard-and-safety-control-analysis)
+- [4.19 Security threat, vulnerability, and resilience analysis](#src-an-34-security-threat-vulnerability-and-resilience-analysis)
+- [4.20 Human factors, workload, staffing, and human-system integration analysis](#src-an-35-human-factors-workload-staffing-and-human-system-integration-analysis)
+
+**Simulation, optimization, and resource analysis**
+
+- [4.21 Discrete-event, agent-based, system-dynamics, and hybrid simulation](#src-an-36-discrete-event-agent-based-system-dynamics-and-hybrid-simulation)
+- [4.22 Optimization, allocation, scheduling, routing, and network analysis](#src-an-37-optimization-allocation-scheduling-routing-and-network-analysis)
+- [4.23 Inventory, spare-parts, supply-network, and logistics analysis](#src-an-38-inventory-spare-parts-supply-network-and-logistics-analysis)
+
+**Statistical analysis, verification, and validation**
+
+- [4.24 Statistical process control, process capability, and measurement-system analysis](#src-an-39-statistical-process-control-process-capability-and-measurement-system-analysis)
+- [4.25 Design of experiments, hypothesis testing, and statistical verification](#src-an-40-design-of-experiments-hypothesis-testing-and-statistical-verification)
+- [4.26 Reliability demonstration, life-data, and accelerated-testing analysis](#src-an-41-reliability-demonstration-life-data-and-accelerated-testing-analysis)
+- [4.27 Verification planning, coverage, evidence sufficiency, and closure analysis](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis)
+- [4.28 Validation, operational evaluation, pilot, and benefit-realization analysis](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis)
+
+**Sustainment, improvement, and retirement**
+
+- [4.29 Maintenance, replacement, and renewal analysis](#src-an-44-maintenance-replacement-and-renewal-analysis)
+- [4.30 Lean, Six Sigma, continuous-improvement, and productivity analysis](#src-an-45-lean-six-sigma-continuous-improvement-and-productivity-analysis)
+- [4.31 Retirement, reverse-logistics, data-disposition, and transition analysis](#src-an-46-retirement-reverse-logistics-data-disposition-and-transition-analysis)
+
+**Reference material:** [Lifecycle and model associations](#guide-analysis-associations) · [Analysis maturity and minimum discipline](#src-an-part-i--how-to-use-analyses-across-the-v) · [Analysis report template](#src-an-49-standard-analysis-report-template) · [Main contents](#guide-contents)
+
+---
 
 ### What an analysis description must answer
 
@@ -2852,14 +3403,28 @@ A practical analysis record should answer:
 The following sections are the authoritative descriptions of recurring analysis families. Phase sections should reference these methods and specify the required fidelity rather than restating the method.
 
 
+**Analysis family — Problem and operational understanding**
+
 <a id="src-an-16-mission-needs-capability-and-gap-analysis"></a>
-### 1. Mission, needs, capability, and gap analysis
+### 4.1 Mission, needs, capability, and gap analysis
 
-**Purpose.** Establish why a system intervention may be needed, what outcomes matter, and what capability shortfall prevents those outcomes.
+#### Purpose
 
-**Why it is justified.** Without a clear mission and gap, a program can optimize a solution to the wrong problem. This analysis provides the logical chain from strategic intent to observable deficiency and creates the basis for measures of effectiveness.
+Establish why a system intervention may be needed, what outcomes matter, and what capability shortfall prevents those outcomes.
 
-**How to perform it.**
+#### Why and when to use it
+
+Without a clear mission and gap, a program can optimize a solution to the wrong problem. This analysis provides the logical chain from strategic intent to observable deficiency and creates the basis for measures of effectiveness.
+
+#### Inputs
+
+* Mission outcomes and strategic objectives
+* Operational evidence and baseline measures
+* Stakeholder concerns
+* Current and required capability descriptions
+* Constraints, threats, policies, and assumptions
+
+#### Method
 
 1. Define the mission or business outcome and the affected stakeholders.
 2. Describe the current operating context and system boundary.
@@ -2868,33 +3433,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Separate root capability gaps from symptoms, local inefficiencies, and proposed solutions.
 6. Prioritize gaps by mission consequence, urgency, reach, and tractability.
 
-**What it reveals.** It reveals whether the problem is real and material, which stakeholders experience it, where the performance shortfall occurs, and whether a new system is necessary or whether policy, process, training, staffing, or existing assets could close the gap.
+#### Interpretation
 
-**Typical inputs.**
+It reveals whether the problem is real and material, which stakeholders experience it, where the performance shortfall occurs, and whether a new system is necessary or whether policy, process, training, staffing, or existing assets could close the gap.
 
-* Mission outcomes and strategic objectives
-* Operational evidence and baseline measures
-* Stakeholder concerns
-* Current and required capability descriptions
-* Constraints, threats, policies, and assumptions
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Problem or opportunity statement
 * Capability map and gap register
 * Initial measures of effectiveness
 * Scope boundary and intervention hypotheses
 
-**Important limitations and misuse risks.** Use this analysis during mission framing and revisit it when operational evidence, strategy, threats, technology, or policy changes. Avoid embedding a preferred solution in the need statement.
+#### Limitations and misuse risks
+
+Use this analysis during mission framing and revisit it when operational evidence, strategy, threats, technology, or policy changes. Avoid embedding a preferred solution in the need statement.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations)
+
+**Model families:** [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M5](#src-sv-5-capability-models)
+
+**Related views:** [3.1 Enterprise / Mission / Strategic View](#src-sv-11-enterprise--mission--strategic-view) · [3.2 Stakeholder / Context View](#src-sv-12-stakeholder--context-view) · [3.4 Capability View](#src-sv-14-capability-view) · [3.12 Requirements / Needs View](#src-sv-112-requirements--needs-view)
+
+[Back to section index](#guide-analysis-index) · [Next: 4.2 →](#src-an-17-stakeholder-context-and-boundary-analysis)
+
+---
 
 <a id="src-an-17-stakeholder-context-and-boundary-analysis"></a>
-### 2. Stakeholder, context, and boundary analysis
+### 4.2 Stakeholder, context, and boundary analysis
 
-**Purpose.** Identify who has interests in the system, what surrounds it, which interactions cross its boundary, and which concerns the architecture must address.
+#### Purpose
 
-**Why it is justified.** Many failures originate outside the designed product: unclear ownership, omitted users, unmanaged external systems, conflicting incentives, or hidden regulatory and environmental constraints. Boundary clarity prevents unowned interfaces and invalid assumptions.
+Identify who has interests in the system, what surrounds it, which interactions cross its boundary, and which concerns the architecture must address.
 
-**How to perform it.**
+#### Why and when to use it
+
+Many failures originate outside the designed product: unclear ownership, omitted users, unmanaged external systems, conflicting incentives, or hidden regulatory and environmental constraints. Boundary clarity prevents unowned interfaces and invalid assumptions.
+
+#### Inputs
+
+* Strategy, contracts, regulations, organization charts
+* Interviews and operational observation
+* Existing context diagrams and interface documents
+* Known external systems and environments
+
+#### Method
 
 1. Identify users, operators, maintainers, owners, acquirers, regulators, suppliers, affected communities, and external-system owners.
 2. Elicit each stakeholder’s decisions, concerns, constraints, success criteria, and authority.
@@ -2903,32 +3487,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Record assumptions about external behavior and identify who validates them.
 6. Map concerns to viewpoints, requirements, analyses, and evidence.
 
-**What it reveals.** It reveals omitted stakeholders, conflicting objectives, external dependencies, ownership gaps, trust boundaries, environmental constraints, and interfaces that require agreements rather than only technical design.
+#### Interpretation
 
-**Typical inputs.**
+It reveals omitted stakeholders, conflicting objectives, external dependencies, ownership gaps, trust boundaries, environmental constraints, and interfaces that require agreements rather than only technical design.
 
-* Strategy, contracts, regulations, organization charts
-* Interviews and operational observation
-* Existing context diagrams and interface documents
-* Known external systems and environments
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Stakeholder and concern register
 * Context and boundary diagrams
 * External-interface inventory
 * Assumption and dependency log
 
-**Important limitations and misuse risks.** Perform early, but maintain continuously. A boundary change is an architecture change and should trigger impact analysis.
+#### Limitations and misuse risks
+
+Perform early, but maintain continuously. A boundary change is an architecture change and should trigger impact analysis.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations)
+
+**Model families:** [M3](#src-sv-3-stakeholder-context-and-environment-models), [M8](#src-sv-8-information-and-data-architecture-models), [M18](#src-sv-18-human-organizational-and-personnel-models)
+
+**Related views:** [3.2 Stakeholder / Context View](#src-sv-12-stakeholder--context-view) · [3.7 Information / Data View](#src-sv-17-information--data-view)
+
+[← Previous: 4.1](#src-an-16-mission-needs-capability-and-gap-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.3 →](#src-an-18-current-state-process-value-stream-and-bottleneck-analysis)
+
+---
 
 <a id="src-an-18-current-state-process-value-stream-and-bottleneck-analysis"></a>
-### 3. Current-state process, value-stream, and bottleneck analysis
+### 4.3 Current-state process, value-stream, and bottleneck analysis
 
-**Purpose.** Understand how work is currently performed, where time and resources are consumed, and which constraints limit flow or value delivery.
+#### Purpose
 
-**Why it is justified.** Proposed systems often automate non-value-added work or move a bottleneck rather than remove it. Direct analysis of the current process provides the baseline needed to justify change and quantify improvement.
+Understand how work is currently performed, where time and resources are consumed, and which constraints limit flow or value delivery.
 
-**How to perform it.**
+#### Why and when to use it
+
+Proposed systems often automate non-value-added work or move a bottleneck rather than remove it. Direct analysis of the current process provides the baseline needed to justify change and quantify improvement.
+
+#### Inputs
+
+* Transaction or work-order histories
+* Observation, interviews, work sampling, and time studies
+* Process procedures and layouts
+* Demand, staffing, defect, and delay data
+
+#### Method
 
 1. Select an end-to-end value stream and define start and finish conditions.
 2. Observe actual work rather than relying only on procedures.
@@ -2937,32 +3541,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Identify the constraining resource or policy and test whether it shifts under different demand.
 6. Develop improvement hypotheses and predict system-level effects.
 
-**What it reveals.** It reveals hidden queues, rework, excessive handoffs, non-value-added activity, policy constraints, uneven workload, local optimization, and the difference between touch time and elapsed time.
+#### Interpretation
 
-**Typical inputs.**
+It reveals hidden queues, rework, excessive handoffs, non-value-added activity, policy constraints, uneven workload, local optimization, and the difference between touch time and elapsed time.
 
-* Transaction or work-order histories
-* Observation, interviews, work sampling, and time studies
-* Process procedures and layouts
-* Demand, staffing, defect, and delay data
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * As-is process or value-stream map
 * Baseline cycle-time and flow-efficiency measures
 * Bottleneck and waste findings
 * Candidate future-state interventions
 
-**Important limitations and misuse risks.** Use before specifying automation or capacity. Validate the map with the people who perform and receive the work.
+#### Limitations and misuse risks
+
+Use before specifying automation or capacity. Validate the map with the people who perform and receive the work.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P3](#src-an-3-problem-opportunity-and-mission-analysis)
+
+**Model families:** [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M4](#src-sv-4-operational-architecture-models)
+
+**Related views:** [3.1 Enterprise / Mission / Strategic View](#src-sv-11-enterprise--mission--strategic-view) · [3.3 Operational View](#src-sv-13-operational-view)
+
+[← Previous: 4.2](#src-an-17-stakeholder-context-and-boundary-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.4 →](#src-an-19-root-cause-pareto-and-causal-analysis)
+
+---
 
 <a id="src-an-19-root-cause-pareto-and-causal-analysis"></a>
-### 4. Root-cause, Pareto, and causal analysis
+### 4.4 Root-cause, Pareto, and causal analysis
 
-**Purpose.** Move from observed symptoms to plausible underlying mechanisms and identify which causes merit action.
+#### Purpose
 
-**Why it is justified.** Correcting the most visible symptom can suppress evidence while leaving the system vulnerable. Root-cause analysis creates a causal explanation that can be tested and supports corrective action at the appropriate level.
+Move from observed symptoms to plausible underlying mechanisms and identify which causes merit action.
 
-**How to perform it.**
+#### Why and when to use it
+
+Correcting the most visible symptom can suppress evidence while leaving the system vulnerable. Root-cause analysis creates a causal explanation that can be tested and supports corrective action at the appropriate level.
+
+#### Inputs
+
+* Incident, defect, delay, cost, or failure records
+* Configuration and environmental data
+* Interviews, logs, and physical evidence
+* Process and architecture models
+
+#### Method
 
 1. Define the problem precisely: what, where, when, magnitude, and affected conditions.
 2. Stratify data by time, product, user, environment, supplier, mode, or other relevant factors.
@@ -2971,32 +3595,51 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Test hypotheses against evidence, counterexamples, and controlled experiments where possible.
 6. Select corrective actions that break or control the causal path and define recurrence measures.
 
-**What it reveals.** It reveals concentration of losses, causal chains, common contributors, latent organizational or design conditions, and whether different symptoms share a common mechanism.
+#### Interpretation
 
-**Typical inputs.**
+It reveals concentration of losses, causal chains, common contributors, latent organizational or design conditions, and whether different symptoms share a common mechanism.
 
-* Incident, defect, delay, cost, or failure records
-* Configuration and environmental data
-* Interviews, logs, and physical evidence
-* Process and architecture models
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Problem definition and causal model
 * Verified or ranked root causes
 * Corrective and preventive actions
 * Effectiveness-monitoring plan
 
-**Important limitations and misuse risks.** Do not declare a root cause solely because a team reached the fifth “why.” Causal claims require evidence and should distinguish proximate, contributing, and systemic causes.
+#### Limitations and misuse risks
+
+Do not declare a root cause solely because a team reached the fifth “why.” Causal claims require evidence and should distinguish proximate, contributing, and systemic causes.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P14](#src-an-14-operations-support-improvement-and-evolution)
+
+**Model families:** [M3](#src-sv-3-stakeholder-context-and-environment-models)
+
+**Related views:** [3.1 Enterprise / Mission / Strategic View](#src-sv-11-enterprise--mission--strategic-view)
+
+[← Previous: 4.3](#src-an-18-current-state-process-value-stream-and-bottleneck-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.5 →](#src-an-20-demand-workload-and-forecasting-analysis)
+
+---
 
 <a id="src-an-20-demand-workload-and-forecasting-analysis"></a>
-### 5. Demand, workload, and forecasting analysis
+### 4.5 Demand, workload, and forecasting analysis
 
-**Purpose.** Characterize how much work, traffic, material, or service demand the system must handle and how that demand varies over time and scenario.
+#### Purpose
 
-**Why it is justified.** Capacity, staffing, inventory, reliability, and performance conclusions are only as credible as the demand assumptions that drive them. Average demand alone usually hides peaks and variability that create failure.
+Characterize how much work, traffic, material, or service demand the system must handle and how that demand varies over time and scenario.
 
-**How to perform it.**
+#### Why and when to use it
+
+Capacity, staffing, inventory, reliability, and performance conclusions are only as credible as the demand assumptions that drive them. Average demand alone usually hides peaks and variability that create failure.
+
+#### Inputs
+
+* Historical arrivals, transactions, usage, failures, or consumption
+* Mission plans and market or policy drivers
+* Expert scenarios and external constraints
+
+#### Method
 
 1. Define demand units, arrival processes, customer or mission classes, geography, time horizon, and scenarios.
 2. Clean and stratify historical data; identify trend, seasonality, intermittency, censoring, and structural breaks.
@@ -3005,31 +3648,54 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Validate forecasts using holdout periods and decision-relevant error measures.
 6. Create planning scenarios for growth, shocks, policy changes, and rare but consequential missions.
 
-**What it reveals.** It reveals growth and seasonality, peak-to-average ratios, demand segmentation, uncertainty bands, correlated loads, intermittent demand, and the scenarios that dominate sizing or service risk.
+#### Interpretation
 
-**Typical inputs.**
+It reveals growth and seasonality, peak-to-average ratios, demand segmentation, uncertainty bands, correlated loads, intermittent demand, and the scenarios that dominate sizing or service risk.
 
-* Historical arrivals, transactions, usage, failures, or consumption
-* Mission plans and market or policy drivers
-* Expert scenarios and external constraints
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Demand model and forecast ranges
 * Peak and design-load scenarios
 * Input distributions for capacity, queueing, inventory, and simulation
 * Forecast error and update plan
 
-**Important limitations and misuse risks.** Use rolling updates. Do not choose a forecasting method solely by statistical fit; choose it based on the decision horizon, data-generating process, and cost of errors.
+#### Limitations and misuse risks
+
+Use rolling updates. Do not choose a forecasting method solely by statistical fit; choose it based on the decision horizon, data-generating process, and cost of errors.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P14](#src-an-14-operations-support-improvement-and-evolution)
+
+**Model families:** [M4](#src-sv-4-operational-architecture-models), [M9](#src-sv-9-service-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M18](#src-sv-18-human-organizational-and-personnel-models)
+
+**Related views:** [3.3 Operational View](#src-sv-13-operational-view) · [3.4 Capability View](#src-sv-14-capability-view) · [3.7 Information / Data View](#src-sv-17-information--data-view) · [3.8 Service View](#src-sv-18-service-view) · [3.14 Analysis / Performance / Simulation View](#src-sv-114-analysis--performance--simulation-view)
+
+[← Previous: 4.4](#src-an-19-root-cause-pareto-and-causal-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.6 →](#src-an-21-capacity-throughput-utilization-and-constraint-analysis)
+
+---
+
+**Analysis family — Performance and decision analysis**
 
 <a id="src-an-21-capacity-throughput-utilization-and-constraint-analysis"></a>
-### 6. Capacity, throughput, utilization, and constraint analysis
+### 4.6 Capacity, throughput, utilization, and constraint analysis
 
-**Purpose.** Determine how much work a system can process, which resources constrain it, and what margin exists under expected and adverse demand.
+#### Purpose
 
-**Why it is justified.** Insufficient capacity causes delay, overload, failure, and loss of mission effectiveness; excessive capacity can create unnecessary cost and complexity. This analysis connects demand to resource sizing and performance requirements.
+Determine how much work a system can process, which resources constrain it, and what margin exists under expected and adverse demand.
 
-**How to perform it.**
+#### Why and when to use it
+
+Insufficient capacity causes delay, overload, failure, and loss of mission effectiveness; excessive capacity can create unnecessary cost and complexity. This analysis connects demand to resource sizing and performance requirements.
+
+#### Inputs
+
+* Demand and routing data
+* Resource calendars, service or processing times, yields, setup and downtime
+* Operating policies and priority rules
+* Architecture or process network
+
+#### Method
 
 1. Define the flow unit and the end-to-end process or network.
 2. Estimate effective capacity for each resource, accounting for setup, downtime, mix, yield, maintenance, and human constraints.
@@ -3038,32 +3704,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Evaluate alternatives such as added resources, pooling, buffering, scheduling, process redesign, or demand shaping.
 6. Stress test peak, degraded, maintenance, and recovery conditions.
 
-**What it reveals.** It reveals bottlenecks, hidden capacity losses, imbalance among resources, insufficient surge margin, sensitivity to product mix, and whether adding capacity at one point merely moves the constraint.
+#### Interpretation
 
-**Typical inputs.**
+It reveals bottlenecks, hidden capacity losses, imbalance among resources, insufficient surge margin, sensitivity to product mix, and whether adding capacity at one point merely moves the constraint.
 
-* Demand and routing data
-* Resource calendars, service or processing times, yields, setup and downtime
-* Operating policies and priority rules
-* Architecture or process network
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Capacity model and resource requirements
 * Constraint and utilization profile
 * Throughput and cycle-time predictions
 * Capacity margin and expansion triggers
 
-**Important limitations and misuse risks.** Capacity is not simply the theoretical rate of the slowest machine. Use effective capacity and account for variability, dependencies, and shared resources.
+#### Limitations and misuse risks
+
+Capacity is not simply the theoretical rate of the slowest machine. Use effective capacity and account for variability, dependencies, and shared resources.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P9](#src-an-9-implementation-build-procure-and-configure), [P14](#src-an-14-operations-support-improvement-and-evolution)
+
+**Model families:** [M4](#src-sv-4-operational-architecture-models), [M9](#src-sv-9-service-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models)
+
+**Related views:** [3.3 Operational View](#src-sv-13-operational-view) · [3.8 Service View](#src-sv-18-service-view) · [3.14 Analysis / Performance / Simulation View](#src-sv-114-analysis--performance--simulation-view) · [3.16 Deployment / Installation / Operational Support View](#src-sv-116-deployment--installation--operational-support-view)
+
+[← Previous: 4.5](#src-an-20-demand-workload-and-forecasting-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.7 →](#src-an-22-queueing-and-waiting-time-analysis)
+
+---
 
 <a id="src-an-22-queueing-and-waiting-time-analysis"></a>
-### 7. Queueing and waiting-time analysis
+### 4.7 Queueing and waiting-time analysis
 
-**Purpose.** Estimate delay, congestion, work in process, abandonment, and service levels when variable demand competes for finite resources.
+#### Purpose
 
-**Why it is justified.** Even when average capacity exceeds average demand, variability can produce long and nonlinear delays as utilization approaches saturation. Queueing analysis explains why “almost fully utilized” resources can provide poor service.
+Estimate delay, congestion, work in process, abandonment, and service levels when variable demand competes for finite resources.
 
-**How to perform it.**
+#### Why and when to use it
+
+Even when average capacity exceeds average demand, variability can produce long and nonlinear delays as utilization approaches saturation. Queueing analysis explains why “almost fully utilized” resources can provide poor service.
+
+#### Inputs
+
+* Arrival timestamps and classifications
+* Service-time and routing distributions
+* Staffing schedules and queue rules
+* Abandonment, blocking, and rework behavior
+
+#### Method
 
 1. Define arrivals, service processes, number of servers, queue discipline, priorities, capacities, routing, abandonment, and time dependence.
 2. Check whether simple analytical queue models are appropriate; otherwise use numerical or discrete-event simulation.
@@ -3071,32 +3757,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 4. Test pooling, segmentation, appointment, priority, staffing, buffer, and demand-shaping policies.
 5. Validate against observed queue behavior and distributions.
 
-**What it reveals.** It reveals nonlinear congestion, the value of pooled resources, effects of variability and priorities, required staffing or buffers, and why local utilization targets may conflict with end-to-end responsiveness.
+#### Interpretation
 
-**Typical inputs.**
+It reveals nonlinear congestion, the value of pooled resources, effects of variability and priorities, required staffing or buffers, and why local utilization targets may conflict with end-to-end responsiveness.
 
-* Arrival timestamps and classifications
-* Service-time and routing distributions
-* Staffing schedules and queue rules
-* Abandonment, blocking, and rework behavior
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Queue model and service-level predictions
 * Staffing or resource recommendations
 * Delay and congestion risk under scenarios
 * Inputs to ConOps, requirements, and validation
 
-**Important limitations and misuse risks.** Avoid relying only on averages or steady-state formulas when demand is time-varying, queues are networked, or failures and priorities are important.
+#### Limitations and misuse risks
+
+Avoid relying only on averages or steady-state formulas when demand is time-varying, queues are networked, or failures and priorities are important.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P14](#src-an-14-operations-support-improvement-and-evolution)
+
+**Model families:** [M4](#src-sv-4-operational-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models)
+
+**Related views:** [3.3 Operational View](#src-sv-13-operational-view) · [3.14 Analysis / Performance / Simulation View](#src-sv-114-analysis--performance--simulation-view) · [3.16 Deployment / Installation / Operational Support View](#src-sv-116-deployment--installation--operational-support-view)
+
+[← Previous: 4.6](#src-an-21-capacity-throughput-utilization-and-constraint-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.8 →](#src-an-23-feasibility-analysis)
+
+---
 
 <a id="src-an-23-feasibility-analysis"></a>
-### 8. Feasibility analysis
+### 4.8 Feasibility analysis
 
-**Purpose.** Determine whether a concept can plausibly be delivered and operated within technical, operational, economic, schedule, legal, and resource constraints.
+#### Purpose
 
-**Why it is justified.** A concept can be attractive in one dimension yet impossible as a whole. Feasibility analysis provides an early integrated challenge before detailed work creates sunk-cost pressure.
+Determine whether a concept can plausibly be delivered and operated within technical, operational, economic, schedule, legal, and resource constraints.
 
-**How to perform it.**
+#### Why and when to use it
+
+A concept can be attractive in one dimension yet impossible as a whole. Feasibility analysis provides an early integrated challenge before detailed work creates sunk-cost pressure.
+
+#### Inputs
+
+* Concept descriptions and operational scenarios
+* Rough requirements and performance targets
+* Technology and supplier evidence
+* Cost, schedule, resource, and regulatory information
+
+#### Method
 
 1. Define the concept and success criteria at a comparable level of detail.
 2. Assess technical performance and technology maturity.
@@ -3106,32 +3812,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 6. Test key assumptions with prototypes, experiments, supplier evidence, or focused models.
 7. Classify findings as feasible, feasible with conditions, unresolved, or infeasible.
 
-**What it reveals.** It reveals hard constraints, missing enabling capabilities, immature technologies, unrealistic schedules, unaffordable lifecycle burdens, external approvals, and assumptions that require evidence before commitment.
+#### Interpretation
 
-**Typical inputs.**
+It reveals hard constraints, missing enabling capabilities, immature technologies, unrealistic schedules, unaffordable lifecycle burdens, external approvals, and assumptions that require evidence before commitment.
 
-* Concept descriptions and operational scenarios
-* Rough requirements and performance targets
-* Technology and supplier evidence
-* Cost, schedule, resource, and regulatory information
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Integrated feasibility assessment
 * Conditions and evidence needed to proceed
 * Eliminated concepts and rationale
 * Risk-reduction plan
 
-**Important limitations and misuse risks.** Feasibility is not proof of desirability, and desirability is not proof of feasibility. Keep the judgment multidimensional.
+#### Limitations and misuse risks
+
+Feasibility is not proof of desirability, and desirability is not proof of feasibility. Keep the judgment multidimensional.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P4](#src-an-4-feasibility-and-concept-exploration)
+
+**Model families:** [M2](#src-sv-2-enterprise-mission-and-strategic-models)
+
+**Related views:** [3.1 Enterprise / Mission / Strategic View](#src-sv-11-enterprise--mission--strategic-view)
+
+[← Previous: 4.7](#src-an-22-queueing-and-waiting-time-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.9 →](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis)
+
+---
 
 <a id="src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis"></a>
-### 9. Analysis of alternatives, trade-space, and multi-criteria decision analysis
+### 4.9 Analysis of alternatives, trade-space, and multi-criteria decision analysis
 
-**Purpose.** Compare credible alternatives across competing objectives and document why one option, portfolio, or architecture is preferred.
+#### Purpose
 
-**Why it is justified.** Complex systems rarely have a single metric or dominant solution. A transparent trade process prevents implicit preferences from masquerading as technical necessity and makes value judgments visible to decision-makers.
+Compare credible alternatives across competing objectives and document why one option, portfolio, or architecture is preferred.
 
-**How to perform it.**
+#### Why and when to use it
+
+Complex systems rarely have a single metric or dominant solution. A transparent trade process prevents implicit preferences from masquerading as technical necessity and makes value judgments visible to decision-makers.
+
+#### Inputs
+
+* Alternative definitions and common scenarios
+* Evaluation criteria and stakeholder value judgments
+* Performance, cost, schedule, risk, and uncertainty estimates
+* Constraints and policy assumptions
+
+#### Method
 
 1. Define the decision, alternatives, constraints, stakeholders, scenarios, and evaluation criteria.
 2. Screen infeasible alternatives using hard constraints.
@@ -3142,32 +3868,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 7. Perform sensitivity to weights, scores, uncertainty, and scenarios.
 8. Document rationale, dissent, limitations, and conditions that would reverse the decision.
 
-**What it reveals.** It reveals dominated alternatives, key tradeoffs, Pareto fronts, criteria that drive the decision, robustness of the recommendation, value conflicts, and where additional information would be most useful.
+#### Interpretation
 
-**Typical inputs.**
+It reveals dominated alternatives, key tradeoffs, Pareto fronts, criteria that drive the decision, robustness of the recommendation, value conflicts, and where additional information would be most useful.
 
-* Alternative definitions and common scenarios
-* Evaluation criteria and stakeholder value judgments
-* Performance, cost, schedule, risk, and uncertainty estimates
-* Constraints and policy assumptions
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Trade matrix and trade-space visualizations
 * Sensitivity and robustness results
 * Preferred alternative and decision rationale
 * Rejected alternatives and reversal conditions
 
-**Important limitations and misuse risks.** Weighted scoring can hide poor assumptions behind arithmetic. Use it only after defining measures and value functions clearly, and always test sensitivity.
+#### Limitations and misuse risks
+
+Weighted scoring can hide poor assumptions behind arithmetic. Use it only after defining measures and value functions clearly, and always test sensitivity.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P4](#src-an-4-feasibility-and-concept-exploration), [P7](#src-an-7-architecture-and-high-level-design)
+
+**Model families:** [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M5](#src-sv-5-capability-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M20](#src-sv-20-project-program-and-governance-models)
+
+**Related views:** [3.1 Enterprise / Mission / Strategic View](#src-sv-11-enterprise--mission--strategic-view) · [3.4 Capability View](#src-sv-14-capability-view) · [3.9 Physical / Structural View](#src-sv-19-physical--structural-view) · [3.14 Analysis / Performance / Simulation View](#src-sv-114-analysis--performance--simulation-view) · [3.17 Project / Lifecycle / Evolution View](#src-sv-117-project--lifecycle--evolution-view)
+
+[← Previous: 4.8](#src-an-23-feasibility-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.10 →](#src-an-25-cost-benefit-business-case-and-lifecycle-cost-analysis)
+
+---
 
 <a id="src-an-25-cost-benefit-business-case-and-lifecycle-cost-analysis"></a>
-### 10. Cost-benefit, business-case, and lifecycle-cost analysis
+### 4.10 Cost-benefit, business-case, and lifecycle-cost analysis
 
-**Purpose.** Estimate and compare the total economic consequences of alternatives across acquisition, implementation, operation, support, risk, and retirement.
+#### Purpose
 
-**Why it is justified.** Acquisition cost alone can favor designs that are expensive to operate, maintain, secure, upgrade, or retire. Lifecycle analysis aligns the decision horizon with the consequences of the decision.
+Estimate and compare the total economic consequences of alternatives across acquisition, implementation, operation, support, risk, and retirement.
 
-**How to perform it.**
+#### Why and when to use it
+
+Acquisition cost alone can favor designs that are expensive to operate, maintain, secure, upgrade, or retire. Lifecycle analysis aligns the decision horizon with the consequences of the decision.
+
+#### Inputs
+
+* Work breakdown and architecture
+* Resource quantities and rates
+* Schedule, demand, reliability, maintenance, staffing, and support assumptions
+* Benefit measures and baseline performance
+
+#### Method
 
 1. Define perspective, time horizon, baseline, alternatives, currency basis, discounting, and treatment of inflation.
 2. Build a cost breakdown structure and identify recurring, nonrecurring, direct, indirect, contingency, and risk costs.
@@ -3176,32 +3922,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Calculate present value and relevant comparative measures.
 6. Perform sensitivity and break-even analysis on dominant assumptions.
 
-**What it reveals.** It reveals cost drivers, downstream ownership burden, break-even conditions, affordability peaks, cost-risk exposure, and whether benefits depend on unrealistic adoption or performance assumptions.
+#### Interpretation
 
-**Typical inputs.**
+It reveals cost drivers, downstream ownership burden, break-even conditions, affordability peaks, cost-risk exposure, and whether benefits depend on unrealistic adoption or performance assumptions.
 
-* Work breakdown and architecture
-* Resource quantities and rates
-* Schedule, demand, reliability, maintenance, staffing, and support assumptions
-* Benefit measures and baseline performance
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Lifecycle cost estimate and range
 * Cash-flow and affordability profile
 * Cost-benefit or business-case comparison
 * Sensitivity, break-even, and cost-risk results
 
-**Important limitations and misuse risks.** Do not present uncertain long-range costs as precise. Separate estimate uncertainty from known but unpriced scope and from risk events.
+#### Limitations and misuse risks
+
+Do not present uncertain long-range costs as precise. Separate estimate uncertainty from known but unpriced scope and from risk events.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P4](#src-an-4-feasibility-and-concept-exploration), [P14](#src-an-14-operations-support-improvement-and-evolution), [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer)
+
+**Model families:** [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M20](#src-sv-20-project-program-and-governance-models)
+
+**Related views:** [3.1 Enterprise / Mission / Strategic View](#src-sv-11-enterprise--mission--strategic-view) · [3.17 Project / Lifecycle / Evolution View](#src-sv-117-project--lifecycle--evolution-view)
+
+[← Previous: 4.9](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.11 →](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis)
+
+---
 
 <a id="src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis"></a>
-### 11. Risk, opportunity, uncertainty, sensitivity, and Monte Carlo analysis
+### 4.11 Risk, opportunity, uncertainty, sensitivity, and Monte Carlo analysis
 
-**Purpose.** Characterize uncertain outcomes, identify dominant drivers, and support decisions that remain acceptable across plausible futures.
+#### Purpose
 
-**Why it is justified.** Single-point estimates conceal uncertainty and can create false confidence. Explicit uncertainty analysis shows the probability and consequence of missing objectives and helps target risk reduction.
+Characterize uncertain outcomes, identify dominant drivers, and support decisions that remain acceptable across plausible futures.
 
-**How to perform it.**
+#### Why and when to use it
+
+Single-point estimates conceal uncertainty and can create false confidence. Explicit uncertainty analysis shows the probability and consequence of missing objectives and helps target risk reduction.
+
+#### Inputs
+
+* Deterministic cost, schedule, performance, or reliability model
+* Input ranges, distributions, correlations, and risk events
+* Historical data and expert judgment
+* Decision thresholds and risk tolerances
+
+#### Method
 
 1. Define uncertain variables, risk events, dependencies, scenarios, and outcome measures.
 2. Distinguish aleatory variability, epistemic uncertainty, model-form uncertainty, and ambiguity.
@@ -3212,32 +3978,54 @@ The following sections are the authoritative descriptions of recurring analysis 
 7. Compare mitigation, contingency, margin, and information-gathering options.
 8. Communicate distributions, percentiles, exceedance probabilities, and limitations.
 
-**What it reveals.** It reveals probability of cost or schedule overrun, performance shortfall, dominant uncertainties, correlated risks, tail exposure, value of margin, and where new evidence would most reduce decision uncertainty.
+#### Interpretation
 
-**Typical inputs.**
+It reveals probability of cost or schedule overrun, performance shortfall, dominant uncertainties, correlated risks, tail exposure, value of margin, and where new evidence would most reduce decision uncertainty.
 
-* Deterministic cost, schedule, performance, or reliability model
-* Input ranges, distributions, correlations, and risk events
-* Historical data and expert judgment
-* Decision thresholds and risk tolerances
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Outcome distributions and confidence ranges
 * Sensitivity rankings and tornado charts
 * Risk exposure and mitigation priorities
 * Contingency and margin recommendations
 
-**Important limitations and misuse risks.** Monte Carlo does not repair a poor model. Results are conditional on structure, distributions, and dependencies; validate these and disclose weak evidence.
+#### Limitations and misuse risks
+
+Monte Carlo does not repair a poor model. Results are conditional on structure, distributions, and dependencies; validate these and disclose weak evidence.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P4](#src-an-4-feasibility-and-concept-exploration), [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer)
+
+**Model families:** [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models), [M20](#src-sv-20-project-program-and-governance-models)
+
+**Related views:** [3.1 Enterprise / Mission / Strategic View](#src-sv-11-enterprise--mission--strategic-view) · [3.14 Analysis / Performance / Simulation View](#src-sv-114-analysis--performance--simulation-view) · [3.15 Safety / Security / Assurance View](#src-sv-115-safety--security--assurance-view) · [3.17 Project / Lifecycle / Evolution View](#src-sv-117-project--lifecycle--evolution-view)
+
+[← Previous: 4.10](#src-an-25-cost-benefit-business-case-and-lifecycle-cost-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.12 →](#src-an-27-functional-analysis-and-allocation)
+
+---
+
+**Analysis family — Requirements and architecture analysis**
 
 <a id="src-an-27-functional-analysis-and-allocation"></a>
-### 12. Functional analysis and allocation
+### 4.12 Functional analysis and allocation
 
-**Purpose.** Define what transformations and behaviors the system must perform and allocate them to hardware, software, people, services, procedures, or external systems.
+#### Purpose
 
-**Why it is justified.** Jumping directly from needs to components can lock in familiar solutions and leave functions missing, duplicated, or assigned to unsuitable performers. Functional analysis preserves solution flexibility and exposes interfaces.
+Define what transformations and behaviors the system must perform and allocate them to hardware, software, people, services, procedures, or external systems.
 
-**How to perform it.**
+#### Why and when to use it
+
+Jumping directly from needs to components can lock in familiar solutions and leave functions missing, duplicated, or assigned to unsuitable performers. Functional analysis preserves solution flexibility and exposes interfaces.
+
+#### Inputs
+
+* Operational scenarios and requirements
+* Context and interface information
+* Technology and human-performance constraints
+* Architecture alternatives
+
+#### Method
 
 1. Define top-level functions from operational scenarios and requirements.
 2. Decompose functions to a level useful for architecture and verification.
@@ -3246,32 +4034,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Allocate functions to candidate performers and evaluate workload, technology, safety, security, and lifecycle implications.
 6. Trace functions to needs, requirements, interfaces, risks, and verification cases.
 
-**What it reveals.** It reveals missing and duplicated functions, unsuitable human-automation allocation, functional dependencies, data and interface needs, timing conflicts, and requirements with no realization path.
+#### Interpretation
 
-**Typical inputs.**
+It reveals missing and duplicated functions, unsuitable human-automation allocation, functional dependencies, data and interface needs, timing conflicts, and requirements with no realization path.
 
-* Operational scenarios and requirements
-* Context and interface information
-* Technology and human-performance constraints
-* Architecture alternatives
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Functional hierarchy and behavior models
 * Function-to-performer allocations
 * Functional interfaces and performance budgets
 * Traceability and verification implications
 
-**Important limitations and misuse risks.** Functional decomposition should serve decisions and traceability, not become an arbitrary tree. Preserve end-to-end scenarios so decomposition does not lose system behavior.
+#### Limitations and misuse risks
+
+Functional decomposition should serve decisions and traceability, not become an arbitrary tree. Preserve end-to-end scenarios so decomposition does not lose system behavior.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P6](#src-an-6-system-requirements-definition), [P7](#src-an-7-architecture-and-high-level-design)
+
+**Model families:** [M4](#src-sv-4-operational-architecture-models), [M5](#src-sv-5-capability-models), [M6](#src-sv-6-functional-architecture-models), [M7](#src-sv-7-behavioral-and-dynamic-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M12](#src-sv-12-requirements-and-specification-models), [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M17](#src-sv-17-software-architecture-models)
+
+**Related views:** [3.3 Operational View](#src-sv-13-operational-view) · [3.4 Capability View](#src-sv-14-capability-view) · [3.5 Functional / Logical View](#src-sv-15-functional--logical-view) · [3.6 Behavioral / Dynamic View](#src-sv-16-behavioral--dynamic-view) · [3.9 Physical / Structural View](#src-sv-19-physical--structural-view) · [3.11 Allocation / Traceability View](#src-sv-111-allocation--traceability-view)
+
+[← Previous: 4.11](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.13 →](#src-an-28-requirements-analysis-quality-allocation-and-traceability)
+
+---
 
 <a id="src-an-28-requirements-analysis-quality-allocation-and-traceability"></a>
-### 13. Requirements analysis, quality, allocation, and traceability
+### 4.13 Requirements analysis, quality, allocation, and traceability
 
-**Purpose.** Create and maintain a coherent set of necessary, feasible, measurable, and verifiable requirements linked to their sources and realization evidence.
+#### Purpose
 
-**Why it is justified.** Requirements are contractual and technical claims about what must be true. Poor requirements transfer ambiguity downstream, where it becomes expensive design churn, unverifiable acceptance, and stakeholder dispute.
+Create and maintain a coherent set of necessary, feasible, measurable, and verifiable requirements linked to their sources and realization evidence.
 
-**How to perform it.**
+#### Why and when to use it
+
+Requirements are contractual and technical claims about what must be true. Poor requirements transfer ambiguity downstream, where it becomes expensive design churn, unverifiable acceptance, and stakeholder dispute.
+
+#### Inputs
+
+* Stakeholder needs and ConOps
+* Architecture and analysis results
+* Standards, regulations, contracts, and hazards
+* Interface agreements
+
+#### Method
 
 1. Identify source needs, scenarios, regulations, hazards, interfaces, and analysis results.
 2. Write requirements with a clear subject, required action or quality, conditions, and measurable criterion.
@@ -3281,32 +4089,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 6. Define verification method, level, environment, and evidence.
 7. Maintain bidirectional traceability and conduct change-impact analysis.
 
-**What it reveals.** It reveals contradictions, gaps, gold plating, unverifiable language, hidden assumptions, infeasible targets, orphan requirements, unallocated requirements, and tests without an authoritative requirement.
+#### Interpretation
 
-**Typical inputs.**
+It reveals contradictions, gaps, gold plating, unverifiable language, hidden assumptions, infeasible targets, orphan requirements, unallocated requirements, and tests without an authoritative requirement.
 
-* Stakeholder needs and ConOps
-* Architecture and analysis results
-* Standards, regulations, contracts, and hazards
-* Interface agreements
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Requirements baseline
 * Allocation and traceability structure
 * Verification cross-reference matrix
 * Conflict, assumption, and change-impact records
 
-**Important limitations and misuse risks.** Traceability should support reasoning and change impact, not merely produce a dense matrix. Every link should have a defined semantic meaning.
+#### Limitations and misuse risks
+
+Traceability should support reasoning and change impact, not merely produce a dense matrix. Every link should have a defined semantic meaning.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P6](#src-an-6-system-requirements-definition)
+
+**Model families:** [M5](#src-sv-5-capability-models), [M6](#src-sv-6-functional-architecture-models), [M12](#src-sv-12-requirements-and-specification-models), [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M17](#src-sv-17-software-architecture-models)
+
+**Related views:** [3.5 Functional / Logical View](#src-sv-15-functional--logical-view) · [3.7 Information / Data View](#src-sv-17-information--data-view) · [3.11 Allocation / Traceability View](#src-sv-111-allocation--traceability-view) · [3.12 Requirements / Needs View](#src-sv-112-requirements--needs-view)
+
+[← Previous: 4.12](#src-an-27-functional-analysis-and-allocation) · [Back to section index](#guide-analysis-index) · [Next: 4.14 →](#src-an-29-interface-dependency-and-integration-analysis)
+
+---
 
 <a id="src-an-29-interface-dependency-and-integration-analysis"></a>
-### 14. Interface, dependency, and integration analysis
+### 4.14 Interface, dependency, and integration analysis
 
-**Purpose.** Identify, specify, govern, and verify interactions among system elements and external entities, including the dependencies that determine integration risk.
+#### Purpose
 
-**Why it is justified.** Interfaces are where independently designed elements meet and where assumptions conflict. They are a dominant source of defects, schedule delay, security exposure, and emergent behavior.
+Identify, specify, govern, and verify interactions among system elements and external entities, including the dependencies that determine integration risk.
 
-**How to perform it.**
+#### Why and when to use it
+
+Interfaces are where independently designed elements meet and where assumptions conflict. They are a dominant source of defects, schedule delay, security exposure, and emergent behavior.
+
+#### Inputs
+
+* Architecture and functional allocations
+* Interface control information
+* Behavior and timing models
+* Supplier and external-system agreements
+
+#### Method
 
 1. Inventory external and internal interfaces and assign ownership on both sides.
 2. Specify exchanged information, material, energy, forces, commands, timing, protocols, units, tolerances, errors, security, and lifecycle states.
@@ -3315,32 +4143,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Plan interface control, versioning, compatibility, emulation, integration sequence, and verification.
 6. Analyze failure propagation and recovery across boundaries.
 
-**What it reveals.** It reveals missing ownership, inconsistent assumptions, high-coupling clusters, cyclic dependencies, risky integration order, protocol and semantic mismatches, failure propagation paths, and hidden external dependencies.
+#### Interpretation
 
-**Typical inputs.**
+It reveals missing ownership, inconsistent assumptions, high-coupling clusters, cyclic dependencies, risky integration order, protocol and semantic mismatches, failure propagation paths, and hidden external dependencies.
 
-* Architecture and functional allocations
-* Interface control information
-* Behavior and timing models
-* Supplier and external-system agreements
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Interface specifications and ownership matrix
 * Dependency and integration-risk model
 * Integration sequence and test strategy
 * Compatibility and change-control rules
 
-**Important limitations and misuse risks.** An interface is more than a connector or API. Include semantics, timing, failure behavior, physical constraints, security, configuration, and operational responsibility.
+#### Limitations and misuse risks
+
+An interface is more than a connector or API. Include semantics, timing, failure behavior, physical constraints, security, configuration, and operational responsibility.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P6](#src-an-6-system-requirements-definition), [P7](#src-an-7-architecture-and-high-level-design), [P8](#src-an-8-subsystem-and-detailed-design), [P11](#src-an-11-integration-and-integration-verification)
+
+**Model families:** [M3](#src-sv-3-stakeholder-context-and-environment-models), [M6](#src-sv-6-functional-architecture-models), [M7](#src-sv-7-behavioral-and-dynamic-models), [M8](#src-sv-8-information-and-data-architecture-models), [M9](#src-sv-9-service-architecture-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M11](#src-sv-11-interface-and-integration-models), [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M17](#src-sv-17-software-architecture-models)
+
+**Related views:** [3.2 Stakeholder / Context View](#src-sv-12-stakeholder--context-view) · [3.5 Functional / Logical View](#src-sv-15-functional--logical-view) · [3.6 Behavioral / Dynamic View](#src-sv-16-behavioral--dynamic-view) · [3.7 Information / Data View](#src-sv-17-information--data-view) · [3.8 Service View](#src-sv-18-service-view) · [3.9 Physical / Structural View](#src-sv-19-physical--structural-view) · [3.10 Interface View](#src-sv-110-interface-view) · [3.11 Allocation / Traceability View](#src-sv-111-allocation--traceability-view)
+
+[← Previous: 4.13](#src-an-28-requirements-analysis-quality-allocation-and-traceability) · [Back to section index](#guide-analysis-index) · [Next: 4.15 →](#src-an-30-performance-budgeting-margins-and-robustness-analysis)
+
+---
 
 <a id="src-an-30-performance-budgeting-margins-and-robustness-analysis"></a>
-### 15. Performance budgeting, margins, and robustness analysis
+### 4.15 Performance budgeting, margins, and robustness analysis
 
-**Purpose.** Translate system-level performance objectives into allocated budgets and demonstrate that the design can meet them with adequate margin under variation and uncertainty.
+#### Purpose
 
-**Why it is justified.** Performance is emergent from interacting elements. Without explicit budgets, local designs can each appear compliant while the system misses mass, power, latency, accuracy, thermal, bandwidth, reliability, or cost targets.
+Translate system-level performance objectives into allocated budgets and demonstrate that the design can meet them with adequate margin under variation and uncertainty.
 
-**How to perform it.**
+#### Why and when to use it
+
+Performance is emergent from interacting elements. Without explicit budgets, local designs can each appear compliant while the system misses mass, power, latency, accuracy, thermal, bandwidth, reliability, or cost targets.
+
+#### Inputs
+
+* System requirements and scenarios
+* Architecture and component predictions
+* Tolerance, environmental, and uncertainty data
+* Measured test results as they become available
+
+#### Method
 
 1. Define system measures, conditions, thresholds, objectives, and acceptance rules.
 2. Develop equations or simulations that connect element properties to system performance.
@@ -3349,32 +4197,54 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Analyze worst case, statistical variation, sensitivities, and interactions.
 6. Rebalance allocations as design evidence improves and control changes to the budget.
 
-**What it reveals.** It reveals dominant contributors, insufficient margin, coupled budgets, sensitivity to tolerances, unrealistic allocations, and where design changes or requirements relief are needed.
+#### Interpretation
 
-**Typical inputs.**
+It reveals dominant contributors, insufficient margin, coupled budgets, sensitivity to tolerances, unrealistic allocations, and where design changes or requirements relief are needed.
 
-* System requirements and scenarios
-* Architecture and component predictions
-* Tolerance, environmental, and uncertainty data
-* Measured test results as they become available
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Controlled performance budgets
 * Margin and sensitivity reports
 * Allocation changes and design actions
 * Verification predictions and acceptance basis
 
-**Important limitations and misuse risks.** Define margin conventions explicitly; organizations often calculate margin differently. Avoid double counting reserve or mixing nominal, worst-case, and percentile values.
+#### Limitations and misuse risks
+
+Define margin conventions explicitly; organizations often calculate margin differently. Avoid double counting reserve or mixing nominal, worst-case, and percentile values.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P6](#src-an-6-system-requirements-definition), [P7](#src-an-7-architecture-and-high-level-design), [P8](#src-an-8-subsystem-and-detailed-design), [P10](#src-an-10-unit-and-component-verification), [P11](#src-an-11-integration-and-integration-verification), [P12](#src-an-12-system-verification)
+
+**Model families:** [M5](#src-sv-5-capability-models), [M6](#src-sv-6-functional-architecture-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M11](#src-sv-11-interface-and-integration-models), [M12](#src-sv-12-requirements-and-specification-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models)
+
+**Related views:** [3.4 Capability View](#src-sv-14-capability-view) · [3.5 Functional / Logical View](#src-sv-15-functional--logical-view) · [3.9 Physical / Structural View](#src-sv-19-physical--structural-view) · [3.10 Interface View](#src-sv-110-interface-view) · [3.12 Requirements / Needs View](#src-sv-112-requirements--needs-view) · [3.14 Analysis / Performance / Simulation View](#src-sv-114-analysis--performance--simulation-view)
+
+[← Previous: 4.14](#src-an-29-interface-dependency-and-integration-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.16 →](#src-an-31-reliability-availability-maintainability-and-supportability-analysis)
+
+---
+
+**Analysis family — Reliability, safety, security, and human factors**
 
 <a id="src-an-31-reliability-availability-maintainability-and-supportability-analysis"></a>
-### 16. Reliability, availability, maintainability, and supportability analysis
+### 4.16 Reliability, availability, maintainability, and supportability analysis
 
-**Purpose.** Predict and improve the probability that the system performs when required, can be restored within required time, and can be supported throughout its lifecycle.
+#### Purpose
 
-**Why it is justified.** High nominal performance is irrelevant if the system is frequently unavailable, difficult to diagnose, slow to repair, or dependent on unavailable skills and spares. RAM and supportability connect design to operational readiness.
+Predict and improve the probability that the system performs when required, can be restored within required time, and can be supported throughout its lifecycle.
 
-**How to perform it.**
+#### Why and when to use it
+
+High nominal performance is irrelevant if the system is frequently unavailable, difficult to diagnose, slow to repair, or dependent on unavailable skills and spares. RAM and supportability connect design to operational readiness.
+
+#### Inputs
+
+* Mission and duty-cycle profiles
+* Architecture and failure-mode data
+* Repair procedures, staffing, logistics, and spare-part data
+* Test and operational failure histories
+
+#### Method
 
 1. Define mission profiles, success criteria, failure states, repair concepts, logistics delay, and operating environment.
 2. Develop reliability block diagrams, fault trees, Markov or repairable-system models as appropriate.
@@ -3383,32 +4253,51 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Analyze redundancy, common-cause failure, diagnostics, coverage, access, staffing, spares, and maintenance policy.
 6. Plan demonstrations and update models with field data.
 
-**What it reveals.** It reveals single points of failure, dominant failure modes, insufficient diagnostic coverage, sensitivity to repair and logistics delay, required spares and maintenance resources, and whether redundancy actually improves availability.
+#### Interpretation
 
-**Typical inputs.**
+It reveals single points of failure, dominant failure modes, insufficient diagnostic coverage, sensitivity to repair and logistics delay, required spares and maintenance resources, and whether redundancy actually improves availability.
 
-* Mission and duty-cycle profiles
-* Architecture and failure-mode data
-* Repair procedures, staffing, logistics, and spare-part data
-* Test and operational failure histories
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Reliability and availability predictions
 * Allocated RAM requirements
 * Maintenance and support concept
 * Demonstration plan and readiness risks
 
-**Important limitations and misuse risks.** Do not equate component reliability with system availability. Include repair, logistics, software recovery, common-cause failure, human response, and operational dependencies.
+#### Limitations and misuse risks
+
+Do not equate component reliability with system availability. Include repair, logistics, software recovery, common-cause failure, human response, and operational dependencies.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P4](#src-an-4-feasibility-and-concept-exploration), [P7](#src-an-7-architecture-and-high-level-design), [P12](#src-an-12-system-verification), [P14](#src-an-14-operations-support-improvement-and-evolution)
+
+**Model families:** [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models), [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models)
+
+**Related views:** [3.8 Service View](#src-sv-18-service-view) · [3.9 Physical / Structural View](#src-sv-19-physical--structural-view) · [3.14 Analysis / Performance / Simulation View](#src-sv-114-analysis--performance--simulation-view) · [3.15 Safety / Security / Assurance View](#src-sv-115-safety--security--assurance-view) · [3.16 Deployment / Installation / Operational Support View](#src-sv-116-deployment--installation--operational-support-view)
+
+[← Previous: 4.15](#src-an-30-performance-budgeting-margins-and-robustness-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.17 →](#src-an-32-fmea-and-fmeca)
+
+---
 
 <a id="src-an-32-fmea-and-fmeca"></a>
-### 17. FMEA and FMECA
+### 4.17 FMEA and FMECA
 
-**Purpose.** Systematically identify how functions, components, processes, or human actions can fail, the effects of those failures, and the controls that prevent or detect them.
+#### Purpose
 
-**Why it is justified.** FMEA provides structured coverage of credible failure modes before they appear in operation. FMECA adds criticality to focus design and verification effort.
+Systematically identify how functions, components, processes, or human actions can fail, the effects of those failures, and the controls that prevent or detect them.
 
-**How to perform it.**
+#### Why and when to use it
+
+FMEA provides structured coverage of credible failure modes before they appear in operation. FMECA adds criticality to focus design and verification effort.
+
+#### Inputs
+
+* Functions, architecture, schematics, interfaces, processes, and procedures
+* Failure data and analogous systems
+* Operating modes and environmental conditions
+
+#### Method
 
 1. Define scope, level, functions, operating modes, and interfaces.
 2. For each item or function, identify failure modes, local effects, next-higher effects, end effects, causes, existing prevention and detection controls.
@@ -3416,31 +4305,51 @@ The following sections are the authoritative descriptions of recurring analysis 
 4. Identify compensating provisions, diagnostics, maintenance actions, design changes, and verification needs.
 5. Track actions to closure and update after design, test, supplier, or field changes.
 
-**What it reveals.** It reveals weak diagnostics, hidden dependencies, maintenance-induced failures, common controls relied upon by many hazards, failure modes without detection, and elements whose failures dominate mission or safety consequences.
+#### Interpretation
 
-**Typical inputs.**
+It reveals weak diagnostics, hidden dependencies, maintenance-induced failures, common controls relied upon by many hazards, failure modes without detection, and elements whose failures dominate mission or safety consequences.
 
-* Functions, architecture, schematics, interfaces, processes, and procedures
-* Failure data and analogous systems
-* Operating modes and environmental conditions
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * FMEA/FMECA worksheet
 * Critical failure-mode list
 * Derived requirements and design actions
 * Diagnostic, maintenance, and test recommendations
 
-**Important limitations and misuse risks.** Ranking numbers should not replace engineering judgment. High-severity items may require action regardless of calculated priority, and common-cause interactions may need other methods.
+#### Limitations and misuse risks
+
+Ranking numbers should not replace engineering judgment. High-severity items may require action regardless of calculated priority, and common-cause interactions may need other methods.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P8](#src-an-8-subsystem-and-detailed-design), [P11](#src-an-11-integration-and-integration-verification)
+
+**Model families:** [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models)
+
+**Related views:** [3.6 Behavioral / Dynamic View](#src-sv-16-behavioral--dynamic-view) · [3.9 Physical / Structural View](#src-sv-19-physical--structural-view) · [3.10 Interface View](#src-sv-110-interface-view) · [3.15 Safety / Security / Assurance View](#src-sv-115-safety--security--assurance-view)
+
+[← Previous: 4.16](#src-an-31-reliability-availability-maintainability-and-supportability-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.18 →](#src-an-33-fault-tree-event-tree-hazard-and-safety-control-analysis)
+
+---
 
 <a id="src-an-33-fault-tree-event-tree-hazard-and-safety-control-analysis"></a>
-### 18. Fault-tree, event-tree, hazard, and safety-control analysis
+### 4.18 Fault-tree, event-tree, hazard, and safety-control analysis
 
-**Purpose.** Explain how combinations of failures, conditions, and control actions can produce unacceptable losses and identify effective prevention and mitigation barriers.
+#### Purpose
 
-**Why it is justified.** Safety and mission loss often result from interactions rather than a single component failure. Top-down and scenario-based analyses complement bottom-up FMEA and support defensible safety requirements and assurance claims.
+Explain how combinations of failures, conditions, and control actions can produce unacceptable losses and identify effective prevention and mitigation barriers.
 
-**How to perform it.**
+#### Why and when to use it
+
+Safety and mission loss often result from interactions rather than a single component failure. Top-down and scenario-based analyses complement bottom-up FMEA and support defensible safety requirements and assurance claims.
+
+#### Inputs
+
+* Architecture, functions, states, interfaces, and operational scenarios
+* Failure data, environmental conditions, procedures, and human actions
+* Regulatory and organizational risk criteria
+
+#### Method
 
 1. Define losses, hazards, top events, initiating events, and system boundaries.
 2. Construct fault trees for combinations of causes and event trees for consequence sequences where appropriate.
@@ -3449,31 +4358,51 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Assess independence, common cause, human and software contribution, and barrier effectiveness.
 6. Derive requirements, design constraints, procedures, and verification evidence.
 
-**What it reveals.** It reveals minimal cut sets, dominant accident sequences, barrier dependencies, unsafe control actions, missing feedback, common-cause vulnerabilities, and residual risk requiring authority acceptance.
+#### Interpretation
 
-**Typical inputs.**
+It reveals minimal cut sets, dominant accident sequences, barrier dependencies, unsafe control actions, missing feedback, common-cause vulnerabilities, and residual risk requiring authority acceptance.
 
-* Architecture, functions, states, interfaces, and operational scenarios
-* Failure data, environmental conditions, procedures, and human actions
-* Regulatory and organizational risk criteria
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Hazard log and causal models
 * Safety requirements and controls
 * Verification and assurance evidence needs
 * Residual-risk and acceptance record
 
-**Important limitations and misuse risks.** Quantification can be useful but should not create false precision when causal completeness and dependence assumptions are uncertain.
+#### Limitations and misuse risks
+
+Quantification can be useful but should not create false precision when causal completeness and dependence assumptions are uncertain.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P4](#src-an-4-feasibility-and-concept-exploration), [P7](#src-an-7-architecture-and-high-level-design), [P8](#src-an-8-subsystem-and-detailed-design), [P12](#src-an-12-system-verification)
+
+**Model families:** [M7](#src-sv-7-behavioral-and-dynamic-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models)
+
+**Related views:** [3.6 Behavioral / Dynamic View](#src-sv-16-behavioral--dynamic-view) · [3.9 Physical / Structural View](#src-sv-19-physical--structural-view) · [3.15 Safety / Security / Assurance View](#src-sv-115-safety--security--assurance-view)
+
+[← Previous: 4.17](#src-an-32-fmea-and-fmeca) · [Back to section index](#guide-analysis-index) · [Next: 4.19 →](#src-an-34-security-threat-vulnerability-and-resilience-analysis)
+
+---
 
 <a id="src-an-34-security-threat-vulnerability-and-resilience-analysis"></a>
-### 19. Security threat, vulnerability, and resilience analysis
+### 4.19 Security threat, vulnerability, and resilience analysis
 
-**Purpose.** Identify assets, adversaries, attack surfaces, trust boundaries, vulnerabilities, and controls, and evaluate the system’s ability to resist, detect, contain, recover, and adapt.
+#### Purpose
 
-**Why it is justified.** Security is an emergent property of technology, people, supply chain, operations, and governance. Adding controls late can conflict with safety, usability, performance, and maintainability.
+Identify assets, adversaries, attack surfaces, trust boundaries, vulnerabilities, and controls, and evaluate the system’s ability to resist, detect, contain, recover, and adapt.
 
-**How to perform it.**
+#### Why and when to use it
+
+Security is an emergent property of technology, people, supply chain, operations, and governance. Adding controls late can conflict with safety, usability, performance, and maintainability.
+
+#### Inputs
+
+* Architecture, data flows, interfaces, identities, and deployment model
+* Threat intelligence and vulnerability evidence
+* Operational scenarios, safety consequences, and recovery requirements
+
+#### Method
 
 1. Identify critical assets, missions, data, privileges, and safety consequences.
 2. Define threat actors, capabilities, intent, access, and plausible abuse cases.
@@ -3482,31 +4411,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Analyze degraded and compromised modes, resilience objectives, and recovery priorities.
 6. Prioritize treatments by mission consequence, exploitability, exposure, and uncertainty; plan verification and monitoring.
 
-**What it reveals.** It reveals concentration of privilege, insecure dependencies, exploitable interfaces, weak detection, cascading compromise, recovery gaps, supply-chain exposure, and conflicts between security and other system qualities.
+#### Interpretation
 
-**Typical inputs.**
+It reveals concentration of privilege, insecure dependencies, exploitable interfaces, weak detection, cascading compromise, recovery gaps, supply-chain exposure, and conflicts between security and other system qualities.
 
-* Architecture, data flows, interfaces, identities, and deployment model
-* Threat intelligence and vulnerability evidence
-* Operational scenarios, safety consequences, and recovery requirements
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Threat model and attack-path analysis
 * Security and resilience requirements
 * Control architecture and verification plan
 * Residual-risk and monitoring plan
 
-**Important limitations and misuse risks.** A checklist alone is not a threat model. Analyze the actual system, adversary, mission, and dependency structure, and update continuously as threats and configurations change.
+#### Limitations and misuse risks
+
+A checklist alone is not a threat model. Analyze the actual system, adversary, mission, and dependency structure, and update continuously as threats and configurations change.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P4](#src-an-4-feasibility-and-concept-exploration), [P7](#src-an-7-architecture-and-high-level-design), [P8](#src-an-8-subsystem-and-detailed-design), [P11](#src-an-11-integration-and-integration-verification), [P12](#src-an-12-system-verification)
+
+**Model families:** [M8](#src-sv-8-information-and-data-architecture-models), [M9](#src-sv-9-service-architecture-models), [M11](#src-sv-11-interface-and-integration-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models), [M17](#src-sv-17-software-architecture-models)
+
+**Related views:** [3.6 Behavioral / Dynamic View](#src-sv-16-behavioral--dynamic-view) · [3.7 Information / Data View](#src-sv-17-information--data-view) · [3.8 Service View](#src-sv-18-service-view) · [3.10 Interface View](#src-sv-110-interface-view) · [3.15 Safety / Security / Assurance View](#src-sv-115-safety--security--assurance-view)
+
+[← Previous: 4.18](#src-an-33-fault-tree-event-tree-hazard-and-safety-control-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.20 →](#src-an-35-human-factors-workload-staffing-and-human-system-integration-analysis)
+
+---
 
 <a id="src-an-35-human-factors-workload-staffing-and-human-system-integration-analysis"></a>
-### 20. Human factors, workload, staffing, and human-system integration analysis
+### 4.20 Human factors, workload, staffing, and human-system integration analysis
 
-**Purpose.** Design the combined human-technical system so people can perceive, decide, act, coordinate, recover, maintain, and learn within realistic capability and workload limits.
+#### Purpose
 
-**Why it is justified.** Humans are not interchangeable resources or error sources. Poor allocation, interfaces, procedures, staffing, and organizational design can defeat otherwise sound technology.
+Design the combined human-technical system so people can perceive, decide, act, coordinate, recover, maintain, and learn within realistic capability and workload limits.
 
-**How to perform it.**
+#### Why and when to use it
+
+Humans are not interchangeable resources or error sources. Poor allocation, interfaces, procedures, staffing, and organizational design can defeat otherwise sound technology.
+
+#### Inputs
+
+* Operational scenarios and task descriptions
+* User characteristics and environmental data
+* Interface prototypes and system behavior
+* Demand, timing, error, and staffing information
+
+#### Method
 
 1. Identify user populations, roles, abilities, constraints, environments, and consequences of error.
 2. Model tasks, decisions, information needs, handoffs, workload, timing, situation awareness, and teamwork.
@@ -3515,32 +4465,53 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Prototype and evaluate interfaces with representative users and scenarios.
 6. Validate performance under nominal, peak, degraded, and recovery conditions.
 
-**What it reveals.** It reveals overload and underload, mode confusion, poor feedback, excessive memory and coordination demands, staffing gaps, training burden, accessibility barriers, and automation that is difficult to supervise or recover.
+#### Interpretation
 
-**Typical inputs.**
+It reveals overload and underload, mode confusion, poor feedback, excessive memory and coordination demands, staffing gaps, training burden, accessibility barriers, and automation that is difficult to supervise or recover.
 
-* Operational scenarios and task descriptions
-* User characteristics and environmental data
-* Interface prototypes and system behavior
-* Demand, timing, error, and staffing information
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Human-system function allocations
 * Task, workload, and staffing models
 * Interface and procedure requirements
 * Usability and human-performance evidence
 
-**Important limitations and misuse risks.** Average task time is insufficient. Include variability, interruption, fatigue, rare emergencies, teamwork, and the cognitive work required to diagnose unexpected conditions.
+#### Limitations and misuse risks
+
+Average task time is insufficient. Include variability, interruption, fatigue, rare emergencies, teamwork, and the cognitive work required to diagnose unexpected conditions.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P13](#src-an-13-system-validation-and-transition)
+
+**Model families:** [M3](#src-sv-3-stakeholder-context-and-environment-models), [M4](#src-sv-4-operational-architecture-models), [M18](#src-sv-18-human-organizational-and-personnel-models)
+
+**Related views:** [3.2 Stakeholder / Context View](#src-sv-12-stakeholder--context-view) · [3.3 Operational View](#src-sv-13-operational-view) · [3.16 Deployment / Installation / Operational Support View](#src-sv-116-deployment--installation--operational-support-view)
+
+[← Previous: 4.19](#src-an-34-security-threat-vulnerability-and-resilience-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.21 →](#src-an-36-discrete-event-agent-based-system-dynamics-and-hybrid-simulation)
+
+---
+
+**Analysis family — Simulation, optimization, and resource analysis**
 
 <a id="src-an-36-discrete-event-agent-based-system-dynamics-and-hybrid-simulation"></a>
-### 21. Discrete-event, agent-based, system-dynamics, and hybrid simulation
+### 4.21 Discrete-event, agent-based, system-dynamics, and hybrid simulation
 
-**Purpose.** Experiment with system behavior over time when interactions, variability, feedback, adaptation, or emergent effects make static calculations inadequate.
+#### Purpose
 
-**Why it is justified.** Simulation can expose consequences before committing to physical systems or disruptive operational trials. Different paradigms answer different questions and should not be selected merely because a tool is available.
+Experiment with system behavior over time when interactions, variability, feedback, adaptation, or emergent effects make static calculations inadequate.
 
-**How to perform it.**
+#### Why and when to use it
+
+Simulation can expose consequences before committing to physical systems or disruptive operational trials. Different paradigms answer different questions and should not be selected merely because a tool is available.
+
+#### Inputs
+
+* Process, architecture, behavior, and policy models
+* Demand, service, failure, routing, and decision data
+* Scenarios and experimental factors
+
+#### Method
 
 1. Define the decision, system boundary, outcomes, scenarios, and required fidelity.
 2. Choose discrete-event simulation for queues, resources, routing, and event timing; agent-based simulation for heterogeneous autonomous actors; system dynamics for aggregate feedback and accumulation; hybrid approaches when these interact.
@@ -3549,31 +4520,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Design experiments, replications, warm-up, run length, and random seeds appropriately.
 6. Analyze uncertainty and sensitivity and document limitations.
 
-**What it reveals.** It reveals congestion, resource contention, transient behavior, feedback loops, policy resistance, emergent patterns, threshold effects, and performance distributions that simple averages or closed-form models miss.
+#### Interpretation
 
-**Typical inputs.**
+It reveals congestion, resource contention, transient behavior, feedback loops, policy resistance, emergent patterns, threshold effects, and performance distributions that simple averages or closed-form models miss.
 
-* Process, architecture, behavior, and policy models
-* Demand, service, failure, routing, and decision data
-* Scenarios and experimental factors
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Executable model and verification/validation record
 * Scenario and experiment results
 * Performance distributions and trade insights
 * Recommendations and model limitations
 
-**Important limitations and misuse risks.** Animation is not validation. A visually convincing model can still be wrong; maintain a conceptual model, evidence trail, and independent checks.
+#### Limitations and misuse risks
+
+Animation is not validation. A visually convincing model can still be wrong; maintain a conceptual model, evidence trail, and independent checks.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P7](#src-an-7-architecture-and-high-level-design)
+
+**Model families:** [M4](#src-sv-4-operational-architecture-models), [M7](#src-sv-7-behavioral-and-dynamic-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models)
+
+**Related views:** [3.3 Operational View](#src-sv-13-operational-view) · [3.6 Behavioral / Dynamic View](#src-sv-16-behavioral--dynamic-view) · [3.14 Analysis / Performance / Simulation View](#src-sv-114-analysis--performance--simulation-view)
+
+[← Previous: 4.20](#src-an-35-human-factors-workload-staffing-and-human-system-integration-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.22 →](#src-an-37-optimization-allocation-scheduling-routing-and-network-analysis)
+
+---
 
 <a id="src-an-37-optimization-allocation-scheduling-routing-and-network-analysis"></a>
-### 22. Optimization, allocation, scheduling, routing, and network analysis
+### 4.22 Optimization, allocation, scheduling, routing, and network analysis
 
-**Purpose.** Find resource assignments, designs, schedules, routes, locations, or policies that best satisfy an objective subject to constraints.
+#### Purpose
 
-**Why it is justified.** Complex allocation decisions contain interactions that intuition handles poorly. Optimization makes objectives and constraints explicit and can identify better or provably bounded solutions.
+Find resource assignments, designs, schedules, routes, locations, or policies that best satisfy an objective subject to constraints.
 
-**How to perform it.**
+#### Why and when to use it
+
+Complex allocation decisions contain interactions that intuition handles poorly. Optimization makes objectives and constraints explicit and can identify better or provably bounded solutions.
+
+#### Inputs
+
+* Demand and resource data
+* Costs, durations, capacities, precedence, geography, and policy constraints
+* Architecture or process network
+* Decision objectives and service requirements
+
+#### Method
 
 1. Define decision variables, objective functions, constraints, time horizon, uncertainty, and feasibility rules.
 2. Choose an appropriate formulation: linear, integer, nonlinear, dynamic, stochastic, robust, network, or heuristic.
@@ -3582,32 +4574,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Stress test with scenarios, uncertainty, and implementation constraints.
 6. Translate the solution into an executable policy and monitor performance.
 
-**What it reveals.** It reveals binding constraints, resource scarcity, opportunity costs, better allocations, scheduling conflicts, network bottlenecks, sensitivity to assumptions, and the value of additional capacity or flexibility.
+#### Interpretation
 
-**Typical inputs.**
+It reveals binding constraints, resource scarcity, opportunity costs, better allocations, scheduling conflicts, network bottlenecks, sensitivity to assumptions, and the value of additional capacity or flexibility.
 
-* Demand and resource data
-* Costs, durations, capacities, precedence, geography, and policy constraints
-* Architecture or process network
-* Decision objectives and service requirements
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Recommended allocation, schedule, route, location, or design
 * Objective value and constraint status
 * Sensitivity and scenario results
 * Implementation rules and exceptions
 
-**Important limitations and misuse risks.** An optimal solution to the wrong objective is harmful. Include operational practicality, robustness, fairness, safety, and change cost rather than optimizing a narrow proxy.
+#### Limitations and misuse risks
+
+An optimal solution to the wrong objective is harmful. Include operational practicality, robustness, fairness, safety, and change cost rather than optimizing a narrow proxy.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P7](#src-an-7-architecture-and-high-level-design), [P9](#src-an-9-implementation-build-procure-and-configure)
+
+**Model families:** [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M20](#src-sv-20-project-program-and-governance-models)
+
+**Related views:** [3.5 Functional / Logical View](#src-sv-15-functional--logical-view) · [3.14 Analysis / Performance / Simulation View](#src-sv-114-analysis--performance--simulation-view) · [3.17 Project / Lifecycle / Evolution View](#src-sv-117-project--lifecycle--evolution-view)
+
+[← Previous: 4.21](#src-an-36-discrete-event-agent-based-system-dynamics-and-hybrid-simulation) · [Back to section index](#guide-analysis-index) · [Next: 4.23 →](#src-an-38-inventory-spare-parts-supply-network-and-logistics-analysis)
+
+---
 
 <a id="src-an-38-inventory-spare-parts-supply-network-and-logistics-analysis"></a>
-### 23. Inventory, spare-parts, supply-network, and logistics analysis
+### 4.23 Inventory, spare-parts, supply-network, and logistics analysis
 
-**Purpose.** Determine what material or spares to hold, where to hold them, when to replenish, and how supply uncertainty affects production and operational availability.
+#### Purpose
 
-**Why it is justified.** Inventory ties up cost but protects against uncertain demand, lead time, failure, and disruption. Too little inventory causes downtime; too much masks process problems and creates obsolescence.
+Determine what material or spares to hold, where to hold them, when to replenish, and how supply uncertainty affects production and operational availability.
 
-**How to perform it.**
+#### Why and when to use it
+
+Inventory ties up cost but protects against uncertain demand, lead time, failure, and disruption. Too little inventory causes downtime; too much masks process problems and creates obsolescence.
+
+#### Inputs
+
+* Demand or failure history
+* Lead times, costs, repair times, and service targets
+* Network locations, suppliers, and transportation
+* Criticality and substitution rules
+
+#### Method
 
 1. Classify items by criticality, demand pattern, value, lead time, substitutability, and repairability.
 2. Estimate demand and lead-time distributions, including intermittent failures and common-cause events.
@@ -3616,32 +4628,54 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Model supplier capacity, disruption, obsolescence, shelf life, and transportation.
 6. Validate policies with simulation when networks and repair loops are complex.
 
-**What it reveals.** It reveals items that dominate downtime or cost, insufficient lead-time protection, excess and obsolete stock, value of pooling, supplier concentration risk, and tradeoffs between inventory, repair capacity, and availability.
+#### Interpretation
 
-**Typical inputs.**
+It reveals items that dominate downtime or cost, insufficient lead-time protection, excess and obsolete stock, value of pooling, supplier concentration risk, and tradeoffs between inventory, repair capacity, and availability.
 
-* Demand or failure history
-* Lead times, costs, repair times, and service targets
-* Network locations, suppliers, and transportation
-* Criticality and substitution rules
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Inventory and replenishment policies
 * Spares and repair-capacity recommendations
 * Service and downtime risk
 * Supply-network and obsolescence actions
 
-**Important limitations and misuse risks.** Classical EOQ assumptions rarely hold for critical spares. Use service and availability consequences, intermittency, repair loops, and multi-echelon dependencies.
+#### Limitations and misuse risks
+
+Classical EOQ assumptions rarely hold for critical spares. Use service and availability consequences, intermittency, repair loops, and multi-echelon dependencies.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P9](#src-an-9-implementation-build-procure-and-configure), [P14](#src-an-14-operations-support-improvement-and-evolution), [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer)
+
+**Model families:** [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models), [M20](#src-sv-20-project-program-and-governance-models)
+
+**Related views:** [3.16 Deployment / Installation / Operational Support View](#src-sv-116-deployment--installation--operational-support-view) · [3.17 Project / Lifecycle / Evolution View](#src-sv-117-project--lifecycle--evolution-view)
+
+[← Previous: 4.22](#src-an-37-optimization-allocation-scheduling-routing-and-network-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.24 →](#src-an-39-statistical-process-control-process-capability-and-measurement-system-analysis)
+
+---
+
+**Analysis family — Statistical analysis, verification, and validation**
 
 <a id="src-an-39-statistical-process-control-process-capability-and-measurement-system-analysis"></a>
-### 24. Statistical process control, process capability, and measurement-system analysis
+### 4.24 Statistical process control, process capability, and measurement-system analysis
 
-**Purpose.** Determine whether a process is stable, whether it can meet specification consistently, and whether the measurement system can distinguish real variation from measurement error.
+#### Purpose
 
-**Why it is justified.** Inspection alone does not create quality. Stable and capable processes prevent defects, while inadequate measurement systems can hide problems or create false alarms.
+Determine whether a process is stable, whether it can meet specification consistently, and whether the measurement system can distinguish real variation from measurement error.
 
-**How to perform it.**
+#### Why and when to use it
+
+Inspection alone does not create quality. Stable and capable processes prevent defects, while inadequate measurement systems can hide problems or create false alarms.
+
+#### Inputs
+
+* Process measurements and timestamps
+* Specification limits and operational tolerances
+* Measurement equipment, operators, and procedures
+* Process conditions and lot information
+
+#### Method
 
 1. Define the characteristic, specification, sampling plan, subgroup logic, and measurement method.
 2. Conduct measurement-system analysis, including bias, linearity, stability, repeatability, and reproducibility where applicable.
@@ -3650,32 +4684,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Estimate capability using appropriate distributional and stability assumptions.
 6. Implement reaction plans and monitor after process changes.
 
-**What it reveals.** It reveals instability, shifts, trends, excessive measurement error, within- versus between-process variation, inability to meet tolerance, and whether improvement requires control or redesign.
+#### Interpretation
 
-**Typical inputs.**
+It reveals instability, shifts, trends, excessive measurement error, within- versus between-process variation, inability to meet tolerance, and whether improvement requires control or redesign.
 
-* Process measurements and timestamps
-* Specification limits and operational tolerances
-* Measurement equipment, operators, and procedures
-* Process conditions and lot information
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Measurement-system study
 * Control charts and reaction plan
 * Capability indices and distribution assessment
 * Process-improvement and acceptance decisions
 
-**Important limitations and misuse risks.** Specification limits are not control limits. Capability indices are misleading for unstable processes or inappropriate distribution assumptions.
+#### Limitations and misuse risks
+
+Specification limits are not control limits. Capability indices are misleading for unstable processes or inappropriate distribution assumptions.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P8](#src-an-8-subsystem-and-detailed-design), [P9](#src-an-9-implementation-build-procure-and-configure), [P10](#src-an-10-unit-and-component-verification), [P14](#src-an-14-operations-support-improvement-and-evolution)
+
+**Model families:** [M8](#src-sv-8-information-and-data-architecture-models), [M17](#src-sv-17-software-architecture-models), [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models)
+
+**Related views:** [3.16 Deployment / Installation / Operational Support View](#src-sv-116-deployment--installation--operational-support-view)
+
+[← Previous: 4.23](#src-an-38-inventory-spare-parts-supply-network-and-logistics-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.25 →](#src-an-40-design-of-experiments-hypothesis-testing-and-statistical-verification)
+
+---
 
 <a id="src-an-40-design-of-experiments-hypothesis-testing-and-statistical-verification"></a>
-### 25. Design of experiments, hypothesis testing, and statistical verification
+### 4.25 Design of experiments, hypothesis testing, and statistical verification
 
-**Purpose.** Efficiently determine how factors affect outcomes and make evidence-based conclusions about compliance, differences, interactions, and robustness.
+#### Purpose
 
-**Why it is justified.** One-factor-at-a-time testing misses interactions and wastes test resources. Informal comparison can mistake noise for effect. Designed experiments and statistical inference improve learning and evidence strength.
+Efficiently determine how factors affect outcomes and make evidence-based conclusions about compliance, differences, interactions, and robustness.
 
-**How to perform it.**
+#### Why and when to use it
+
+One-factor-at-a-time testing misses interactions and wastes test resources. Informal comparison can mistake noise for effect. Designed experiments and statistical inference improve learning and evidence strength.
+
+#### Inputs
+
+* Factors and response definitions
+* Expected variability and effect sizes
+* Test resources, configurations, and constraints
+* Acceptance risks and confidence requirements
+
+#### Method
 
 1. State the engineering question, response variables, factors, ranges, nuisance variables, and decision criteria.
 2. Select experimental design, randomization, blocking, replication, and sample size based on effect size and risk.
@@ -3684,32 +4738,51 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Analyze effects, interactions, residuals, uncertainty, and practical—not only statistical—significance.
 6. Confirm important findings and translate them into design settings, margins, requirements, or evidence.
 
-**What it reveals.** It reveals influential factors, interactions, nonlinearities, robust settings, uncertainty in performance, and whether observed differences or compliance claims are supported by adequate evidence.
+#### Interpretation
 
-**Typical inputs.**
+It reveals influential factors, interactions, nonlinearities, robust settings, uncertainty in performance, and whether observed differences or compliance claims are supported by adequate evidence.
 
-* Factors and response definitions
-* Expected variability and effect sizes
-* Test resources, configurations, and constraints
-* Acceptance risks and confidence requirements
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Experimental design and analysis
 * Effect and interaction estimates
 * Compliance or comparison conclusion
 * Recommended settings and follow-on tests
 
-**Important limitations and misuse risks.** A p-value is not the probability that a requirement is true. State effect size, uncertainty, assumptions, power, and practical significance.
+#### Limitations and misuse risks
+
+A p-value is not the probability that a requirement is true. State effect size, uncertainty, assumptions, power, and practical significance.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P8](#src-an-8-subsystem-and-detailed-design), [P10](#src-an-10-unit-and-component-verification), [P12](#src-an-12-system-verification)
+
+**Model families:** [M14](#src-sv-14-verification-validation-and-test-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models)
+
+**Related views:** [3.13 Verification, Validation, and Test View](#src-sv-113-verification-validation-and-test-view) · [3.14 Analysis / Performance / Simulation View](#src-sv-114-analysis--performance--simulation-view)
+
+[← Previous: 4.24](#src-an-39-statistical-process-control-process-capability-and-measurement-system-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.26 →](#src-an-41-reliability-demonstration-life-data-and-accelerated-testing-analysis)
+
+---
 
 <a id="src-an-41-reliability-demonstration-life-data-and-accelerated-testing-analysis"></a>
-### 26. Reliability demonstration, life-data, and accelerated-testing analysis
+### 4.26 Reliability demonstration, life-data, and accelerated-testing analysis
 
-**Purpose.** Use test or field data to estimate lifetime behavior or demonstrate reliability with stated confidence.
+#### Purpose
 
-**Why it is justified.** Reliability requirements concern a population and time horizon, while tests observe finite samples for limited time. Statistical planning is necessary to connect evidence to the claim.
+Use test or field data to estimate lifetime behavior or demonstrate reliability with stated confidence.
 
-**How to perform it.**
+#### Why and when to use it
+
+Reliability requirements concern a population and time horizon, while tests observe finite samples for limited time. Statistical planning is necessary to connect evidence to the claim.
+
+#### Inputs
+
+* Reliability requirement and mission profile
+* Test durations, stresses, failures, and censoring
+* Failure-analysis results and environmental conditions
+
+#### Method
 
 1. Define failure, mission profile, censoring rules, confidence, reliability metric, and decision risks.
 2. Select binomial, exponential, Weibull, degradation, accelerated-life, or repairable-system methods as appropriate.
@@ -3718,31 +4791,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Analyze censored data, confidence bounds, trends, and failure modes.
 6. Update design and reliability models and plan growth testing where failures occur.
 
-**What it reveals.** It reveals achieved reliability bounds, life distributions, wear-out behavior, infant mortality, dominant failure modes, stress sensitivity, and whether the test has enough information to support the claim.
+#### Interpretation
 
-**Typical inputs.**
+It reveals achieved reliability bounds, life distributions, wear-out behavior, infant mortality, dominant failure modes, stress sensitivity, and whether the test has enough information to support the claim.
 
-* Reliability requirement and mission profile
-* Test durations, stresses, failures, and censoring
-* Failure-analysis results and environmental conditions
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Reliability estimate and confidence bounds
 * Demonstration decision
 * Life or degradation model
 * Corrective-action and growth plan
 
-**Important limitations and misuse risks.** Zero failures does not prove perfection. The inference depends on total exposure, assumed distribution, confidence, and relevance of test stresses to use conditions.
+#### Limitations and misuse risks
+
+Zero failures does not prove perfection. The inference depends on total exposure, assumed distribution, confidence, and relevance of test stresses to use conditions.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P10](#src-an-10-unit-and-component-verification), [P12](#src-an-12-system-verification)
+
+**Model families:** [M14](#src-sv-14-verification-validation-and-test-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models)
+
+**Related views:** [3.13 Verification, Validation, and Test View](#src-sv-113-verification-validation-and-test-view) · [3.15 Safety / Security / Assurance View](#src-sv-115-safety--security--assurance-view)
+
+[← Previous: 4.25](#src-an-40-design-of-experiments-hypothesis-testing-and-statistical-verification) · [Back to section index](#guide-analysis-index) · [Next: 4.27 →](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis)
+
+---
 
 <a id="src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis"></a>
-### 27. Verification planning, coverage, evidence sufficiency, and closure analysis
+### 4.27 Verification planning, coverage, evidence sufficiency, and closure analysis
 
-**Purpose.** Plan and assess whether every requirement and critical claim has suitable, credible, configuration-controlled evidence.
+#### Purpose
 
-**Why it is justified.** Programs can execute many tests yet leave important requirements unverified, use the wrong environment, or produce evidence that cannot be traced to the delivered configuration.
+Plan and assess whether every requirement and critical claim has suitable, credible, configuration-controlled evidence.
 
-**How to perform it.**
+#### Why and when to use it
+
+Programs can execute many tests yet leave important requirements unverified, use the wrong environment, or produce evidence that cannot be traced to the delivered configuration.
+
+#### Inputs
+
+* Requirements baseline and traceability
+* Verification procedures, reports, models, and raw evidence
+* Configuration and anomaly records
+* Qualification and regulatory criteria
+
+#### Method
 
 1. For every requirement, define verification level, method, configuration, environment, procedure, success criterion, and evidence owner.
 2. Identify dependencies, shared evidence, prerequisite calibrations, and required models.
@@ -3750,32 +4844,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 4. Assess evidence quality, anomalies, deviations, waivers, and model validity.
 5. Track closure and perform independent review of high-consequence claims.
 
-**What it reveals.** It reveals orphan requirements, duplicated or missing tests, untested modes and interfaces, weak model evidence, configuration mismatches, insufficient environments, and claims dependent on unresolved anomalies.
+#### Interpretation
 
-**Typical inputs.**
+It reveals orphan requirements, duplicated or missing tests, untested modes and interfaces, weak model evidence, configuration mismatches, insufficient environments, and claims dependent on unresolved anomalies.
 
-* Requirements baseline and traceability
-* Verification procedures, reports, models, and raw evidence
-* Configuration and anomaly records
-* Qualification and regulatory criteria
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Verification cross-reference matrix
 * Coverage and closure status
 * Evidence-sufficiency findings
 * Residual noncompliance and waiver record
 
-**Important limitations and misuse risks.** Verification is not synonymous with test. Inspection, demonstration, and analysis can be valid, but the chosen method must be capable of proving the specific requirement.
+#### Limitations and misuse risks
+
+Verification is not synonymous with test. Inspection, demonstration, and analysis can be valid, but the chosen method must be capable of proving the specific requirement.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P6](#src-an-6-system-requirements-definition), [P10](#src-an-10-unit-and-component-verification), [P11](#src-an-11-integration-and-integration-verification), [P12](#src-an-12-system-verification), [P13](#src-an-13-system-validation-and-transition)
+
+**Model families:** [M7](#src-sv-7-behavioral-and-dynamic-models), [M11](#src-sv-11-interface-and-integration-models), [M12](#src-sv-12-requirements-and-specification-models), [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M14](#src-sv-14-verification-validation-and-test-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models)
+
+**Related views:** [3.10 Interface View](#src-sv-110-interface-view) · [3.11 Allocation / Traceability View](#src-sv-111-allocation--traceability-view) · [3.12 Requirements / Needs View](#src-sv-112-requirements--needs-view) · [3.13 Verification, Validation, and Test View](#src-sv-113-verification-validation-and-test-view) · [3.15 Safety / Security / Assurance View](#src-sv-115-safety--security--assurance-view)
+
+[← Previous: 4.26](#src-an-41-reliability-demonstration-life-data-and-accelerated-testing-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.28 →](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis)
+
+---
 
 <a id="src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis"></a>
-### 28. Validation, operational evaluation, pilot, and benefit-realization analysis
+### 4.28 Validation, operational evaluation, pilot, and benefit-realization analysis
 
-**Purpose.** Determine whether the delivered system solves the intended problem and creates acceptable outcomes in representative use.
+#### Purpose
 
-**Why it is justified.** A fully verified system can still be operationally ineffective, unusable, unaffordable, or rejected. Validation reconnects the realized system to the original mission and stakeholder need.
+Determine whether the delivered system solves the intended problem and creates acceptable outcomes in representative use.
 
-**How to perform it.**
+#### Why and when to use it
+
+A fully verified system can still be operationally ineffective, unusable, unaffordable, or rejected. Validation reconnects the realized system to the original mission and stakeholder need.
+
+#### Inputs
+
+* ConOps, stakeholder needs, and measures of effectiveness
+* Verified system and representative configuration
+* Operational baseline and scenarios
+* Users, organizations, and support arrangements
+
+#### Method
 
 1. Restate intended outcomes, users, environments, scenarios, and baseline.
 2. Design operational trials, pilots, simulations, or comparative evaluations with representative conditions.
@@ -3784,32 +4898,54 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Assess transition readiness, training, staffing, data, policy, and organizational change.
 6. Define post-deployment monitoring and benefit realization.
 
-**What it reveals.** It reveals mismatch between requirements and real need, usability and adoption barriers, operational workarounds, insufficient support, unexpected interactions, and whether promised benefits appear under actual demand.
+#### Interpretation
 
-**Typical inputs.**
+It reveals mismatch between requirements and real need, usability and adoption barriers, operational workarounds, insufficient support, unexpected interactions, and whether promised benefits appear under actual demand.
 
-* ConOps, stakeholder needs, and measures of effectiveness
-* Verified system and representative configuration
-* Operational baseline and scenarios
-* Users, organizations, and support arrangements
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Validation and acceptance evidence
 * Operational limitations and transition actions
 * Benefit-realization assessment
 * Post-deployment monitoring plan
 
-**Important limitations and misuse risks.** Do not validate only with expert users in ideal conditions. Include representative diversity, workload, disruptions, and organizational constraints.
+#### Limitations and misuse risks
+
+Do not validate only with expert users in ideal conditions. Include representative diversity, workload, disruptions, and organizational constraints.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P13](#src-an-13-system-validation-and-transition)
+
+**Model families:** [M4](#src-sv-4-operational-architecture-models), [M14](#src-sv-14-verification-validation-and-test-models), [M18](#src-sv-18-human-organizational-and-personnel-models)
+
+**Related views:** [3.3 Operational View](#src-sv-13-operational-view) · [3.13 Verification, Validation, and Test View](#src-sv-113-verification-validation-and-test-view)
+
+[← Previous: 4.27](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.29 →](#src-an-44-maintenance-replacement-and-renewal-analysis)
+
+---
+
+**Analysis family — Sustainment, improvement, and retirement**
 
 <a id="src-an-44-maintenance-replacement-and-renewal-analysis"></a>
-### 29. Maintenance, replacement, and renewal analysis
+### 4.29 Maintenance, replacement, and renewal analysis
 
-**Purpose.** Choose inspection, preventive maintenance, condition-based maintenance, repair, overhaul, and replacement policies that balance availability, risk, and lifecycle cost.
+#### Purpose
 
-**Why it is justified.** Too much maintenance wastes resources and can induce failures; too little increases downtime and hazard. Replacement decisions require comparing future costs and risks rather than sunk costs.
+Choose inspection, preventive maintenance, condition-based maintenance, repair, overhaul, and replacement policies that balance availability, risk, and lifecycle cost.
 
-**How to perform it.**
+#### Why and when to use it
+
+Too much maintenance wastes resources and can induce failures; too little increases downtime and hazard. Replacement decisions require comparing future costs and risks rather than sunk costs.
+
+#### Inputs
+
+* Failure, inspection, degradation, and maintenance history
+* Costs, downtime consequences, labor, spares, and logistics
+* Asset condition and mission profile
+* Safety and regulatory obligations
+
+#### Method
 
 1. Define failure and degradation behavior, consequences, detectability, repair options, and operating context.
 2. Estimate age-, usage-, or condition-dependent risk and maintenance effectiveness.
@@ -3818,32 +4954,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Optimize intervals or thresholds and test sensitivity.
 6. Monitor outcomes and update policies with field evidence.
 
-**What it reveals.** It reveals whether failures are age-related, which tasks are effective, optimal intervention timing, value of monitoring, tradeoffs among spares and repair capacity, and when replacement dominates continued support.
+#### Interpretation
 
-**Typical inputs.**
+It reveals whether failures are age-related, which tasks are effective, optimal intervention timing, value of monitoring, tradeoffs among spares and repair capacity, and when replacement dominates continued support.
 
-* Failure, inspection, degradation, and maintenance history
-* Costs, downtime consequences, labor, spares, and logistics
-* Asset condition and mission profile
-* Safety and regulatory obligations
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Maintenance and inspection policy
 * Replacement or overhaul timing
 * Resource and spare requirements
 * Expected availability, risk, and cost
 
-**Important limitations and misuse risks.** Preventive replacement is not automatically beneficial. It works best when failure risk increases with age or use and the intervention actually restores condition.
+#### Limitations and misuse risks
+
+Preventive replacement is not automatically beneficial. It works best when failure risk increases with age or use and the intervention actually restores condition.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P14](#src-an-14-operations-support-improvement-and-evolution), [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer)
+
+**Model families:** [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models), [M20](#src-sv-20-project-program-and-governance-models)
+
+**Related views:** [3.16 Deployment / Installation / Operational Support View](#src-sv-116-deployment--installation--operational-support-view) · [3.17 Project / Lifecycle / Evolution View](#src-sv-117-project--lifecycle--evolution-view)
+
+[← Previous: 4.28](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.30 →](#src-an-45-lean-six-sigma-continuous-improvement-and-productivity-analysis)
+
+---
 
 <a id="src-an-45-lean-six-sigma-continuous-improvement-and-productivity-analysis"></a>
-### 30. Lean, Six Sigma, continuous-improvement, and productivity analysis
+### 4.30 Lean, Six Sigma, continuous-improvement, and productivity analysis
 
-**Purpose.** Improve flow, quality, cost, and responsiveness by reducing waste, controlling variation, and redesigning work around stakeholder value.
+#### Purpose
 
-**Why it is justified.** Operational systems drift, demand changes, and local workarounds accumulate. Structured improvement turns field evidence into controlled learning rather than episodic cost cutting.
+Improve flow, quality, cost, and responsiveness by reducing waste, controlling variation, and redesigning work around stakeholder value.
 
-**How to perform it.**
+#### Why and when to use it
+
+Operational systems drift, demand changes, and local workarounds accumulate. Structured improvement turns field evidence into controlled learning rather than episodic cost cutting.
+
+#### Inputs
+
+* Operational performance and quality data
+* Value-stream and process observations
+* Stakeholder needs and service criteria
+* Cost and workload information
+
+#### Method
 
 1. Define customer or mission value and the performance problem.
 2. Measure baseline flow, quality, demand, workload, cost, and variation.
@@ -3852,32 +5008,52 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Pilot changes and evaluate effects statistically and operationally.
 6. Control the improved process, update standards, and monitor unintended consequences.
 
-**What it reveals.** It reveals waste, rework, overprocessing, delay, unstable processes, uneven workload, unnecessary inventory, poor handoffs, and opportunities to improve without major capital investment.
+#### Interpretation
 
-**Typical inputs.**
+It reveals waste, rework, overprocessing, delay, unstable processes, uneven workload, unnecessary inventory, poor handoffs, and opportunities to improve without major capital investment.
 
-* Operational performance and quality data
-* Value-stream and process observations
-* Stakeholder needs and service criteria
-* Cost and workload information
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Improved process design
 * Measured improvement and control plan
 * Updated standard work and metrics
 * Further improvement backlog
 
-**Important limitations and misuse risks.** Do not use Lean as a synonym for staff reduction or Six Sigma as a template exercise. Improvement must preserve safety, resilience, learning capacity, and stakeholder value.
+#### Limitations and misuse risks
+
+Do not use Lean as a synonym for staff reduction or Six Sigma as a template exercise. Improvement must preserve safety, resilience, learning capacity, and stakeholder value.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P14](#src-an-14-operations-support-improvement-and-evolution)
+
+**Model families:** [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models), [M20](#src-sv-20-project-program-and-governance-models)
+
+**Related views:** [3.16 Deployment / Installation / Operational Support View](#src-sv-116-deployment--installation--operational-support-view) · [3.17 Project / Lifecycle / Evolution View](#src-sv-117-project--lifecycle--evolution-view)
+
+[← Previous: 4.29](#src-an-44-maintenance-replacement-and-renewal-analysis) · [Back to section index](#guide-analysis-index) · [Next: 4.31 →](#src-an-46-retirement-reverse-logistics-data-disposition-and-transition-analysis)
+
+---
 
 <a id="src-an-46-retirement-reverse-logistics-data-disposition-and-transition-analysis"></a>
-### 31. Retirement, reverse-logistics, data-disposition, and transition analysis
+### 4.31 Retirement, reverse-logistics, data-disposition, and transition analysis
 
-**Purpose.** Plan the safe and economical withdrawal of systems, assets, data, contracts, skills, and support while maintaining continuity and compliance.
+#### Purpose
 
-**Why it is justified.** Retirement creates new interfaces and risks: orphaned data, unsupported dependencies, hazardous materials, stranded inventory, knowledge loss, and insufficient successor capacity.
+Plan the safe and economical withdrawal of systems, assets, data, contracts, skills, and support while maintaining continuity and compliance.
 
-**How to perform it.**
+#### Why and when to use it
+
+Retirement creates new interfaces and risks: orphaned data, unsupported dependencies, hazardous materials, stranded inventory, knowledge loss, and insufficient successor capacity.
+
+#### Inputs
+
+* Asset and configuration records
+* Dependency and interface inventories
+* Successor plans and capacity
+* Contracts, regulations, data, environmental, and safety requirements
+
+#### Method
 
 1. Inventory assets, data, users, interfaces, contracts, licenses, suppliers, hazardous materials, and legal obligations.
 2. Identify successor capabilities and transition dependencies.
@@ -3886,26 +5062,73 @@ The following sections are the authoritative descriptions of recurring analysis 
 5. Define data migration, retention, destruction, and evidence requirements.
 6. Transfer knowledge and close configuration, security, safety, environmental, and contractual obligations.
 
-**What it reveals.** It reveals hidden dependencies, continuity gaps, residual access and data risk, inventory liabilities, stranded support obligations, successor capacity shortfalls, and optimal transition timing.
+#### Interpretation
 
-**Typical inputs.**
+It reveals hidden dependencies, continuity gaps, residual access and data risk, inventory liabilities, stranded support obligations, successor capacity shortfalls, and optimal transition timing.
 
-* Asset and configuration records
-* Dependency and interface inventories
-* Successor plans and capacity
-* Contracts, regulations, data, environmental, and safety requirements
-
-**Typical outputs and decisions supported.**
+#### Outputs and decisions
 
 * Retirement decision and transition plan
 * Disposition and archival records
 * Continuity, rollback, and risk controls
 * Lessons learned and knowledge-transfer evidence
 
-**Important limitations and misuse risks.** Do not wait until the system is obsolete to begin. Design for data portability, modular replacement, safe disposal, and knowledge preservation during development.
+#### Limitations and misuse risks
+
+Do not wait until the system is obsolete to begin. Design for data portability, modular replacement, safe disposal, and knowledge preservation during development.
+
+#### Related views and lifecycle stages
+
+**Lifecycle stages:** [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer)
+
+**Model families:** [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models), [M20](#src-sv-20-project-program-and-governance-models)
+
+**Related views:** [3.16 Deployment / Installation / Operational Support View](#src-sv-116-deployment--installation--operational-support-view) · [3.17 Project / Lifecycle / Evolution View](#src-sv-117-project--lifecycle--evolution-view)
+
+[← Previous: 4.30](#src-an-45-lean-six-sigma-continuous-improvement-and-productivity-analysis) · [Back to section index](#guide-analysis-index)
 
 ---
 
+<a id="guide-analysis-associations"></a>
+### Analysis lifecycle and model associations
+
+The reference tables retain their original source shorthand (P = lifecycle phase, M = model family, V = view, A = analysis). Follow the linked entries for the new guide section numbers.
+
+| Method (full description) | V lifecycle stages where the integrated guide highlights it | Related model families |
+| --- | --- | --- |
+| [Mission, needs, capability, and gap analysis](#src-an-16-mission-needs-capability-and-gap-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations) | [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M5](#src-sv-5-capability-models) |
+| [Stakeholder, context, and boundary analysis](#src-an-17-stakeholder-context-and-boundary-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations) | [M3](#src-sv-3-stakeholder-context-and-environment-models), [M8](#src-sv-8-information-and-data-architecture-models), [M18](#src-sv-18-human-organizational-and-personnel-models) |
+| [Current-state process, value-stream, and bottleneck analysis](#src-an-18-current-state-process-value-stream-and-bottleneck-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis) | [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M4](#src-sv-4-operational-architecture-models) |
+| [Root-cause, Pareto, and causal analysis](#src-an-19-root-cause-pareto-and-causal-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P14](#src-an-14-operations-support-improvement-and-evolution) | [M3](#src-sv-3-stakeholder-context-and-environment-models) |
+| [Demand, workload, and forecasting analysis](#src-an-20-demand-workload-and-forecasting-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P14](#src-an-14-operations-support-improvement-and-evolution) | [M4](#src-sv-4-operational-architecture-models), [M9](#src-sv-9-service-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M18](#src-sv-18-human-organizational-and-personnel-models) |
+| [Capacity, throughput, utilization, and constraint analysis](#src-an-21-capacity-throughput-utilization-and-constraint-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P9](#src-an-9-implementation-build-procure-and-configure), [P14](#src-an-14-operations-support-improvement-and-evolution) | [M4](#src-sv-4-operational-architecture-models), [M9](#src-sv-9-service-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models) |
+| [Queueing and waiting-time analysis](#src-an-22-queueing-and-waiting-time-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P14](#src-an-14-operations-support-improvement-and-evolution) | [M4](#src-sv-4-operational-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models) |
+| [Feasibility analysis](#src-an-23-feasibility-analysis) | [P4](#src-an-4-feasibility-and-concept-exploration) | [M2](#src-sv-2-enterprise-mission-and-strategic-models) |
+| [Analysis of alternatives, trade-space, and multi-criteria decision analysis](#src-an-24-analysis-of-alternatives-trade-space-and-multi-criteria-decision-analysis) | [P4](#src-an-4-feasibility-and-concept-exploration), [P7](#src-an-7-architecture-and-high-level-design) | [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M5](#src-sv-5-capability-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M20](#src-sv-20-project-program-and-governance-models) |
+| [Cost-benefit, business-case, and lifecycle-cost analysis](#src-an-25-cost-benefit-business-case-and-lifecycle-cost-analysis) | [P4](#src-an-4-feasibility-and-concept-exploration), [P14](#src-an-14-operations-support-improvement-and-evolution), [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer) | [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M20](#src-sv-20-project-program-and-governance-models) |
+| [Risk, opportunity, uncertainty, sensitivity, and Monte Carlo analysis](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P4](#src-an-4-feasibility-and-concept-exploration), [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer) | [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models), [M20](#src-sv-20-project-program-and-governance-models) |
+| [Functional analysis and allocation](#src-an-27-functional-analysis-and-allocation) | [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P6](#src-an-6-system-requirements-definition), [P7](#src-an-7-architecture-and-high-level-design) | [M4](#src-sv-4-operational-architecture-models), [M5](#src-sv-5-capability-models), [M6](#src-sv-6-functional-architecture-models), [M7](#src-sv-7-behavioral-and-dynamic-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M12](#src-sv-12-requirements-and-specification-models), [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M17](#src-sv-17-software-architecture-models) |
+| [Requirements analysis, quality, allocation, and traceability](#src-an-28-requirements-analysis-quality-allocation-and-traceability) | [P6](#src-an-6-system-requirements-definition) | [M5](#src-sv-5-capability-models), [M6](#src-sv-6-functional-architecture-models), [M12](#src-sv-12-requirements-and-specification-models), [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M17](#src-sv-17-software-architecture-models) |
+| [Interface, dependency, and integration analysis](#src-an-29-interface-dependency-and-integration-analysis) | [P6](#src-an-6-system-requirements-definition), [P7](#src-an-7-architecture-and-high-level-design), [P8](#src-an-8-subsystem-and-detailed-design), [P11](#src-an-11-integration-and-integration-verification) | [M3](#src-sv-3-stakeholder-context-and-environment-models), [M6](#src-sv-6-functional-architecture-models), [M7](#src-sv-7-behavioral-and-dynamic-models), [M8](#src-sv-8-information-and-data-architecture-models), [M9](#src-sv-9-service-architecture-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M11](#src-sv-11-interface-and-integration-models), [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M17](#src-sv-17-software-architecture-models) |
+| [Performance budgeting, margins, and robustness analysis](#src-an-30-performance-budgeting-margins-and-robustness-analysis) | [P6](#src-an-6-system-requirements-definition), [P7](#src-an-7-architecture-and-high-level-design), [P8](#src-an-8-subsystem-and-detailed-design), [P10](#src-an-10-unit-and-component-verification), [P11](#src-an-11-integration-and-integration-verification), [P12](#src-an-12-system-verification) | [M5](#src-sv-5-capability-models), [M6](#src-sv-6-functional-architecture-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M11](#src-sv-11-interface-and-integration-models), [M12](#src-sv-12-requirements-and-specification-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models) |
+| [Reliability, availability, maintainability, and supportability analysis](#src-an-31-reliability-availability-maintainability-and-supportability-analysis) | [P4](#src-an-4-feasibility-and-concept-exploration), [P7](#src-an-7-architecture-and-high-level-design), [P12](#src-an-12-system-verification), [P14](#src-an-14-operations-support-improvement-and-evolution) | [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models), [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models) |
+| [FMEA and FMECA](#src-an-32-fmea-and-fmeca) | [P8](#src-an-8-subsystem-and-detailed-design), [P11](#src-an-11-integration-and-integration-verification) | [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models) |
+| [Fault-tree, event-tree, hazard, and safety-control analysis](#src-an-33-fault-tree-event-tree-hazard-and-safety-control-analysis) | [P4](#src-an-4-feasibility-and-concept-exploration), [P7](#src-an-7-architecture-and-high-level-design), [P8](#src-an-8-subsystem-and-detailed-design), [P12](#src-an-12-system-verification) | [M7](#src-sv-7-behavioral-and-dynamic-models), [M10](#src-sv-10-physical-structural-and-resource-architecture-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models) |
+| [Security threat, vulnerability, and resilience analysis](#src-an-34-security-threat-vulnerability-and-resilience-analysis) | [P4](#src-an-4-feasibility-and-concept-exploration), [P7](#src-an-7-architecture-and-high-level-design), [P8](#src-an-8-subsystem-and-detailed-design), [P11](#src-an-11-integration-and-integration-verification), [P12](#src-an-12-system-verification) | [M8](#src-sv-8-information-and-data-architecture-models), [M9](#src-sv-9-service-architecture-models), [M11](#src-sv-11-interface-and-integration-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models), [M17](#src-sv-17-software-architecture-models) |
+| [Human factors, workload, staffing, and human-system integration analysis](#src-an-35-human-factors-workload-staffing-and-human-system-integration-analysis) | [P5](#src-an-5-stakeholder-needs-and-concept-of-operations), [P13](#src-an-13-system-validation-and-transition) | [M3](#src-sv-3-stakeholder-context-and-environment-models), [M4](#src-sv-4-operational-architecture-models), [M18](#src-sv-18-human-organizational-and-personnel-models) |
+| [Discrete-event, agent-based, system-dynamics, and hybrid simulation](#src-an-36-discrete-event-agent-based-system-dynamics-and-hybrid-simulation) | [P7](#src-an-7-architecture-and-high-level-design) | [M4](#src-sv-4-operational-architecture-models), [M7](#src-sv-7-behavioral-and-dynamic-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models) |
+| [Optimization, allocation, scheduling, routing, and network analysis](#src-an-37-optimization-allocation-scheduling-routing-and-network-analysis) | [P7](#src-an-7-architecture-and-high-level-design), [P9](#src-an-9-implementation-build-procure-and-configure) | [M15](#src-sv-15-performance-analysis-and-trade-study-models), [M20](#src-sv-20-project-program-and-governance-models) |
+| [Inventory, spare-parts, supply-network, and logistics analysis](#src-an-38-inventory-spare-parts-supply-network-and-logistics-analysis) | [P9](#src-an-9-implementation-build-procure-and-configure), [P14](#src-an-14-operations-support-improvement-and-evolution), [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer) | [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models), [M20](#src-sv-20-project-program-and-governance-models) |
+| [Statistical process control, process capability, and measurement-system analysis](#src-an-39-statistical-process-control-process-capability-and-measurement-system-analysis) | [P8](#src-an-8-subsystem-and-detailed-design), [P9](#src-an-9-implementation-build-procure-and-configure), [P10](#src-an-10-unit-and-component-verification), [P14](#src-an-14-operations-support-improvement-and-evolution) | [M8](#src-sv-8-information-and-data-architecture-models), [M17](#src-sv-17-software-architecture-models), [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models) |
+| [Design of experiments, hypothesis testing, and statistical verification](#src-an-40-design-of-experiments-hypothesis-testing-and-statistical-verification) | [P8](#src-an-8-subsystem-and-detailed-design), [P10](#src-an-10-unit-and-component-verification), [P12](#src-an-12-system-verification) | [M14](#src-sv-14-verification-validation-and-test-models), [M15](#src-sv-15-performance-analysis-and-trade-study-models) |
+| [Reliability demonstration, life-data, and accelerated-testing analysis](#src-an-41-reliability-demonstration-life-data-and-accelerated-testing-analysis) | [P10](#src-an-10-unit-and-component-verification), [P12](#src-an-12-system-verification) | [M14](#src-sv-14-verification-validation-and-test-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models) |
+| [Verification planning, coverage, evidence sufficiency, and closure analysis](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis) | [P6](#src-an-6-system-requirements-definition), [P10](#src-an-10-unit-and-component-verification), [P11](#src-an-11-integration-and-integration-verification), [P12](#src-an-12-system-verification), [P13](#src-an-13-system-validation-and-transition) | [M7](#src-sv-7-behavioral-and-dynamic-models), [M11](#src-sv-11-interface-and-integration-models), [M12](#src-sv-12-requirements-and-specification-models), [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M14](#src-sv-14-verification-validation-and-test-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models) |
+| [Validation, operational evaluation, pilot, and benefit-realization analysis](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis) | [P13](#src-an-13-system-validation-and-transition) | [M4](#src-sv-4-operational-architecture-models), [M14](#src-sv-14-verification-validation-and-test-models), [M18](#src-sv-18-human-organizational-and-personnel-models) |
+| [Maintenance, replacement, and renewal analysis](#src-an-44-maintenance-replacement-and-renewal-analysis) | [P14](#src-an-14-operations-support-improvement-and-evolution), [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer) | [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models), [M20](#src-sv-20-project-program-and-governance-models) |
+| [Lean, Six Sigma, continuous-improvement, and productivity analysis](#src-an-45-lean-six-sigma-continuous-improvement-and-productivity-analysis) | [P14](#src-an-14-operations-support-improvement-and-evolution) | [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models), [M20](#src-sv-20-project-program-and-governance-models) |
+| [Retirement, reverse-logistics, data-disposition, and transition analysis](#src-an-46-retirement-reverse-logistics-data-disposition-and-transition-analysis) | [P15](#src-an-15-retirement-disposal-replacement-and-knowledge-transfer) | [M19](#src-sv-19-deployment-operations-sustainment-and-lifecycle-models), [M20](#src-sv-20-project-program-and-governance-models) |
+
+---
 
 <a id="src-an-49-standard-analysis-report-template"></a>
 ### Standard analysis report template
@@ -3959,6 +5182,22 @@ A reusable analysis report or model record can use the following structure:
 
 Use this part when you start with an engineering problem rather than a document section. Pick the closest question; investigate the linked views and representation families; then select analytical methods based on evidence needs, scope, risk, and lifecycle maturity. **All original detailed questions are available in place:** 17 sets of 20 questions in [Part III](#guide-views), the [source diagram selector](#src-sv-24-which-diagram-should-i-use-by-question), and the [source analysis selector](#src-an-48-selecting-an-analysis-by-engineering-question).
 
+<a id="guide-part-5-index"></a>
+
+**In this part**
+
+- [Question-to-view/model/method matrix](#guide-selector-matrix)
+- [Using the selection guide](#guide-selector-how)
+- [Diagram selection by question](#src-sv-24-which-diagram-should-i-use-by-question)
+- [Analysis selection by question](#src-an-48-selecting-an-analysis-by-engineering-question)
+
+[Back to main contents](#guide-contents)
+
+---
+
+<a id="guide-selector-matrix"></a>
+### Question-to-view/model/method matrix
+
 | Engineering question | Views | Representations | Analysis methods | Typical lifecycle |
 | --- | --- | --- | --- | --- |
 | Why does the system exist and what outcome matters? | [V1.1](#src-sv-11-enterprise--mission--strategic-view), [V1.4](#src-sv-14-capability-view) | [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M5](#src-sv-5-capability-models) | [A1](#src-an-16-mission-needs-capability-and-gap-analysis), [A3](#src-an-18-current-state-process-value-stream-and-bottleneck-analysis), [A10](#src-an-25-cost-benefit-business-case-and-lifecycle-cost-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P4](#src-an-4-feasibility-and-concept-exploration) |
@@ -3987,6 +5226,7 @@ Use this part when you start with an engineering problem rather than a document 
 | What is the end-to-end impact of changing a requirement? | [V1.10](#src-sv-110-interface-view), [V1.11](#src-sv-111-allocation--traceability-view), [V1.12](#src-sv-112-requirements--needs-view), [V1.17](#src-sv-117-project--lifecycle--evolution-view) | [M11](#src-sv-11-interface-and-integration-models), [M12](#src-sv-12-requirements-and-specification-models), [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M20](#src-sv-20-project-program-and-governance-models) | [A13](#src-an-28-requirements-analysis-quality-allocation-and-traceability), [A14](#src-an-29-interface-dependency-and-integration-analysis), [A15](#src-an-30-performance-budgeting-margins-and-robustness-analysis), [A27](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis) | [P6](#src-an-6-system-requirements-definition), [P7](#src-an-7-architecture-and-high-level-design), [P8](#src-an-8-subsystem-and-detailed-design), [P12](#src-an-12-system-verification), [P14](#src-an-14-operations-support-improvement-and-evolution) |
 | How do we establish a coherent evidence-backed argument? | [V1.11](#src-sv-111-allocation--traceability-view), [V1.13](#src-sv-113-verification-validation-and-test-view), [V1.15](#src-sv-115-safety--security--assurance-view) | [M13](#src-sv-13-allocation-traceability-and-consistency-models), [M14](#src-sv-14-verification-validation-and-test-models), [M16](#src-sv-16-safety-security-resilience-and-assurance-models) | [A13](#src-an-28-requirements-analysis-quality-allocation-and-traceability), [A18](#src-an-33-fault-tree-event-tree-hazard-and-safety-control-analysis), [A19](#src-an-34-security-threat-vulnerability-and-resilience-analysis), [A27](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis), [A28](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis) | [P7](#src-an-7-architecture-and-high-level-design), [P12](#src-an-12-system-verification), [P13](#src-an-13-system-validation-and-transition) |
 
+<a id="guide-selector-how"></a>
 ### Using the selection guide
 
 1. **Make the question decision-ready.** Replace a vague concern (for example, “performance”) with an outcome, usage condition, and decision (“can the peak workload be served while meeting the required response time?”).
@@ -3998,8 +5238,6 @@ Use this part when you start with an engineering problem rather than a document 
 
 ---
 
-
-### Diagram selection by engineering question
 
 <a id="src-sv-24-which-diagram-should-i-use-by-question"></a>
 ### “Which diagram should I use?” by question
@@ -4027,8 +5265,6 @@ Use this part when you start with an engineering problem rather than a document 
 
 
 <a id="src-an-part-iii--cross-reference-guides"></a>
-### Cross-reference guides
-
 
 <a id="src-an-48-selecting-an-analysis-by-engineering-question"></a>
 ### Selecting an analysis by engineering question
@@ -4055,6 +5291,33 @@ This chapter follows a **fictional municipal service center** from an ambiguous 
 
 The aim is to learn not merely *which techniques are available*, but **how a specific engineering question changes as it moves across the V**. Each stage identifies the question, view, representation, analytical method, decision, and evidence passed to the next stage.
 
+<a id="guide-part-6-index"></a>
+
+**In this part**
+
+- [6.1 The initial situation: an outcome problem, not a solution request](#guide-section-6-1)
+- [6.2 Left side of the V: define the mission and capability gap](#guide-section-6-2)
+- [6.3 Define the system boundary and Concept of Operations](#guide-section-6-3)
+- [6.4 Investigate the current process before choosing a design](#guide-section-6-4)
+- [6.5 Explore solution concepts on the same basis](#guide-section-6-5)
+- [6.6 Quantify the performance implications with a transparent model](#guide-section-6-6)
+- [6.7 Make the architecture tradeoff and record the rationale](#guide-section-6-7)
+- [6.8 Turn the outcome into verifiable requirements](#guide-section-6-8)
+- [6.9 Define functions, allocations, interfaces, and performance budgets](#guide-section-6-9)
+- [6.10 Model behavior and failure, not only the happy path](#guide-section-6-10)
+- [6.11 Bottom of the V: realize and control the configuration](#guide-section-6-11)
+- [6.12 Right side of the V: integrate from interfaces to system claims](#guide-section-6-12)
+- [6.13 Validation asks a different question from verification](#guide-section-6-13)
+- [6.14 Operations, change, and eventual retirement close the learning loop](#guide-section-6-14)
+- [6.15 One complete chain of traceability](#guide-section-6-15)
+- [6.16 Review the entire case against the V](#guide-section-6-16)
+- [6.17 Check your understanding](#guide-section-6-17)
+
+[Back to main contents](#guide-contents)
+
+---
+
+<a id="guide-section-6-1"></a>
 ### 6.1 The initial situation: an outcome problem, not a solution request
 
 A municipal service center provides walk-in assistance to residents submitting permit applications. A manager says: *“People wait too long when we are busy. We should buy a new queuing system.”*
@@ -4082,6 +5345,11 @@ For this exercise, the engineering team develops the following *hypothetical sta
 
 The distinction between **recorded fact, illustrative assumption, model prediction, and verified evidence** matters throughout the chapter. In a real program, every table row would identify its data source and configuration.
 
+[Back to section index](#guide-part-6-index) · [Next: 6.2 →](#guide-section-6-2)
+
+---
+
+<a id="guide-section-6-2"></a>
 ### 6.2 Left side of the V: define the mission and capability gap
 
 **Decision question:** Is the problem material enough to warrant intervention, and what outcome should a solution deliver?
@@ -4108,6 +5376,11 @@ This is preferable to *“The center needs kiosks,”* because it leaves open st
 
 **Output carried forward:** an approved problem statement, stakeholder concerns, candidate measures of effectiveness, and a list of competing explanations that must be investigated.
 
+[← Previous: 6.1](#guide-section-6-1) · [Back to section index](#guide-part-6-index) · [Next: 6.3 →](#guide-section-6-3)
+
+---
+
+<a id="guide-section-6-3"></a>
 ### 6.3 Define the system boundary and Concept of Operations
 
 **Decision question:** What must be inside the system of interest for the engineering conclusions to be valid?
@@ -4158,6 +5431,11 @@ flowchart LR
 
 **Output carried forward:** defined boundary, normal/peak/degraded scenarios, actor responsibilities, and a measurable concept of successful use. See the [Operational View](#src-sv-13-operational-view) and [stakeholder/boundary analysis](#src-an-17-stakeholder-context-and-boundary-analysis).
 
+[← Previous: 6.2](#guide-section-6-2) · [Back to section index](#guide-part-6-index) · [Next: 6.4 →](#guide-section-6-4)
+
+---
+
+<a id="guide-section-6-4"></a>
 ### 6.4 Investigate the current process before choosing a design
 
 **Decision question:** Is the problem fundamentally resource capacity, flow variability, unnecessary work, or some combination?
@@ -4166,23 +5444,23 @@ Start with a [value-stream or bottleneck analysis](#src-an-18-current-state-proc
 
 A quick [capacity analysis](#src-an-21-capacity-throughput-utilization-and-constraint-analysis) provides a first warning:
 
-- **Service rate per position:** With an average service time of ten minutes, assuming uninterrupted service:
+**Service rate per position:** With an average service time of ten minutes, assuming uninterrupted service:
 
-  $$
-  \mu = \frac{60}{10} = 6\ \text{people/hour}
-  $$
+```math
+\mu = \frac{60}{10} = 6\ \text{people/hour}
+```
 
-- **Theoretical capacity of four positions:**
+**Theoretical capacity of four positions:**
 
-  $$
-  4 \times 6 = 24\ \text{people/hour}
-  $$
+```math
+4 \times 6 = 24\ \text{people/hour}
+```
 
-- **Utilization at the planning peak of 24 arrivals/hour:**
+**Utilization at the planning peak of 24 arrivals/hour:**
 
-  $$
-  \rho = \frac{24}{24} = 1 = 100\%
-  $$
+```math
+\rho = \frac{24}{24} = 1 = 100\%
+```
 
 Matching average demand to average theoretical capacity **is not proof that waiting-time requirements are achievable**. In a variable-flow system, 100% utilization leaves no reserve to recover from bursts or interruptions. Under the stationary assumptions of an M/M/4 model with arrival and service rates exactly equal, no finite steady-state mean queueing delay exists.
 
@@ -4190,6 +5468,11 @@ That simple calculation justifies deeper analysis; it does **not** prove that a 
 
 **Evidence still needed:** service-time distribution, arrival peaks within the hour, mix of case types, rework, breaks, and data showing which steps cause delay. The [demand analysis](#src-an-20-demand-workload-and-forecasting-analysis) and [queueing method](#src-an-22-queueing-and-waiting-time-analysis) provide the next level of rigor.
 
+[← Previous: 6.3](#guide-section-6-3) · [Back to section index](#guide-part-6-index) · [Next: 6.5 →](#guide-section-6-5)
+
+---
+
+<a id="guide-section-6-5"></a>
 ### 6.5 Explore solution concepts on the same basis
 
 **Decision question:** Which feasible interventions deserve further investment?
@@ -4210,6 +5493,11 @@ A [feasibility analysis](#src-an-23-feasibility-analysis) screens hard constrain
 
 **Output carried forward:** alternatives with common scenarios, costs and operational assumptions, unresolved feasibility issues, and a plan to test the most influential uncertainty.
 
+[← Previous: 6.4](#guide-section-6-4) · [Back to section index](#guide-part-6-index) · [Next: 6.6 →](#guide-section-6-6)
+
+---
+
+<a id="guide-section-6-6"></a>
 ### 6.6 Quantify the performance implications with a transparent model
 
 **Decision question:** Which concepts plausibly achieve the wait-time outcome, and where do the predictions become fragile?
@@ -4218,22 +5506,26 @@ For teaching purposes, use a simple **M/M/c queue**: Poisson arrivals, exponenti
 
 Define:
 
-- **λ (lambda):** arrival rate, people/hour.
-- **μ (mu):** mean service rate per position, people/hour.
-- **c:** available service positions.
-- **ρ (rho):** utilization of total nominal capacity, calculated as:
+**λ (lambda):** arrival rate, people/hour.
 
-  $$
-  \rho = \frac{\lambda}{c\mu}
-  $$
+**μ (mu):** mean service rate per position, people/hour.
 
-- **Queue delay and threshold:** *Wq* is waiting time before service; *t* is a selected waiting-time threshold. The waiting-time exceedance probability is specified by the relation below.
+**c:** available service positions.
+
+**ρ (rho):** utilization of total nominal capacity, calculated as:
+
+```math
+\rho = \frac{\lambda}{c\mu}
+```
+
+**Queue delay and threshold:** *Wq* is waiting time before service; *t* is a selected waiting-time threshold. The waiting-time exceedance probability is specified by the relation below.
+
 
 For **ρ below 1**, the Erlang-C probability that an arrival must wait is obtained from the stationary M/M/c model. The time-tail relation is:
 
-$$
+```math
 P(W_q > t) = C\!\left(c,\frac{\lambda}{\mu}\right)\,e^{-(c\mu-\lambda)t}
-$$
+```
 
 Here *C* is the Erlang-C probability of waiting, and **t must be in hours** when the rates are per hour. This is the **waiting time before service**, not the total time including service.
 
@@ -4262,6 +5554,11 @@ The stress cases are **alternatives to**, not additions to, the nominal conditio
 
 **Output carried forward:** a quantified trade space, explicit model assumptions, scenario-based performance ranges, and the uncertainty that must be tested.
 
+[← Previous: 6.5](#guide-section-6-5) · [Back to section index](#guide-part-6-index) · [Next: 6.7 →](#guide-section-6-7)
+
+---
+
+<a id="guide-section-6-7"></a>
 ### 6.7 Make the architecture tradeoff and record the rationale
 
 **Decision question:** What should be developed, and what would cause the selection to change?
@@ -4270,19 +5567,20 @@ First apply a **hard constraint**: the concept should plausibly achieve the stak
 
 Then consider lifecycle consequences. Under a purely illustrative cost assumption of **$35 per staffed hour**, two peak operating hours per day, and 250 days per year:
 
-- **Concept C:** Two extra positions incur the following direct annual peak-period staffing cost:
+**Concept C:** Two extra positions incur the following direct annual peak-period staffing cost:
 
-  $$
-  2 \times \$35 \times 2 \times 250 = \$35{,}000\ \text{per year}
-  $$
+```math
+2 \times \$35 \times 2 \times 250 = \$35{,}000\ \text{per year}
+```
 
-- **Concept D:** Three extra positions, under the same assumptions, cost:
+**Concept D:** Three extra positions, under the same assumptions, cost:
 
-  $$
-  3 \times \$35 \times 2 \times 250 = \$52{,}500\ \text{per year}
-  $$
+```math
+3 \times \$35 \times 2 \times 250 = \$52{,}500\ \text{per year}
+```
 
-- **Incremental cost of D over C:** $17,500 per year, *before* facilities, equipment, leave coverage, training, benefits, and other lifecycle costs.
+**Incremental cost of D over C:** $17,500 per year, *before* facilities, equipment, leave coverage, training, benefits, and other lifecycle costs.
+
 
 Cost estimates alone do not determine the decision: the value of satisfying a service objective, uncertainty around performance, accessibility, staffing availability, and support burden also matter. A weighted score can be used after screening and only with transparent, stakeholder-agreed value functions—not as a substitute for factual analysis.
 
@@ -4296,6 +5594,11 @@ Cost estimates alone do not determine the decision: the value of satisfying a se
 
 **Output carried forward:** selected concept with documented rationale, cost assumptions, risks, and evidence required before full commitment.
 
+[← Previous: 6.6](#guide-section-6-6) · [Back to section index](#guide-part-6-index) · [Next: 6.8 →](#guide-section-6-8)
+
+---
+
+<a id="guide-section-6-8"></a>
 ### 6.8 Turn the outcome into verifiable requirements
 
 **Decision question:** What conditions must the system satisfy, without simply restating the preferred design?
@@ -4318,6 +5621,11 @@ The architecture is *not* required to contain seven positions by the stakeholder
 
 **Output carried forward:** baselined system-level obligations, clear scenarios, requirement IDs, accepted metrics, and initial verification cases.
 
+[← Previous: 6.7](#guide-section-6-7) · [Back to section index](#guide-part-6-index) · [Next: 6.9 →](#guide-section-6-9)
+
+---
+
+<a id="guide-section-6-9"></a>
 ### 6.9 Define functions, allocations, interfaces, and performance budgets
 
 **Decision question:** What functions and elements are needed to realize the selected concept?
@@ -4346,35 +5654,42 @@ Then allocate functions to actual elements. This creates the bridge from the [Fu
 
 A simple capacity budget makes the allocation inspectable:
 
-- **Nominal service positions:** Seven at a planning rate of six completions/hour each.
-- **Nominal theoretical capacity**, compared with 24 arrivals/hour:
+**Nominal service positions:** Seven at a planning rate of six completions/hour each.
 
-  $$
-  C_{\mathrm{nominal}} = 7 \times 6 = 42\ \text{completions/hour}
-  $$
+**Nominal theoretical capacity**, compared with 24 arrivals/hour:
 
-- **Nominal utilization:**
+```math
+C_{\mathrm{nominal}} = 7 \times 6 = 42\ \text{completions/hour}
+```
 
-  $$
-  \rho_{\mathrm{nominal}} = \frac{24}{42} \approx 0.571 = 57.1\%
-  $$
+**Nominal utilization:**
 
-- **One-position unavailable:** Six remaining positions have a reduced theoretical capacity and higher utilization at 24 arrivals/hour:
+```math
+\rho_{\mathrm{nominal}} = \frac{24}{42} \approx 0.571 = 57.1\%
+```
 
-  $$
-  C_{\mathrm{degraded}} = 6 \times 6 = 36\ \text{completions/hour}
-  $$
+**One-position unavailable:** Six remaining positions have a reduced theoretical capacity and higher utilization at 24 arrivals/hour:
 
-  $$
-  \rho_{\mathrm{degraded}} = \frac{24}{36} \approx 0.667 = 66.7\%
-  $$
+```math
+C_{\mathrm{degraded}} = 6 \times 6 = 36\ \text{completions/hour}
+```
 
-- **Primary uncertainty:** The assumed ten-minute mean and its variability, plus staffing uptime and arrival bursts.
+```math
+\rho_{\mathrm{degraded}} = \frac{24}{36} \approx 0.667 = 66.7\%
+```
+
+**Primary uncertainty:** The assumed ten-minute mean and its variability, plus staffing uptime and arrival bursts.
+
 
 These numbers are **budgets and model inputs**, not promises of realized end-to-end throughput. The [performance budgeting method](#src-an-30-performance-budgeting-margins-and-robustness-analysis) should connect these allocations to the system-level timing requirement.
 
 A preliminary interface contract might specify that **CreateRequest** returns a unique ID, **AssignRequest** references that ID and a valid staffed position, and **CompleteRequest** records a terminal state. Message schema, retries, timing, versioning, ownership, error conditions, and auditability must be agreed by both sides. Use the [Interface View](#src-sv-110-interface-view), [interface models](#src-sv-11-interface-and-integration-models), and [interface/dependency analysis](#src-an-29-interface-dependency-and-integration-analysis).
 
+[← Previous: 6.8](#guide-section-6-8) · [Back to section index](#guide-part-6-index) · [Next: 6.10 →](#guide-section-6-10)
+
+---
+
+<a id="guide-section-6-10"></a>
 ### 6.10 Model behavior and failure, not only the happy path
 
 **Decision question:** How should the solution behave when messages, positions, and requests are not in the nominal state?
@@ -4409,6 +5724,11 @@ Perform an initial [FMEA/FMECA](#src-an-32-fmea-and-fmeca), [safety/hazard analy
 
 **Output carried forward:** event/state behavior, interface agreements, controls, fault scenarios, and tests required for a credible assurance case. The model must now include **what happens under adverse conditions**, not merely what happens when everything works.
 
+[← Previous: 6.9](#guide-section-6-9) · [Back to section index](#guide-part-6-index) · [Next: 6.11 →](#guide-section-6-11)
+
+---
+
+<a id="guide-section-6-11"></a>
 ### 6.11 Bottom of the V: realize and control the configuration
 
 **Decision question:** What exactly will be implemented and how do we ensure it matches the selected design?
@@ -4425,6 +5745,11 @@ Important controls include:
 
 Methods here include [statistical process control and measurement-system analysis](#src-an-39-statistical-process-control-process-capability-and-measurement-system-analysis) and [verification planning/coverage](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis). The output is an **as-built/as-configured baseline** released for integration and system-level verification.
 
+[← Previous: 6.10](#guide-section-6-10) · [Back to section index](#guide-part-6-index) · [Next: 6.12 →](#guide-section-6-12)
+
+---
+
+<a id="guide-section-6-12"></a>
 ### 6.12 Right side of the V: integrate from interfaces to system claims
 
 **Decision question:** Do elements work together, and does the realized system satisfy its specified requirements?
@@ -4448,9 +5773,9 @@ An illustrative verification cross-reference matrix (VCRM) might be:
 
 To illustrate why **statistical evidence requires interpretation**, imagine a hypothetical 50-hour performance exercise under the nominal condition. At 24 arrivals/hour, that is approximately **1,200 arrivals**; suppose **1,177** begin service within ten minutes. The observed fraction is:
 
-$$
+```math
 \hat{p}_{\mathrm{nominal}} = \frac{1{,}177}{1{,}200} \approx 98.08\%
-$$
+```
 
 Under a simplified independent-binomial model, the approximate two-sided 95% Wilson confidence interval has a lower bound near **97.14%**. That would appear supportive of a 95% requirement.
 
@@ -4458,15 +5783,15 @@ But arrival outcomes in a queue are often **dependent**, and behavior varies acr
 
 For an equally illustrative 50-hour surge exercise, 28.8 arrivals/hour implies about 1,440 arrivals; if 1,400 begin service within ten minutes, the aggregate observed proportion would be:
 
-$$
+```math
 \hat{p}_{\mathrm{surge}} = \frac{1{,}400}{1{,}440} \approx 97.22\%
-$$
+```
 
 In degraded operation, if 1,160 of 1,200 meet the target, the proportion is:
 
-$$
+```math
 \hat{p}_{\mathrm{degraded}} = \frac{1{,}160}{1{,}200} \approx 96.67\%
-$$
+```
 
 Both demand appropriate scenario-level and dependence-aware review before any real acceptance conclusion.
 
@@ -4474,6 +5799,11 @@ The associated analyses are [design of experiments/statistical verification](#sr
 
 **Output carried forward:** controlled requirement-level evidence, anomaly history, configuration record, unresolved limitations, and readiness for operational validation.
 
+[← Previous: 6.11](#guide-section-6-11) · [Back to section index](#guide-part-6-index) · [Next: 6.13 →](#guide-section-6-13)
+
+---
+
+<a id="guide-section-6-13"></a>
 ### 6.13 Validation asks a different question from verification
 
 **Decision question:** Even if the system meets its testable requirements, has the public service experience actually improved for the intended users?
@@ -4495,6 +5825,11 @@ The validation plan should compare equivalent scenarios before and after impleme
 
 Those claims require different evidence. See [validation, operational evaluation, pilots, and benefit-realization analysis](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis).
 
+[← Previous: 6.12](#guide-section-6-12) · [Back to section index](#guide-part-6-index) · [Next: 6.14 →](#guide-section-6-14)
+
+---
+
+<a id="guide-section-6-14"></a>
 ### 6.14 Operations, change, and eventual retirement close the learning loop
 
 **Decision question:** Does the system keep meeting the need, and how should evidence from real use change it?
@@ -4505,6 +5840,11 @@ If observed mean service time drifts upward, the original queue-model prediction
 
 When the service system is replaced, retirement must include record retention/migration, continuity during cutover, withdrawal of obsolete interfaces, staff transition, privacy controls, and lessons for the successor. Useful methods include [maintenance and renewal analysis](#src-an-44-maintenance-replacement-and-renewal-analysis), [continuous improvement](#src-an-45-lean-six-sigma-continuous-improvement-and-productivity-analysis), and [retirement/transition analysis](#src-an-46-retirement-reverse-logistics-data-disposition-and-transition-analysis).
 
+[← Previous: 6.13](#guide-section-6-13) · [Back to section index](#guide-part-6-index) · [Next: 6.15 →](#guide-section-6-15)
+
+---
+
+<a id="guide-section-6-15"></a>
 ### 6.15 One complete chain of traceability
 
 A single system performance obligation can be traced across the whole engineering effort:
@@ -4535,6 +5875,11 @@ flowchart TD
     A -. "compare architectures" .-> S
 ```
 
+[← Previous: 6.14](#guide-section-6-14) · [Back to section index](#guide-part-6-index) · [Next: 6.16 →](#guide-section-6-16)
+
+---
+
+<a id="guide-section-6-16"></a>
 ### 6.16 Review the entire case against the V
 
 | Lifecycle step | Question and decision | Most useful representation | Method or evidence |
@@ -4553,6 +5898,11 @@ flowchart TD
 | Operations/evolution | Are outcomes sustained and assumptions still valid? | KPI trends and support models | SPC, capacity update, improvement analysis |
 | Retirement/replacement | How is continuity preserved during change? | Transition and disposition plan | Migration, retirement, and knowledge-transfer analysis |
 
+[← Previous: 6.15](#guide-section-6-15) · [Back to section index](#guide-part-6-index) · [Next: 6.17 →](#guide-section-6-17)
+
+---
+
+<a id="guide-section-6-17"></a>
 ### 6.17 Check your understanding
 
 1. **Why not start by buying queue-management software?** Because a stakeholder need is not a solution; staffing, workflow, variability, and technical causes must first be distinguished.
