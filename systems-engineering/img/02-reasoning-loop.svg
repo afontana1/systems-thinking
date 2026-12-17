@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="745" viewBox="0 0 1200 745" role="img" aria-labelledby="title desc">
+<title id="title">Question-driven reasoning within the V</title><desc id="desc">Use the loop to define, synthesize, investigate or establish evidence at the relevant lifecycle activity.</desc>
+<defs><marker id="a-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#64778a"/></marker><marker id="a-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#286393"/></marker><marker id="a-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#13786e"/></marker><marker id="a-gold" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#9b651e"/></marker><marker id="a-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#a84337"/></marker></defs>
+<rect x="0" y="0" width="1200" height="745" rx="16" fill="#ffffff" stroke="#c6d3de" stroke-width="2" />
+<rect x="29" y="26" width="7" height="37" rx="3" fill="#286393" stroke="#286393" stroke-width="0" />
+<text x="52" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold" fill="#172c40" text-anchor="start" >Question-driven reasoning within the V</text>
+<text x="52" y="84" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >Use the loop to define, synthesize, investigate or establish evidence at the relevant lifecycle activity.</text>
+<rect x="40" y="120" width="1120" height="58" rx="11" fill="#f0f4f7" stroke="#64778a" stroke-width="1.6" />
+<text x="600.0" y="156.56" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#172c40" text-anchor="middle" >Lifecycle objective • system state • applicable baseline and commitments</text>
+<rect x="40" y="225" width="252" height="98" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="56" y="259.44" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#172c40" text-anchor="start" >1. Frame the question</text>
+<text x="56" y="283.15999999999997" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Identify the intended</text>
+<text x="56" y="302.35999999999996" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >engineering output.</text>
+<rect x="329" y="225" width="252" height="98" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="345" y="260.28" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="start" >2. Establish context</text>
+<text x="345" y="284.32" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Needs, constraints,</text>
+<text x="345" y="303.52" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >scenarios and criteria.</text>
+<rect x="618" y="225" width="252" height="98" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="634" y="260.28" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="start" >3. Select viewpoints</text>
+<text x="634" y="284.32" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Construct or retrieve</text>
+<text x="634" y="303.52" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >relevant views.</text>
+<rect x="907" y="225" width="252" height="98" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="923" y="250.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#172c40" text-anchor="start" >4. Represent or</text>
+<text x="923" y="269.72" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#172c40" text-anchor="start" >synthesize</text>
+<text x="923" y="293.44" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Model the system or create</text>
+<text x="923" y="312.64" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >candidate definitions.</text>
+<path d="M 292,274.0 L 329,274.0" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<path d="M 581,274.0 L 618,274.0" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<path d="M 870,274.0 L 907,274.0" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<path d="M 166,178 L 166,225" fill="none" stroke="#64778a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gray)"/>
+<rect x="40" y="440" width="252" height="98" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="56" y="465.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#172c40" text-anchor="start" >8. Trace and carry</text>
+<text x="56" y="484.72" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#172c40" text-anchor="start" >forward</text>
+<text x="56" y="508.44" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Update baselines, links and</text>
+<text x="56" y="527.64" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >evidence status.</text>
+<rect x="329" y="440" width="252" height="98" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="345" y="465.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#172c40" text-anchor="start" >7. Define, revise or</text>
+<text x="345" y="484.72" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#172c40" text-anchor="start" >decide</text>
+<text x="345" y="508.44" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Produce an artifact or</text>
+<text x="345" y="527.64" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >assess the claim.</text>
+<rect x="618" y="440" width="252" height="98" rx="11" fill="#fff3df" stroke="#9b651e" stroke-width="1.6" />
+<text x="634" y="475.28" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="start" >6. Interpret findings</text>
+<text x="634" y="499.32" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Scope, uncertainty and</text>
+<text x="634" y="518.52" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >implications.</text>
+<rect x="907" y="440" width="252" height="98" rx="11" fill="#fff3df" stroke="#9b651e" stroke-width="1.6" />
+<text x="923" y="475.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="start" >5. Select methods</text>
+<text x="923" y="499.9" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Analyze, compare, inspect,</text>
+<text x="923" y="519.1" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >test or evaluate.</text>
+<path d="M 907,489.0 L 870,489.0" fill="none" stroke="#9b651e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gold)"/>
+<path d="M 618,489.0 L 581,489.0" fill="none" stroke="#13786e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-teal)"/>
+<path d="M 329,489.0 L 292,489.0" fill="none" stroke="#13786e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-teal)"/>
+<path d="M 1033,323 L 1033,440" fill="none" stroke="#64778a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gray)"/>
+<rect x="312" y="350" width="575" height="63" rx="11" fill="#fff3df" stroke="#9b651e" stroke-width="1.6" />
+<text x="599.5" y="388.34" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >Concurrent evidence and acceptance planning</text>
+<path d="M 455,323 L 455,350" fill="none" stroke="#9b651e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-gold)"/>
+<path d="M 887,381 L 963,381 L 963,440" fill="none" stroke="#9b651e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-gold)"/>
+<path d="M 166,538 L 166,572 L 20,572 L 20,274 L 40,274" fill="none" stroke="#13786e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-teal)"/>
+<rect x="135.87" y="577" width="268.27" height="24" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="270" y="593" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#13786e" text-anchor="middle" >New questions / next iteration</text>
+<path d="M 744,538 L 744,600 L 1170,600 L 1170,275 L 1159,275" fill="none" stroke="#64778a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-gray)"/>
+<rect x="804.77" y="606" width="292.45" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="951" y="621" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#64778a" text-anchor="middle" >Revise assumptions or alternatives</text>
+<path d="M 455,538 L 455,652 L 1190,652 L 1190,194 L 455,194 L 455,225" fill="none" stroke="#13786e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-teal)"/>
+<rect x="463.34" y="659" width="455.31" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="691" y="674" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#13786e" text-anchor="middle" >Unsupported claim or new constraints → revisit context</text>
+<text x="52" y="711.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Solid arrows show a typical reasoning flow; dashed arrows show replanning, feedback, or concurrent evidence work.</text>
+</svg>

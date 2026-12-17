@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510" role="img" aria-labelledby="title desc">
+<title id="title">From stakeholder concern to architecture content</title><desc id="desc">Conceptual architecture-description relationships—not a mandatory hierarchy of diagram types.</desc>
+<defs><marker id="a-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#64778a"/></marker><marker id="a-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#286393"/></marker><marker id="a-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#13786e"/></marker><marker id="a-gold" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#9b651e"/></marker><marker id="a-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#a84337"/></marker></defs>
+<rect x="0" y="0" width="1200" height="510" rx="16" fill="#ffffff" stroke="#c6d3de" stroke-width="2" />
+<rect x="29" y="26" width="7" height="37" rx="3" fill="#286393" stroke="#286393" stroke-width="0" />
+<text x="52" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold" fill="#172c40" text-anchor="start" >From stakeholder concern to architecture content</text>
+<text x="52" y="84" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >Conceptual architecture-description relationships—not a mandatory hierarchy of diagram types.</text>
+<rect x="44" y="137" width="256" height="78" rx="11" fill="#f0f4f7" stroke="#64778a" stroke-width="1.6" />
+<text x="172.0" y="183.56" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#172c40" text-anchor="middle" >Stakeholder</text>
+<rect x="352" y="137" width="256" height="78" rx="11" fill="#f0f4f7" stroke="#64778a" stroke-width="1.6" />
+<text x="480.0" y="183.56" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#172c40" text-anchor="middle" >Concern</text>
+<rect x="900" y="137" width="256" height="78" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="1028.0" y="183.56" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#172c40" text-anchor="middle" >Viewpoint</text>
+<path d="M 300,176 L 352,176" fill="none" stroke="#64778a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gray)"/>
+<rect x="306.75" y="147" width="38.5" height="22" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="326" y="161" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >has</text>
+<path d="M 900,176 L 608,176" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<rect x="720.09" y="145" width="67.81" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="754" y="160" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#286393" text-anchor="middle" >frames</text>
+<rect x="352" y="306" width="256" height="84" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="480.0" y="355.56" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#172c40" text-anchor="middle" >Architecture view</text>
+<rect x="900" y="306" width="256" height="84" rx="11" fill="#f0f4f7" stroke="#64778a" stroke-width="1.6" />
+<text x="1028.0" y="343.25" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >Model kinds /</text>
+<text x="1028.0" y="366.43" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >conventions</text>
+<path d="M 1028,215 L 1028,306" fill="none" stroke="#64778a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gray)"/>
+<rect x="1035" y="256" width="77.48" height="22" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="1040" y="270" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#64778a" text-anchor="start" >specifies</text>
+<path d="M 900,200 L 756,200 L 756,348 L 608,348" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<rect x="764" y="268" width="76.05" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="769" y="283" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#286393" text-anchor="start" >governs</text>
+<path d="M 480,306 L 480,215" fill="none" stroke="#286393" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<rect x="489" y="247" width="93.08" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="494" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#286393" text-anchor="start" >addresses</text>
+<rect x="44" y="306" width="256" height="84" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="172.0" y="355.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="middle" >Models / diagrams</text>
+<path d="M 352,348 L 300,348" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<rect x="303.96" y="321" width="44.08" height="21" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="326" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#286393" text-anchor="middle" >uses</text>
+<path d="M 900,367 L 840,367 L 840,426 L 172,426 L 172,390" fill="none" stroke="#64778a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-gray)"/>
+<rect x="412.79" y="406" width="384.42" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="605" y="421" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#64778a" text-anchor="middle" >model kinds guide compatible representations</text>
+<text x="52" y="476.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >A view can use several models; the same model information can contribute to more than one view.</text>
+</svg>

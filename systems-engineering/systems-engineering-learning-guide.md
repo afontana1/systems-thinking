@@ -1,7 +1,7 @@
 # Systems Engineering Master Learning Guide
 **Lifecycle • Views • Models & Diagrams • Analysis Methods • Decisions • Evidence**
 
-> **Purpose.** Learn systems engineering as a connected process: start with a question or stakeholder concern; identify useful views, models, and diagrams; select an appropriate analysis at the right point in the systems engineering V; and carry forward decisions, traceability, and evidence. Complete view and model references are integrated in Part III, and analytical methods are in Part IV. A method can support more than one view, model, or lifecycle phase.
+> **Purpose.** Learn how systems engineering questions evolve across the V, how those questions determine useful viewpoints and representations, and how analytical methods support the definition, realization, verification, validation, and evolution of a system. The lifecycle establishes the engineering objective; the question identifies what must be understood, defined, evaluated, or demonstrated; and views, models, and analyses support the answer. Parts II–V provide the integrated lifecycle, viewpoint, method, and question-selection references; Part VI applies them to an end-to-end engineering case.
 
 <a id="guide-contents"></a>
 ## Contents
@@ -30,26 +30,34 @@
 <a id="guide-foundations"></a>
 ## Part I — Foundations and mental models
 
-Systems engineering is a way of **turning stakeholder concerns into justified decisions and defensible evidence**. The engineer is rarely asked merely to draw a diagram or calculate a number. The underlying task is to determine what matters, understand the system well enough to make a choice, and show why the choice is reasonable under defined conditions.
+Systems engineering involves answering an evolving set of questions about **why a system is needed, what it must accomplish, how it can be realized, and whether the realized system satisfies its requirements and intended use**. It includes both understanding systems and synthesizing solutions: describing and diagnosing existing conditions, defining future capabilities and obligations, creating and evaluating candidate architectures, and establishing evidence about the realized system.
 
-This guide connects three complementary questions:
+The engineering V provides the organizing structure for these questions. Moving down the V, engineers progressively define the need, intended operation, requirements, architecture, and detailed design. At the bottom they realize the solution. Moving up the V, they integrate elements and establish evidence against the definitions and commitments made earlier. Operational experience may reveal new questions and initiate another engineering iteration.
 
-1. **What do we need to understand?** Use stakeholder concerns, viewpoints, and views to identify the relevant aspect of the system.
-2. **How should we represent it?** Use models and diagrams to make boundaries, structures, behaviors, dependencies, and assumptions explicit.
-3. **How should we evaluate it?** Use analytical methods to compare alternatives, estimate performance, expose uncertainty, derive requirements, or establish evidence at the appropriate lifecycle stage.
+This guide connects three complementary dimensions:
 
-The engineering V supplies the context: **when a question must be answered, what decisions depend on the answer, and how strong the supporting evidence needs to be**. The rest of this part develops that connection rather than treating the terms as separate vocabulary.
+1. **Lifecycle and engineering objective.** What are we trying to establish at this stage: a need, a feasible concept, a requirement, a design, compliance, operational suitability, or a basis for change?
+2. **Viewpoints, views, and representations.** What aspects of the system and its context are relevant to that question, and how should they be modeled or communicated?
+3. **Analyses and evidence.** How can we investigate the question, generate or evaluate alternatives, derive or allocate obligations, predict behavior, or demonstrate a claim? What evidence is appropriate to the decision?
+
+These dimensions are connected by the engineering question. Viewpoints and analytical methods are question-bound, but neither is exclusive to a single phase. An Operational View may describe a current system, a proposed operating concept, or an actual fielded system. The same capacity method may help diagnose a shortfall, size a candidate architecture, establish a performance budget, or assess measured performance.
+
+Systems analysis is therefore an essential part of systems engineering, not a replacement for it. A useful analysis changes what is known, defined, decided, or demonstrated; an engineering process connects those results to requirements, realization, verification, and validation.
+
+![Lifecycle objective, system state and concern shape the engineering question; complementary views and methods support the engineering output.](img/01-question-driven-framework.svg)
+
+*The question selects the relevant views and analyses; their products connect to the wider engineering lifecycle.*
 
 <a id="guide-part-1-index"></a>
 
 **In this part**
 
-- [1.1 Start with the concern, not the tool](#guide-section-1-1)
-- [1.2 Six concepts that must remain distinct](#guide-section-1-2)
-- [1.3 The integrated reasoning loop: a worked mental model](#guide-section-1-3)
-- [1.4 A small example of the loop in action](#guide-section-1-4)
+- [1.1 Start with the concern, then ask the lifecycle question](#guide-section-1-1)
+- [1.2 Seven concepts that must remain distinct](#guide-section-1-2)
+- [1.3 The integrated reasoning loop within the V](#guide-section-1-3)
+- [1.4 A small example: one concern through the V](#guide-section-1-4)
 - [1.5 Understanding the V as paired definition and evidence](#guide-section-1-5)
-- [1.6 How analytical maturity changes across the V](#guide-section-1-6)
+- [1.6 How the purpose and maturity of analysis change across the V](#guide-section-1-6)
 - [1.7 Traceability is the connective tissue](#guide-section-1-7)
 - [1.8 Verification, validation, and model credibility](#guide-section-1-8)
 - [1.9 Choose views, models, and methods by the kind of question](#guide-section-1-9)
@@ -61,148 +69,146 @@ The engineering V supplies the context: **when a question must be answered, what
 ---
 
 <a id="guide-section-1-1"></a>
-### 1.1 Start with the concern, not the tool
+### 1.1 Start with the concern, then ask the lifecycle question
 
-Consider a stakeholder asking, *“Will this service keep working when demand peaks?”* There are several distinct questions hidden inside it:
+Consider a stakeholder concerned about **timely service during peak demand**. This is a concern, not yet a requirement, an architecture, or a single analytical question.
 
-- **Mission:** What consequence does poor service have for the user or organization?
-- **Operational:** What does a peak period look like, and what do people do during it?
-- **Functional:** Which activities must the system perform to admit, route, process, and complete requests?
-- **Structural:** Which people, facilities, software, and connections supply the required capacity?
-- **Behavioral:** What happens when requests arrive together, a server fails, or work must be retried?
-- **Performance:** How much capacity and margin are needed to meet an acceptable waiting-time target?
-- **Verification and validation:** How will we establish both technical compliance and usefulness in actual operation?
+The engineering question changes depending on the lifecycle objective and the state of the system being considered:
 
-Those are different **views of one concern**, not seven unrelated deliverables. The appropriate starting point depends on the decision: mission framing may need a capability gap, architecture selection may need a queueing model, and final acceptance may need controlled test results and user evaluation.
+| Lifecycle objective | Typical engineering question | First useful viewpoints |
+| --- | --- | --- |
+| Mission / opportunity | What service capability is needed, and what gap or future opportunity warrants action? | Mission, Capability, Stakeholder / Context |
+| Concept exploration | What alternative ways of providing service could meet the need? | Operational, Capability, Functional / Logical, Analysis / Performance |
+| Intended operation | How should people and supporting systems work together during normal, peak, and degraded use? | Operational, Context, Behavioral |
+| Requirements definition | What demand envelope and service-level outcomes must the system demonstrably satisfy? | Requirements / Needs, Operational, Analysis / Performance, V&V |
+| Architecture and detailed design | What functions, resources, behaviors, interfaces, and allocations could satisfy those obligations? | Functional / Logical, Physical / Structural, Behavioral, Interface, Traceability |
+| Integration and verification | Do the realized elements interact correctly, and does the integrated system meet its specified requirements? | Interface, Behavioral, Requirements, V&V, Traceability |
+| Validation | Does the system deliver the intended service in representative operational conditions? | Operational, Mission, Stakeholder, V&V |
+| Operations and evolution | Is the fielded system sustaining the benefit, and should its requirements or design change? | Operational, Analysis / Performance, Deployment / Support, Lifecycle |
 
-**Learning rule:** State the decision and the conditions of interest before selecting a notation, model, or method. A model that does not help answer a real question may add detail without increasing understanding.
+The same concern is being carried forward, but the **questions, objects of reasoning, expected outputs, and evidence change**. Early questions may concern a system that does not yet exist; later ones may concern a controlled design or an operating configuration. A current-state investigation is helpful when a predecessor exists, but a greenfield system can begin with unmet needs, analogous systems, forecasts, and prospective scenarios rather than measurements of the proposed system.
+
+For instance, an Operational View of an existing service might expose actual handoffs and delays. An Operational View of a proposed service might define intended activities and future roles. An Operational View used for validation might describe representative users, scenarios, and observed outcomes. The viewpoint remains relevant, but the purpose, content, and evidence differ.
+
+**Learning rule:** State the lifecycle objective, system of interest (including its state or configuration), stakeholder concern, question, and expected engineering output before selecting a viewpoint, notation, model, or method. Do not confuse explaining a current condition with proposing a solution, predicting its behavior, or demonstrating that a realized system meets a requirement.
 
 [Back to section index](#guide-part-1-index) · [Next: 1.2 →](#guide-section-1-2)
 
 ---
 
 <a id="guide-section-1-2"></a>
-### 1.2 Six concepts that must remain distinct
+### 1.2 Seven concepts that must remain distinct
 
 | Concept | What it means in practice | Typical example | Important distinction |
 | --- | --- | --- | --- |
-| **Concern / engineering question** | A stakeholder's uncertainty, interest, constraint, or decision | Can peak demand be served within an acceptable delay? | It is the reason for the work, not a model name. |
-| **Viewpoint** | Conventions for developing and interpreting a view in relation to concerns, stakeholders, notations, methods, and model kinds | An operational viewpoint that emphasizes performers and activity exchanges | It specifies *how to look*, not one particular picture. |
-| **View** | Selected architecture content addressing one or more concerns | An operational view showing arrival, triage, service, and escalation | A view may draw on several models and representations. |
-| **Model / diagram** | A structured abstraction of a system aspect or relationship | Context diagram, activity model, requirement hierarchy, interface matrix | A diagram is a presentation of information, not automatically a calibrated predictor. |
-| **Analysis method** | A repeatable way to evaluate a question or claim | Demand analysis, queueing, FMEA, trade study, hypothesis test | A method can use and produce models, tables, and diagrams. |
-| **Decision / evidence** | A conclusion plus its reviewable basis, including scope, assumptions, results, uncertainty, and acceptance criteria | Select six service positions, subject to a peak-load test | An unsupported numerical answer is not yet decision-quality evidence. |
+| **Concern / engineering question** | The concern is a stakeholder interest, need, risk, or uncertainty; the question makes the aspect to be addressed explicit in the lifecycle context | Concern: timely service. Question: what peak-load performance must the future system satisfy? | A concern can generate several questions across the V. |
+| **Viewpoint** | Conventions for constructing and interpreting views in relation to concerns, stakeholders, notations, methods, and model kinds | An operational viewpoint emphasizing activities, actors, and exchanges | It specifies how to look, not a particular picture. |
+| **View** | Selected architecture content addressing one or more concerns under a viewpoint | A proposed operational view of arrival, intake, service, and escalation | It may draw on several models and representations. |
+| **Model / diagram** | A structured abstraction of a system aspect or relationship, and a presentation of model information | Context diagram, activity model, requirement hierarchy, interface matrix | A diagram is not automatically a calibrated predictor; models may represent current or proposed systems. |
+| **Analysis method** | A systematic way to investigate, derive, compare, evaluate, or establish a claim | Demand analysis, requirements analysis, queueing, trade study, FMEA, statistical verification | A method can use and produce models, tables, diagrams, and engineering artifacts. |
+| **Engineering output / decision** | The result to be defined, changed, or decided, given the lifecycle question | A derived waiting-time requirement, selected architecture, allocated budget, or verification disposition | Defining an obligation or selecting a design is different from demonstrating compliance. |
+| **Evidence / rationale** | Reviewable basis for an engineering claim or decision, with relevant conditions, assumptions, uncertainty, and limitations | Queueing predictions supporting concept selection; controlled system test data supporting conformance | Evidence must be sufficient for the specific claim; the same result does not support every claim. |
 
 The distinction between **viewpoint, view, and model kind** follows the architecture-description approach explained in the [views and viewpoints reference](#src-sv-part-i--views-and-viewpoints) and its [ISO/IEC/IEEE 42010 discussion](#src-sv-isoiecieee-42010-framing). The distinction between a method and its evidence follows the [minimum analysis discipline](#src-an-2-minimum-analysis-discipline).
 
-A single queueing model might be represented in an Operational View to explain user delays, an Analysis / Performance View to support sizing, and a Verification View to define an expected response under test. Conversely, an Operational View might use an activity diagram, a staffing model, a scenario narrative, and a workload table together. **Neither relationship is one-to-one.**
+A single queueing model might support an Operational View of delays, a Performance View for concept sizing, and a Verification View for planning load scenarios. Conversely, an Operational View might use an activity diagram, a staffing model, a scenario narrative, and a workload table together. A test result supporting a requirement may also inform an operational view. Neither viewpoint-to-model nor viewpoint-to-method relationships are one-to-one.
 
 [← Previous: 1.1](#guide-section-1-1) · [Back to section index](#guide-part-1-index) · [Next: 1.3 →](#guide-section-1-3)
 
 ---
 
 <a id="guide-section-1-3"></a>
-### 1.3 The integrated reasoning loop: a worked mental model
+### 1.3 The integrated reasoning loop within the V
 
-The following loop is the central organizing idea of this handbook. It is deliberately a **feedback system**, not a checklist that must always be followed in a fixed order.
+There are two connected levels of reasoning:
 
-```mermaid
-flowchart TD
-    C["1. Stakeholder concern and decision"] --> B["2. Boundary, scenario, and success criteria"]
-    B --> V["3. Select viewpoints and develop views"]
-    V --> M["4. Build or reuse representations"]
-    M --> A["5. Select and execute analysis"]
-    A --> I["6. Interpret results and uncertainty"]
-    I --> D["7. Decide, allocate, and record rationale"]
-    D --> E["8. Plan or collect verification / validation evidence"]
-    E --> U["9. Update baselines and learning"]
-    U --> C
-    I -. "missing information" .-> B
-    E -. "claim not supported" .-> A
-    L["V phase, risk, and required fidelity"] -.-> A
-    L -.-> E
-```
+- **The engineering lifecycle** progressively defines and realizes a system and establishes evidence about it. It connects needs, operational concepts, requirements, architecture, detailed design, implementation, integration, verification, validation, and subsequent evolution.
+- **The question-driven reasoning loop** is a reusable way of working within any of those activities. It helps the engineer investigate, synthesize, define, evaluate, or demonstrate what the lifecycle activity requires.
 
-#### Step 1 — Define the decision and the person who needs it
+The loop is not a replacement for the V, and not every question demands all of its activities with equal effort. Requirements definition, architectural synthesis, verification planning, and defect investigation each use the loop for a different purpose.
 
-Write the question in a way that allows action. “Investigate capacity” is a topic; “Decide whether the proposed architecture can meet peak demand with acceptable delay” is a decision. Identify who owns the decision, which stakeholder outcomes it affects, and what would change if the answer were different. Distinguish a *need* (“users must receive timely service”) from a *solution proposal* (“buy more servers”).
+![Eight-step engineering reasoning loop, showing concurrent evidence planning and feedback into context and candidate definitions.](img/02-reasoning-loop.svg)
 
-**Output:** a decision statement, stakeholder concern, and candidate measures of success. The [Enterprise / Mission View](#src-sv-11-enterprise--mission--strategic-view) and [Capability View](#src-sv-14-capability-view) are often useful here.
+#### Step 1 — Frame the engineering question and intended output
 
-#### Step 2 — Make the boundary and scenario explicit
+Identify the lifecycle objective, stakeholder concern, decision or responsibility, system state (current, proposed, designed, realized, or operating), and the output needed. A question may be descriptive (what exists?), diagnostic (why is it inadequate?), generative (what functions or architectures could meet the need?), allocative (what must each element achieve?), predictive (will a candidate satisfy the target?), or confirmatory (is there adequate evidence of satisfaction?).
 
-Define the system of interest, external actors, operating modes, loads, environmental conditions, constraints, and what is excluded. A capacity answer for average weekday traffic is not automatically an answer for peak demand or degraded operation. A boundary that excludes operators, partner systems, or rework can invalidate an otherwise elegant model.
+**Output:** a focused question and intended engineering product, such as a capability-gap statement, requirement, trade-space recommendation, interface specification, verification case, or requirement-closure disposition.
 
-**Output:** a context or boundary model, a set of operational scenarios, assumptions, and measurable acceptance conditions. Start with the [Stakeholder / Context View](#src-sv-12-stakeholder--context-view) and [Operational View](#src-sv-13-operational-view).
+#### Step 2 — Establish context, needs, constraints, and criteria
 
-#### Step 3 — Choose views that expose the relevant mechanisms
+Define the system-of-interest boundary, external actors, scenarios, operating conditions, and relevant existing commitments. Establish what success means for this question. For concept exploration, that might be a minimum capability and feasibility criterion; for requirements definition, a measurable obligation; for verification, a controlled requirement and acceptance rule. Identify verification and validation feasibility as definitions are created, rather than deferring evidence planning until after design.
 
-Ask which aspects must be visible to answer the question. If delays result from workflow and staffing, examine operational processes and resource contention. If delays result from software exchanges, add Information, Service, Interface, and Behavioral Views. If failure or harm matters, include Safety / Security / Assurance. View selection is driven by **concerns, not by a universal mandatory diagram set**.
+**Output:** context, applicable needs and requirements, scenario set, constraints, criteria, and assumptions. Useful starting points include the [Stakeholder / Context View](#src-sv-12-stakeholder--context-view), [Operational View](#src-sv-13-operational-view), and [Requirements / Needs View](#src-sv-112-requirements--needs-view).
 
-**Output:** a short view plan: concern → view → what that view must reveal. Part III provides the integrated [view selection and detailed reference](#guide-views).
+#### Step 3 — Select viewpoints and construct or retrieve views
 
-#### Step 4 — Build the least complicated useful representation
+Ask which aspects must be visible to address the question. Requirements and Traceability Views expose obligations and their sources; Functional and Behavioral Views address what must happen; Physical and Interface Views address realization and interactions; V&V Views connect claims to intended or collected evidence. Operational, Mission, Performance, and Assurance Views may inform each of these activities.
 
-Represent the system at the abstraction necessary for the decision. A context diagram establishes who is connected; an activity diagram exposes handoffs; a state machine exposes modes and transitions; a block diagram exposes composition; a parametric or queueing model supports quantitative predictions. Reuse existing representations if their assumptions, configuration, and fidelity match the question. Explicitly note what the model omits.
+**Output:** concern → question → viewpoint → information required. A question can require multiple complementary views; the presence of a view does not imply a mandatory diagram set. See [Part III](#guide-views).
 
-**Output:** models with named elements, units, assumptions, sources, and relationships. The [model family index](#guide-models) lists representations, and Part III includes their complete diagram-type tables alongside the associated views.
+#### Step 4 — Represent the system or synthesize candidate definitions
 
-#### Step 5 — Select the analytical method and appropriate rigor
+Use the selected views to construct, reuse, or refine representations appropriate to the system state and engineering level. Describe an actual process when investigating its behavior. For a proposed system, synthesize functions, define alternative allocations, construct candidate structures or interactions, or draft requirements and verification cases. Make configuration, assumptions, abstraction, and relationships explicit. A proposed design is a hypothesis about how a need might be realized, not a record of an operating system.
 
-Different questions need different methods. **Capacity analysis** tests whether effective supply can meet demand; **queueing analysis** explains delay caused by variability; **trade-space analysis** compares competing alternatives; **FMEA** identifies failure modes; **verification analysis** determines whether the evidence actually closes a requirement. The method may involve calculation, structured reasoning, simulation, experiment, inspection, testing, or observed operations.
+**Output:** current-state models, proposed operational models, candidate requirements and architectures, allocation and interface models, or as-built/test representations, as appropriate. See the [model family index](#guide-models).
 
-Select the method according to the question, data quality, consequence of error, available resources, and lifecycle maturity. A simple upper-bound calculation may suffice to reject an obviously infeasible concept but will not necessarily support final acceptance.
+#### Step 5 — Select analysis and evaluation methods
 
-**Output:** method selection, analysis plan, justified assumptions, and the criteria by which results will be interpreted. See [analysis maturity](#src-an-1-interpreting-analysis-maturity-across-the-lifecycle) and the [method catalog](#guide-analyses).
+Choose methods suited to the question and available information. Capacity and queueing analysis can diagnose constraints or compare proposed architectures; requirements analysis can derive or assess obligations; functional analysis can support synthesis and allocation; interface and risk analyses can expose design issues; inspection, analysis, test, or demonstration can address verification claims. Several methods may be needed, and analysis can in turn reveal missing views or generate new candidates.
 
-#### Step 6 — Interpret results rather than merely reporting them
+**Output:** justified method and fidelity, input assumptions, evaluation/evidence plan, and interpretation criteria. See [Part IV](#guide-analyses).
 
-A model output is meaningful only with its conditions. Ask whether the model was checked, which variables dominate the result, what range of outcomes is credible, whether alternatives were compared on equal terms, and which scenarios are not covered. Distinguish **variation in the real system**, **uncertainty about inputs**, and **uncertainty about whether the model itself is appropriate**. A predicted average wait of two minutes can coexist with unacceptable long-tail waits.
+#### Step 6 — Interpret findings and uncertainty
 
-**Output:** results with uncertainty, limitations, sensitivity, and unresolved risks. The [risk and uncertainty method](#src-an-26-risk-opportunity-uncertainty-sensitivity-and-monte-carlo-analysis) gives a fuller treatment.
+Assess what the results actually establish, which assumptions dominate, whether alternatives are compared fairly, and what remains unresolved. Distinguish observed behavior, forecasts, design predictions, verified conformance, and operational outcomes. A prediction may justify sizing without establishing compliance; an allocated requirement may be infeasible; a successful test may be too narrow to justify closure.
 
-#### Step 7 — Make and record the engineering decision
+**Output:** findings with scope, uncertainty, limitations, risks, and implications for the engineering question.
 
-Translate findings into a specific action: select or reject a concept, allocate a requirement, change an interface, add margin, plan a test, or seek more data. Record the reason, rejected alternatives, decision owner, configuration, and conditions that could reverse the decision. A trade study is useful only if it changes or supports an explicit choice.
+#### Step 7 — Define, revise, decide, or establish evidence
 
-**Output:** a decision record plus updates to requirements, architecture, resource budgets, risk controls, and traceability.
+Connect the reasoning to the lifecycle objective. A mission analysis may establish a capability gap; requirements analysis may produce a measurable requirement and its verification intention; architecture trades may select a candidate and allocate performance; component or system verification may establish conformance or identify a nonconformance; validation may support transition or trigger redesign. Revisit requirements and candidate solutions together when feasibility, risk, or stakeholder priorities demand it.
 
-#### Step 8 — Identify what evidence would establish the claim
+**Output:** the relevant engineering artifact, decision, or evidence disposition, with rationale and responsibility. Verification and validation planning accompanies needs, requirements, and architecture definition; evidence is collected and assessed as the appropriate system realization, models, or test articles become available.
 
-Ask *which claim* must be supported. A predictive model can support design selection; verification requires suitable objective evidence that the **realized system** meets its specified requirement; validation asks whether the system satisfies the **intended use and stakeholder need**. The evidence can include inspection, analysis, demonstration, test, and operational evaluation, but its adequacy depends on the requirement and context.
+#### Step 8 — Trace outputs, claims, and evidence; carry forward
 
-**Output:** planned verification methods, test/analysis conditions, acceptance criteria, and evidence ownership. See the [Verification, Validation, and Test View](#src-sv-113-verification-validation-and-test-view) and [evidence-closure analysis](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis).
+Maintain relationships between stakeholder needs, scenarios, requirements, functions, elements, interfaces, decisions, and verification and validation cases. Record the status of proposed versus controlled baselines, assumptions, evidence gaps, and outstanding risks. When later analyses or evidence reveal a problem, revisit the affected definitions and decisions instead of treating the V as a one-way schedule.
 
-#### Step 9 — Update the baseline and repeat when needed
-
-Integration defects, field data, stakeholder feedback, and new constraints can invalidate earlier assumptions. When a model changes, examine linked requirements, allocations, interfaces, tests, and decisions. A credible engineering process revisits earlier work without pretending the development V runs only once.
-
-**Output:** refreshed model baselines, trace links, residual issues, new questions, and learning carried into the next iteration.
+**Output:** updated engineering baselines, trace links, open issues, evidence status, and inputs for the next question or iteration. See [traceability](#guide-section-1-7) and [verification, validation, and model credibility](#guide-section-1-8).
 
 [← Previous: 1.2](#guide-section-1-2) · [Back to section index](#guide-part-1-index) · [Next: 1.4 →](#guide-section-1-4)
 
 ---
 
 <a id="guide-section-1-4"></a>
-### 1.4 A small example of the loop in action
+### 1.4 A small example: one concern through the V
 
-Suppose a service facility processes requests during a peak hour. Demand is expected to be **24 arrivals/hour**, while each staffed position completes about **6 requests/hour**. These figures are *hypothetical teaching inputs*, not field observations.
+Suppose a team is engineering a service capability for a future peak workload of **24 arrivals/hour**. Stakeholders want users to receive timely service. For this teaching example, an initial candidate objective is that at least 95% of arrivals begin service within ten minutes, while a staffed service position is hypothesized to complete six requests/hour on average. These are illustrative planning assumptions, not verified performance.
 
-1. **Concern:** Can users receive service promptly at peak demand?
-2. **Boundary:** Include the arrival queue, staffed service positions, and the completion step. Exclude upstream travel time, but record that exclusion.
-3. **Views:** Use an [Operational View](#src-sv-13-operational-view) for the workflow, a [Physical / Structural View](#src-sv-19-physical--structural-view) for positions and support resources, and an [Analysis / Performance View](#src-sv-114-analysis--performance--simulation-view) for wait-time claims.
-4. **Representations:** Draw an arrival → queue → service → completion workflow; write a staffing/capacity table; develop a queueing model.
-5. **Initial analysis:** Four positions provide a nominal capacity equal to the expected arrival rate:
+| Engineering activity / question | Viewpoints and representations | Analysis or evidence | Result carried forward |
+| --- | --- | --- | --- |
+| Mission: what outcome warrants intervention? | Mission / Capability: need and capability gap | Stakeholder and gap analysis; current observations if available or forecast need for a greenfield system | Timely, predictable access during peak load |
+| ConOps: what is the intended operation? | Context / Operational: actor roles, arrival-to-service workflow, peak and degraded scenarios | Scenario, demand, and workload analysis | Defined operating envelope and measures of effectiveness |
+| Requirements: what must be satisfied? | Requirements / Needs, V&V: candidate requirement and verification intention | Requirements quality and feasibility analysis | Candidate requirement: at least 95% begin service within ten minutes at the specified peak load; define measurement, population, and acceptance rule |
+| Architecture: how could it be achieved? | Functional, Physical, Performance: functions, alternative allocations, staffing tables | Capacity, queueing, alternative and cost analysis | Compare staffing, process improvements, and technology; select a feasible candidate with documented tradeoffs |
+| Detailed design / realization: what exactly will implement it? | Interface, Behavioral, Allocation: interaction/state models, resource budgets, as-built configuration | Interface, margin, and design analysis | Allocate obligations, define event timestamps and failure behavior, implement and control the configuration |
+| Verification: is the requirement satisfied? | Requirements, V&V, Traceability: test cases and evidence matrix | Controlled representative load exercises and appropriate analysis | Compliance disposition tied to the specified requirement, configuration, and acceptance criteria |
+| Validation / operations: does the outcome hold in use? | Operational, Mission, Support: operational scenarios and performance monitoring | Pilot evaluation, user outcomes, operational trend analysis | Evidence of intended benefit and feedback for later changes |
+
+A simple capacity calculation can screen a candidate architecture with four positions:
 
 ```math
 4 \times 6 = 24\ \text{completions/hour}
 ```
 
-That **does not establish acceptable waiting time**: variability and interruptions can cause the queue to grow. Further queueing and scenario analysis is warranted.
+Matching nominal capacity to mean demand does **not** establish acceptable waiting time. Variation, rework, and interruption can create a backlog. The calculation therefore motivates comparing alternative architectures and testing their sensitivity rather than accepting the four-position design. It may also reveal that a proposed requirement or operating envelope needs refinement.
 
-6. **Decision and evidence:** Compare more capacity with process improvements; then derive a measurable waiting-time requirement and plan representative tests or operational trials.
+Notice the same calculation could be used differently for different system states: with measured inputs from an existing facility, it could help diagnose a present constraint; with hypothesized rates for a proposed facility, it screens a design alternative. Neither use, on its own, demonstrates that a subsequently realized facility complies with the requirement.
 
-This example will be developed step by step—including numerical predictions, architecture tradeoffs, test cases, and lessons learned—in [Part VI](#guide-example).
+Verification is planned while defining the requirement (what counts as arrival, what counts as service start, which load profile is representative, and how results will be accepted). Validation is planned from the intended service outcome, including accessibility, total user experience, and operational suitability. Those plans influence the representations, architecture, and data collection long before acceptance.
+
+This is the central connection: **one concern generates different questions across the V, calling for different views, analyses, engineering products, and kinds of evidence**. Part VI develops the same case with quantified predictions, architecture tradeoffs, requirements, and illustrative evidence.
 
 [← Previous: 1.3](#guide-section-1-3) · [Back to section index](#guide-part-1-index) · [Next: 1.5 →](#guide-section-1-5)
 
@@ -213,35 +219,56 @@ This example will be developed step by step—including numerical predictions, a
 
 The **left side** of the V moves from why the system is needed toward how it is defined: mission, capabilities, Concept of Operations, requirements, architecture, and detailed design. The **bottom** realizes the chosen solution through building, procurement, configuration, and implementation. The **right side** integrates realized elements and assembles objective evidence through component verification, interface/integration verification, system verification, and operational validation. Operations, improvement, and retirement extend beyond the development V.
 
-| Definition or commitment | Question raised on the left side | Related evidence or learning on the right side |
-| --- | --- | --- |
-| Stakeholder needs and operational concept | What outcome and use conditions matter? | Validation scenarios involving representative users and operations |
-| System requirements | What measurable conditions must be satisfied? | System verification against controlled requirements |
-| Architecture and interfaces | Which elements and interactions realize the system? | Integration and interface verification |
-| Allocated subsystem and component requirements | What must each element achieve? | Component and unit verification |
-| Implementation and configuration | What exactly has been built or deployed? | As-built evidence, configuration records, and controlled tests |
+These are not merely phases of increasing model fidelity. They are different engineering objectives that give rise to different questions and determine which viewpoints and analyses are useful.
 
-The pairings describe **logical relationships, not a one-to-one schedule**. Verification must be planned while requirements and architecture are created. Validation considerations should influence the ConOps and requirements before implementation. Tests can reveal problems in the mission concept, and operational experience can trigger a new development iteration. The integrated [V-phase method guide](#src-an-part-i--how-to-use-analyses-across-the-v) explains the maturity expectations for each phase.
+![lifecycle](v-lifecycle.png)
+
+| Definition / realization activity | Question and typical viewpoints | Related evidence question and viewpoints |
+| --- | --- | --- |
+| Stakeholder needs and ConOps | Why and how must the system support the mission? [Mission](#src-sv-11-enterprise--mission--strategic-view), [Capability](#src-sv-14-capability-view), [Context](#src-sv-12-stakeholder--context-view), [Operational](#src-sv-13-operational-view) | Does it satisfy intended use in representative conditions? Operational, Mission, [V&V](#src-sv-113-verification-validation-and-test-view) |
+| System requirements | What measurable obligations must it satisfy, and how can these be demonstrated? [Requirements](#src-sv-112-requirements--needs-view), [Performance](#src-sv-114-analysis--performance--simulation-view), V&V | Does the integrated system meet the controlled requirements? Requirements, Performance, V&V, [Traceability](#src-sv-111-allocation--traceability-view) |
+| Architecture and interfaces | What structure, functions, behaviors, and element interactions could realize the requirements? [Functional](#src-sv-15-functional--logical-view), [Physical](#src-sv-19-physical--structural-view), [Interface](#src-sv-110-interface-view), [Behavioral](#src-sv-16-behavioral--dynamic-view) | Do elements interact and perform together as defined? Interface, Behavioral, Physical, V&V |
+| Allocated subsystem and component requirements / detailed design | What must each element accomplish, under which interface and resource constraints? Functional, Requirements, Allocation, Physical | Does each realized element satisfy its allocated requirements? Requirements, Physical, V&V, Traceability |
+| Implementation / configuration | What exactly must be built, procured, or configured, and what has actually been realized? Physical, Interface, [Deployment / Support](#src-sv-116-deployment--installation--operational-support-view) | Is the configuration identified and suitable for controlled integration and evaluation? Physical, Deployment, V&V |
+| Operations and evolution | What is the actual behavior and benefit in service? Operational, Performance, Deployment, [Lifecycle](#src-sv-117-project--lifecycle--evolution-view) | Are assumptions still valid, and which needs, requirements, or design decisions should be revisited? The relevant affected views and new evidence |
+
+At each pairing, the left-side definition provides a basis for a related right-side claim. The useful viewpoints may overlap on both sides, but the content changes: for example, an Interface View may describe a proposed contract on the left and be used to compare the as-built exchanges with that contract during integration on the right. Analyses likewise change in purpose, inputs, and evidentiary status.
+
+The pairings describe **logical relationships, not a one-to-one schedule or a fixed mapping of one view to one phase**. Verification must be planned while requirements and architecture are created. Validation considerations should shape ConOps and requirements before implementation. Tests, models, prototypes, and operational observations may feed back into earlier definition work. See the detailed [V-phase guide](#guide-lifecycle), [view reference](#guide-views), and [analysis reference](#guide-analyses).
 
 [← Previous: 1.4](#guide-section-1-4) · [Back to section index](#guide-part-1-index) · [Next: 1.6 →](#guide-section-1-6)
 
 ---
 
 <a id="guide-section-1-6"></a>
-### 1.6 How analytical maturity changes across the V
+### 1.6 How the purpose and maturity of analysis change across the V
 
-An analysis name does not define its evidentiary strength. For the same capacity question:
+An analysis name tells you which method is used, not what claim it establishes. Distinguish two related dimensions:
 
-| Maturity | What you are trying to establish | Example evidence | What not to claim |
+- **System state / object of reasoning:** an existing or predecessor system (as-is), a proposed capability or candidate system (to-be), a specified design (as-designed), a realized configuration (as-built/as-configured), or a deployed system in context (as-operated).
+- **Purpose and evidentiary maturity:** describing, diagnosing, exploring, comparing, deriving/allocating, predicting, confirming, or evaluating operational outcomes.
+
+These dimensions are not identical. A prediction may concern an existing system under future conditions; a proposed system may be described in a model long before it exists. A verification analysis may rely on measured characteristics of a realized configuration and a qualified model. Do not infer the purpose or strength of the claim from the method name or lifecycle phase alone.
+
+Consider recurring questions about capacity and timely service:
+
+| Purpose / maturity | Engineering question | Example basis and output | What not to claim |
 | --- | --- | --- | --- |
-| **Exploratory** | Is there a plausible performance gap? | Rough demand range and nominal resource rates | That the final design is adequate |
-| **Comparative** | Which candidate is worth developing? | Common scenarios, alternative models, sensitivity | That subjective scoring is objective truth |
-| **Allocative** | Which requirement or budget should each element receive? | Traceable system target and component budgets | That a target is feasible merely because it was assigned |
-| **Predictive** | How is the proposed design expected to behave? | Calibrated model, scenarios, margins, uncertainty | That a prediction equals realized compliance |
-| **Confirmatory** | Does the built system meet the requirement? | Controlled measurements, analysis, inspection, demonstration, anomaly handling | That one favorable test covers every operating condition |
-| **Operational** | Does the fielded system sustain the intended benefit? | Trends, incidents, observed workload, user outcomes | That the original assumptions remain valid indefinitely |
+| Descriptive / diagnostic | Why is an existing service not delivering the required outcome? | Observed demand, resource rates, process models, and bottleneck or causal analysis identify possible contributors | That a correlation proves root cause, or that the best future design has been identified |
+| Exploratory | Is a future capability plausible, and what could dominate feasibility? | Forecast demand, analogous data, scenario ranges and simple capacity estimates | That the final architecture is adequate |
+| Comparative | Which proposed solution is worth developing? | Alternative designs, common scenarios, trade criteria, and sensitivity | That a selected concept is verified or that subjective scoring is objective truth |
+| Derivative / allocative | What measurable requirement or resource budget should the system or each element receive? | Needs, scenario constraints, feasibility analysis, traceable targets, and verification intentions | That a target is feasible merely because it was assigned |
+| Predictive | How is the specified design expected to behave? | A justified model of the candidate configuration, scenarios, margins, and uncertainty | That a design prediction automatically equals realized compliance |
+| Confirmatory | Does the controlled realized configuration meet the specified requirement? | Inspection, analysis, test, demonstration, measured inputs, and authorized acceptance criteria | That a single favorable exercise covers every operating condition |
+| Operational | Does the fielded system sustain the intended benefit and remain adequate under change? | Real-world trends, incidents, service metrics, user outcomes, and support data | That original assumptions or requirements remain valid indefinitely |
 
-The practical lesson is to **increase fidelity when the decision requires it**, not merely when a modeling tool makes greater detail available. See the complete [analysis-maturity reference](#src-an-1-interpreting-analysis-maturity-across-the-lifecycle).
+The same capacity or queueing method can recur throughout these activities. The model may be refined or reused, but the engineering claim and basis change: observations about a predecessor justify a problem statement; hypothetical inputs support a concept comparison; controlled configuration data support verification when the method is appropriate; in-service observations support monitoring and improvement.
+
+![Five system states showing how capacity analysis has different input bases, questions, and engineering outputs.](img/03-state-and-analysis-purpose.svg)
+
+*The method is reusable, but a diagnosis, a design prediction, and a requirement-closure claim are not interchangeable.*
+
+The practical lesson is to **select the method and increase fidelity when the specific question, consequences, and evidence needs require it**. A greenfield project need not have current-state operating data; assumptions should be qualified and matured through appropriate analogous data, models, prototypes, tests, and eventual operations. See the complete [analysis-maturity reference](#src-an-1-interpreting-analysis-maturity-across-the-lifecycle).
 
 [← Previous: 1.5](#guide-section-1-5) · [Back to section index](#guide-part-1-index) · [Next: 1.7 →](#guide-section-1-7)
 
@@ -252,20 +279,9 @@ The practical lesson is to **increase fidelity when the decision requires it**, 
 
 Traceability allows an engineer to answer not just *“What did we build?”* but *“Why is this feature here, what requirement does it address, what evidence supports it, and what breaks if it changes?”*
 
-```mermaid
-flowchart LR
-    N["Need / mission outcome"] --> O["Operational scenario"]
-    O --> R["Requirement"]
-    R --> F["Function and behavior"]
-    F --> S["Allocated element / interface"]
-    R --> V["Verification case and evidence"]
-    O --> L["Validation scenario and outcome"]
-    A["Analysis assumptions and results"] -. "justify" .-> R
-    A -. "inform" .-> S
-    S -. "realized configuration" .-> V
-```
+![Trace links from need, scenario, requirement, functions, and realized elements to verification and validation; analysis supports requirement and design decisions.](img/04-traceability.svg)
 
-A trace link is a **relationship with meaning**, not merely a hyperlink. Examples include: a requirement **derives from** a need; a function **satisfies** a requirement; an element **performs** a function; a test **verifies** a requirement; a risk **threatens** a design claim. Different relations should not be used interchangeably.
+A trace link is a **relationship with meaning**, not merely a hyperlink. Establish the links and verification/validation intentions as definitions develop, then populate them with applicable realized-configuration evidence; a planned test link is not a closed requirement. Examples include: a requirement **derives from** a need; a function **satisfies** a requirement; an element **performs** a function; a test **verifies** a requirement; a risk **threatens** a design claim. Different relations should not be used interchangeably.
 
 When something changes, trace both ways. If demand doubles, revisit the demand model, performance requirement, architecture sizing, interface limits, test load, support capacity, and operational acceptance scenario. The [Allocation / Traceability View](#src-sv-111-allocation--traceability-view) and [traceability model catalog](#src-sv-13-allocation-traceability-and-consistency-models) provide the detailed types of relationships.
 
@@ -284,12 +300,16 @@ These ideas are related but not interchangeable:
 
 An analytical model can contribute to verification when the method and model are appropriately justified, but **prediction alone is not automatically closure evidence**. The distinction is developed further in [verification planning and evidence sufficiency](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis) and [validation and operational evaluation](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis).
 
+![Comparison of model credibility, system verification, and system validation claims and suitable evidence.](img/05-model-verification-validation.svg)
+
 [← Previous: 1.7](#guide-section-1-7) · [Back to section index](#guide-part-1-index) · [Next: 1.9 →](#guide-section-1-9)
 
 ---
 
 <a id="guide-section-1-9"></a>
 ### 1.9 Choose views, models, and methods by the kind of question
+
+Use this practical selector after identifying the lifecycle objective and the state of the system (see [1.5](#guide-section-1-5) and [1.6](#guide-section-1-6)). The rows indicate first useful viewpoints and methods, not exclusive mappings. The same engineering question may require several complementary views.
 
 | If you need to know… | First useful views | Often useful representations | Often useful analyses |
 | --- | --- | --- | --- |
@@ -311,8 +331,8 @@ This table is a starting point, not a replacement for the [question-driven selec
 
 Before treating an analysis as decision evidence, a reviewer should be able to identify:
 
-1. **Claim and purpose:** which decision, requirement, risk, or uncertainty is being supported.
-2. **Boundary and configuration:** the system version, interfaces, scenarios, environmental conditions, and exclusions.
+1. **Claim and purpose:** which lifecycle question, engineering output, decision, requirement, risk, or uncertainty is being supported, and what kind of claim the result can establish.
+2. **Boundary and configuration:** the system state (as-is, proposed, designed, realized, or operating), applicable version or candidate, interfaces, scenarios, environmental conditions, and exclusions.
 3. **Inputs and assumptions:** data sources, units, distributions or ranges, limitations, and who owns open assumptions.
 4. **Method:** why this analytical technique fits the claim, and what alternatives were considered.
 5. **Model credibility:** how equations, implementation, data, calibration, and predictions were checked as appropriate.
@@ -338,9 +358,7 @@ For a systematic learning path:
 5. **Watch the connections:** Work through [Part VI](#guide-example) to see how scenarios, models, calculations, requirements, architecture, verification, and validation are connected across the lifecycle.
 6. **Go deeper:** The integrated reference sections retain the full reference descriptions, detailed question sets, model-type tables, original lifecycle guidance, and analytical procedures.
 
-**Mental model to retain:** A **concern** tells you *why* to investigate; a **view** tells you *what aspect to examine*; a **model** tells you *how to represent it*; an **analysis** tells you *how to reason about or test it*; the **V** tells you *when and at what level of rigor*; and **traceability and evidence** tell you *why a decision remains defensible*.
-
-![lifecycle](v-lifecycle.png)
+**Mental model to retain:** The **V** tells you what engineering objective is being pursued and what definition or evidence is needed. The **concern and question** explain why the work matters and what must be established. The **viewpoint** governs how to examine the relevant aspect; the **view and models** represent that aspect of the current, proposed, or realized system. **Analytical methods** help investigate, synthesize, evaluate, or establish the claim. The **engineering output, traceability, and evidence** connect the answer to the rest of the lifecycle. See the existing lifecycle diagram and paired definition/evidence questions in [1.5](#guide-section-1-5).
 
 ---
 
@@ -2974,31 +2992,9 @@ For a fuller synthesis, use the [cross-view master hierarchy](#src-sv-22-cross-v
 <a id="src-sv-23-how-the-major-views-relate"></a>
 ### How the major views relate
 
-A common systems-engineering flow looks like this:
+The following relationship map groups the viewpoints by the kinds of questions they help answer. The arrangement is a useful starting point, not a prescribed lifecycle sequence:
 
-```text
-Mission / business goals
-        ↓
-Capabilities
-        ↓
-Operational activities and scenarios
-        ↓
-System requirements and measures
-        ↓
-Functions / logical architecture
-        ↓
-Behavior models
-        ↓
-Physical / software / human / service architecture
-        ↓
-Interfaces and allocations
-        ↓
-Analysis, safety, security, trades
-        ↓
-Verification and validation
-        ↓
-Deployment, operations, sustainment
-```
+![Seventeen viewpoint families grouped into mission and intended use, system definition and design, cross-cutting evaluation, and fielding and change.](img/06-viewpoint-relationships.svg)
 
 In practice, this is iterative. Physical constraints may force functional changes; safety analysis may create new requirements; verification planning may reveal ambiguous requirements; operational scenarios may expose missing interfaces.
 
@@ -3017,11 +3013,9 @@ This part preserves the framework-specific mappings, consolidated hierarchy, cro
 
 42010 does not prescribe one fixed set of views. It defines the architecture-description concepts: stakeholders, concerns, architecture viewpoints, architecture views, model kinds, and correspondence rules. ([IEEE Standards Association][SV-1])
 
-Use it as the meta-structure:
+Use the following simplified concept relationships as a meta-structure:
 
-```text
-Stakeholder concern → Viewpoint → View → Model(s)/diagram(s) → Model elements
-```
+![Stakeholders have concerns; viewpoints frame concerns and govern architecture views, which address concerns and use models. Model kinds and conventions govern representation.](img/07-viewpoint-view-model.svg)
 
 <a id="src-sv-uaf--dodaf-style-architecture-families"></a>
 #### UAF / DoDAF-style architecture families
@@ -3871,6 +3865,10 @@ Complex systems rarely have a single metric or dominant solution. A transparent 
 #### Interpretation
 
 It reveals dominated alternatives, key tradeoffs, Pareto fronts, criteria that drive the decision, robustness of the recommendation, value conflicts, and where additional information would be most useful.
+
+![Illustrative cost versus performance scatterplot: screen infeasible alternatives, identify efficient alternatives B, C and D, and recognize E and F as dominated.](img/08-pareto-trade-space.svg)
+
+*Illustrative values only. Dominance compares alternatives under common criteria; the frontier does not make the stakeholder tradeoff decision.*
 
 #### Outputs and decisions
 
@@ -5094,6 +5092,10 @@ Do not wait until the system is obsolete to begin. Design for data portability, 
 
 The reference tables retain their original source shorthand (P = lifecycle phase, M = model family, V = view, A = analysis). Follow the linked entries for the new guide section numbers.
 
+![Matrix of all 31 analysis methods and 13 lifecycle phases from the detailed association table. Highlighted cells indicate existing explicit associations.](img/09-analysis-lifecycle-index.svg)
+
+*Quick scan of the explicit phase associations in the table below. A blank cell is not a claim that the method is inapplicable there.*
+
 | Method (full description) | V lifecycle stages where the integrated guide highlights it | Related model families |
 | --- | --- | --- |
 | [Mission, needs, capability, and gap analysis](#src-an-16-mission-needs-capability-and-gap-analysis) | [P3](#src-an-3-problem-opportunity-and-mission-analysis), [P5](#src-an-5-stakeholder-needs-and-concept-of-operations) | [M2](#src-sv-2-enterprise-mission-and-strategic-models), [M5](#src-sv-5-capability-models) |
@@ -5289,7 +5291,19 @@ Use this part when you start with an engineering problem rather than a document 
 
 This chapter follows a **fictional municipal service center** from an ambiguous stakeholder complaint through mission analysis, operational modeling, quantified requirements, architecture selection, implementation, verification, validation, and sustainment. All quantities, costs, decisions, and example test outcomes are **illustrative teaching assumptions**, not evidence from an actual installation. The methods and representation families correspond to the detailed references elsewhere in this guide.
 
-The aim is to learn not merely *which techniques are available*, but **how a specific engineering question changes as it moves across the V**. Each stage identifies the question, view, representation, analytical method, decision, and evidence passed to the next stage.
+The aim is to learn not merely *which techniques are available*, but **how a stakeholder concern generates different engineering questions across the V**, and how those questions determine useful viewpoints, representations, analysis methods, and engineering outputs. The case uses the reasoning loop in [1.3](#guide-section-1-3) within different lifecycle activities; the loop is not a substitute for the lifecycle.
+
+The service center is an existing system, but the project engineers a future capability. Distinguish the state of the system under discussion throughout:
+
+| State | Object of reasoning in this case | Where it appears |
+| --- | --- | --- |
+| **As-is** | Existing service arrangements, observed or assumed demand, and the capability gap | [6.1–6.4](#guide-section-6-1) |
+| **Proposed / to-be** | Intended operating concept, preliminary obligations, and candidate interventions | [6.3](#guide-section-6-3), [6.5–6.8](#guide-section-6-5) |
+| **As-designed** | Selected design, specified requirements, allocated functions, interfaces, and failure behavior | [6.8–6.10](#guide-section-6-8) |
+| **As-built / as-configured** | The hypothetical realized system and controlled verification configuration | [6.11–6.12](#guide-section-6-11) |
+| **As-operated** | Representative use, sustained outcomes, and changes to the operating environment | [6.13–6.14](#guide-section-6-13) |
+
+The state labels identify what a question refers to, not rigid boundaries between phases. During an actual project the current system, one or more proposed designs, and prototypes may coexist. The same Operational View and capacity analysis can be applied to each, but the resulting claims differ. The case also makes requirements and verification planning concurrent with concept and architecture work; the chapter sequence simplifies the iteration for teaching.
 
 <a id="guide-part-6-index"></a>
 
@@ -5385,25 +5399,13 @@ This is preferable to *“The center needs kiosks,”* because it leaves open st
 
 **Decision question:** What must be inside the system of interest for the engineering conclusions to be valid?
 
+**Lifecycle context:** Define the operational context for both the current service and the intended capability. **Viewpoints:** [Stakeholder / Context](#src-sv-12-stakeholder--context-view), [Operational](#src-sv-13-operational-view), [Behavioral](#src-sv-16-behavioral--dynamic-view), and [Verification, Validation and Test](#src-sv-113-verification-validation-and-test-view).
+
 The service system is broader than the queue-management application. It includes people, workstations, software, procedures, and the exchanges that allow a resident to receive service. A paper form, manual triage process, or external appointment service may affect performance even if it is not procured as part of the improvement.
 
-```mermaid
-flowchart LR
-    R["Resident"] -->|arrives / submits details| I
-    E["External appointment service"] -->|appointment reference| I
-    subgraph SOI["Service-center system of interest"]
-      I["Intake and triage"] --> Q["Waiting queue"]
-      Q --> A["Assign available position"]
-      A --> S["Staff-assisted service"]
-      S --> C["Completion and record"]
-      C --> D["Service data and monitoring"]
-    end
-    C -->|status / outcome| R
-    D -->|reporting| M["Service manager"]
-    N["Facilities / network support"] -->|infrastructure and restoration| I
-```
+![Municipal service system context: residents, appointment service, infrastructure support and service manager exchange information and services with the bounded service-center system.](img/10-service-context.svg)
 
-The diagram identifies **responsibility and exchanges**, not a specific physical architecture. The external appointment system is outside the boundary; the service center must nevertheless define what happens if appointment information arrives late or is missing.
+The diagram identifies **responsibility and exchanges**, not a specific physical architecture. It is a technology-neutral abstraction of the service context that can be refined into a current-state description and a proposed operational concept. Those are different views of different system states: the current-state model should be supported by observation; the future operating concept should be supported by stakeholder agreement and feasibility reasoning. Do not assume activities, roles, or exchanges in the proposed service are already realized. The external appointment system is outside the boundary; the service center must nevertheless define what happens if appointment information arrives late or is missing.
 
 Develop at least four operational scenarios:
 
@@ -5414,20 +5416,11 @@ Develop at least four operational scenarios:
 
 **Operational workflow model:**
 
-```mermaid
-flowchart LR
-    Start([Arrival]) --> Register["Register / check information"]
-    Register --> Decision{"Ready for service?"}
-    Decision -->|No| Correct["Resolve missing information"]
-    Correct --> Register
-    Decision -->|Yes| Enqueue["Join queue"]
-    Enqueue --> Assign["Assign available position"]
-    Assign --> Serve["Provide service"]
-    Serve --> Complete["Record outcome"]
-    Complete --> End([Departure])
-```
+![Arrival, registration, readiness decision and correction loop, queue, assignment, service, record, and departure.](img/11-operational-workflow.svg)
 
 **Why these representations matter:** The context model reveals external dependencies; the workflow reveals repeated steps and queues; a behavioral model will later describe state transitions and exceptional events. These are different questions, so one diagram should not be forced to answer all of them.
+
+**Early validation intention:** Plan to evaluate the future service with representative residents and staff in normal, peak, degraded, and recovery scenarios. Observe both time to service and wider outcomes such as accessibility, abandonment, service completion, and staff burden. These are mission and operational questions; the plan will be refined as requirements and concept choices mature, not invented after implementation.
 
 **Output carried forward:** defined boundary, normal/peak/degraded scenarios, actor responsibilities, and a measurable concept of successful use. See the [Operational View](#src-sv-13-operational-view) and [stakeholder/boundary analysis](#src-an-17-stakeholder-context-and-boundary-analysis).
 
@@ -5439,6 +5432,8 @@ flowchart LR
 ### 6.4 Investigate the current process before choosing a design
 
 **Decision question:** Is the problem fundamentally resource capacity, flow variability, unnecessary work, or some combination?
+
+**Lifecycle context:** As-is diagnosis, not sizing or verifying the future system. **Viewpoints:** [Operational](#src-sv-13-operational-view), [Physical / Structural](#src-sv-19-physical--structural-view), and [Analysis / Performance](#src-sv-114-analysis--performance--simulation-view).
 
 Start with a [value-stream or bottleneck analysis](#src-an-18-current-state-process-value-stream-and-bottleneck-analysis). Record arrival timestamps, service start/end times, work types, rework occurrences, unavailable positions, and interruption periods. Plot arrival and service-time distributions by day and scenario, not just pooled averages.
 
@@ -5466,6 +5461,8 @@ Matching average demand to average theoretical capacity **is not proof that wait
 
 That simple calculation justifies deeper analysis; it does **not** prove that a particular number of staff or any software design will work.
 
+The current facility offers a starting point for understanding demand, workload, and potential causes of delay. In this fictional case the inputs are illustrative; in a real project the team would seek supporting measured data. The resulting analysis provides evidence for investigating the capability gap, not a specification or proof of a future architecture.
+
 **Evidence still needed:** service-time distribution, arrival peaks within the hour, mix of case types, rework, breaks, and data showing which steps cause delay. The [demand analysis](#src-an-20-demand-workload-and-forecasting-analysis) and [queueing method](#src-an-22-queueing-and-waiting-time-analysis) provide the next level of rigor.
 
 [← Previous: 6.3](#guide-section-6-3) · [Back to section index](#guide-part-6-index) · [Next: 6.5 →](#guide-section-6-5)
@@ -5476,6 +5473,22 @@ That simple calculation justifies deeper analysis; it does **not** prove that a 
 ### 6.5 Explore solution concepts on the same basis
 
 **Decision question:** Which feasible interventions deserve further investment?
+
+**Lifecycle transition:** We are now synthesizing a proposed system rather than only diagnosing the predecessor. The engineering task is to generate alternatives that could achieve the needed outcome, not assume the most visible current-state constraint dictates the solution.
+
+**Viewpoints:** [Capability](#src-sv-14-capability-view), [Operational](#src-sv-13-operational-view), [Functional / Logical](#src-sv-15-functional--logical-view), [Physical / Structural](#src-sv-19-physical--structural-view), [Requirements / Needs](#src-sv-112-requirements--needs-view), and [Analysis / Performance](#src-sv-114-analysis--performance--simulation-view).
+
+Before screening the concepts, the team develops an illustrative preliminary requirements and evaluation basis from the stakeholder objective and operating scenarios. It distinguishes objectives, proposed obligations, and engineering choices:
+
+| Preliminary basis | Status before concept selection | How it will be used |
+| --- | --- | --- |
+| At least 95% begin service within ten minutes | Candidate stakeholder service objective | Define the desired outcome and inform measurable system requirements |
+| 24 arrivals/hour at peak; 28.8/hour in a surge scenario | Planning scenarios and candidate requirement conditions | Compare concepts consistently and investigate whether meeting the objective under both is feasible |
+| Loss of one staffed position at nominal peak (for staffing-based candidates) | Candidate degraded-mode scenario and obligation hypothesis | Evaluate reserve capacity and recovery options; define equivalent loss-of-capability scenarios for other concepts and obtain stakeholder agreement on acceptable degraded service |
+| Staffing, workflow, automation, and technology | Open solution alternatives | Explore functions, policies, and allocations without prescribing a specific implementation |
+| Time-to-service measurement, representative demand, and acceptance criteria | Preliminary verification intention | Check whether the candidate obligations are measurable and plan the needed data and methods |
+
+The preliminary basis is developed in the [Requirements View](#src-sv-112-requirements--needs-view) and linked to intended scenarios and a preliminary [V&V View](#src-sv-113-verification-validation-and-test-view). If the objective and conditions conflict with feasible cost, resource, operational, or risk constraints, revisit them with stakeholders. Do not simply select a design and then write requirements to match its convenience.
 
 The team keeps the mission outcome constant and compares the following options:
 
@@ -5501,6 +5514,8 @@ A [feasibility analysis](#src-an-23-feasibility-analysis) screens hard constrain
 ### 6.6 Quantify the performance implications with a transparent model
 
 **Decision question:** Which concepts plausibly achieve the wait-time outcome, and where do the predictions become fragile?
+
+**Lifecycle context:** To-be, predictive and comparative analysis. **Viewpoints:** [Analysis / Performance](#src-sv-114-analysis--performance--simulation-view), [Operational](#src-sv-13-operational-view), [Requirements / Needs](#src-sv-112-requirements--needs-view), and [Physical / Structural](#src-sv-19-physical--structural-view). The same assumptions and calculations used to investigate the current facility are now applied to hypothetical candidate configurations. The resulting predictions are evidence for a feasibility and concept decision; they are not measured characteristics of an implementation.
 
 For teaching purposes, use a simple **M/M/c queue**: Poisson arrivals, exponentially distributed independent service times, a shared first-come/first-served queue, *c* continuously available identical servers, no abandonment, and a stationary arrival rate. These assumptions are deliberately simplified and must be checked before relying on the predictions in practice.
 
@@ -5541,6 +5556,8 @@ Here *C* is the Erlang-C probability of waiting, and **t must be in hours** when
 
 These are **model outputs**, not measured performance or acceptance evidence. The numbers reveal an important insight: solutions with the same nominal utilization can have **different waiting behavior**, and a seemingly small increment in staffing can substantially change long-tail delays when the system is congested.
 
+![Predicted ten-minute attainment and mean wait for concept A through D at nominal peak. C and D exceed the 95 percent target; the existing arrangement has no finite stationary prediction.](img/12-nominal-concept-performance.svg)
+
 #### Sensitivity to different conditions
 
 | Stress scenario | Six positions: predicted within 10 min | Seven positions: predicted within 10 min | Implication |
@@ -5549,6 +5566,8 @@ These are **model outputs**, not measured performance or acceptance evidence. Th
 | 20% more arrivals: 28.8/hour, 10-minute mean service | 84.4% | 96.9% | Six positions lose the required surge margin |
 | Slower service: 24/hour, 12-minute mean service | 81.0% | 95.5% | Service-time uncertainty changes the recommendation |
 | Both more arrivals and slower service | 27.0% | 81.0% | Neither choice is adequate; a contingency plan is required |
+
+![Four demand and service-time scenarios comparing six and seven available positions against the 95 percent target. Nominal success does not imply combined-stress success.](img/13-scenario-sensitivity.svg)
 
 The stress cases are **alternatives to**, not additions to, the nominal condition unless explicitly combined. Their role is to show how conclusions depend on assumptions. If arrivals are strongly time-varying, service times vary by case type, priorities are applied, or residents abandon the queue, this simplified stationary model is insufficient. The team should then move to an appropriately calibrated [discrete-event simulation](#src-an-36-discrete-event-agent-based-system-dynamics-and-hybrid-simulation) or other suitable analysis.
 
@@ -5561,9 +5580,13 @@ The stress cases are **alternatives to**, not additions to, the nominal conditio
 <a id="guide-section-6-7"></a>
 ### 6.7 Make the architecture tradeoff and record the rationale
 
-**Decision question:** What should be developed, and what would cause the selection to change?
+**Decision question:** Which concept should be advanced, and what would cause its selection or the proposed requirements to change?
 
-First apply a **hard constraint**: the concept should plausibly achieve the stakeholder's wait-time target under both defined nominal and surge scenarios. On the simple model, concepts A, B, and C fail one or both target scenarios. Concept D meets both nominal and 20%-surge cases, though by a smaller margin in the latter.
+**Lifecycle context:** Iterative concept selection and requirements feasibility, not final design approval. **Viewpoints:** [Requirements / Needs](#src-sv-112-requirements--needs-view), [Analysis / Performance](#src-sv-114-analysis--performance--simulation-view), [Physical / Structural](#src-sv-19-physical--structural-view), [Allocation / Traceability](#src-sv-111-allocation--traceability-view), and [Project / Lifecycle / Evolution](#src-sv-117-project--lifecycle--evolution-view).
+
+First apply the **provisional screening constraint** developed in 6.5: a concept should plausibly achieve the 95% ten-minute target under both defined nominal and surge scenarios. This is a proposed obligation subject to stakeholder agreement, not a claim of baselined compliance. On the simple model, concepts A, B, and C fail one or both target scenarios. Concept D meets both nominal and 20%-surge cases, though by a smaller margin in the latter. For the proposed degraded case at nominal demand, seven installed positions with one unavailable correspond to the six-available-position model: the predicted service level is about 96.1%. This supports feasibility screening for that particular scenario but leaves little margin. Concurrent surge and degradation, or slower service, are separate scenarios and may require different obligations or contingency measures.
+
+If none of the concepts plausibly met an agreed need, the engineering response would be to generate other architectures, improve assumptions with evidence, or explicitly negotiate feasible requirements and contingencies with stakeholders. It would not be to silently relax acceptance thresholds.
 
 Then consider lifecycle consequences. Under a purely illustrative cost assumption of **$35 per staffed hour**, two peak operating hours per day, and 250 days per year:
 
@@ -5584,15 +5607,19 @@ Then consider lifecycle consequences. Under a purely illustrative cost assumptio
 
 Cost estimates alone do not determine the decision: the value of satisfying a service objective, uncertainty around performance, accessibility, staffing availability, and support burden also matter. A weighted score can be used after screening and only with transparent, stakeholder-agreed value functions—not as a substitute for factual analysis.
 
-**Illustrative architecture decision record**
+![Trade between annual additional direct peak staffing cost and predicted surge service level: concept C costs 35,000 dollars and predicts 84.4 percent; concept D costs 52,500 dollars and predicts 96.9 percent.](img/14-cost-performance-trade.svg)
 
-- **Decision:** Advance the seven-position concept to detailed design and pilot evaluation.
+*Illustrative two-concept trade; additional costs and uncertainty are not included in this simplified comparison.*
+
+**Illustrative preliminary architecture decision record**
+
+- **Decision:** Advance the seven-position concept for requirements refinement, architecture elaboration, and pilot planning; commit only after feasibility and the intended obligations have been reviewed.
 - **Rationale:** It has materially more margin under the defined surge demand than the six-position concept, based on the simplified queue model.
 - **Rejected or deferred alternatives:** Four or five positions do not meet the target under the current assumptions; six lacks surge margin; technology-assisted intake remains promising but unproven.
-- **Conditions:** Confirm physical and staffing feasibility, validate the workload/service-time assumptions, test real operational variability, and assess lifecycle cost.
+- **Conditions:** Confirm physical and staffing feasibility, validate workload/service-time assumptions, agree nominal, surge, and degraded obligations with stakeholders, assess lifecycle cost, and develop the verification/validation plans against representative scenarios.
 - **Reversal triggers:** Reliable evidence of major process-time reduction, significant demand changes, unaffordable lifecycle burden, or poor pilot outcomes.
 
-**Output carried forward:** selected concept with documented rationale, cost assumptions, risks, and evidence required before full commitment.
+**Output carried forward:** preferred but conditional concept with documented tradeoff rationale, cost assumptions, candidate requirements, risks, and evidence needed before full commitment. Requirements and architecture may be revised together; the preferred staffing count is not itself a stakeholder requirement.
 
 [← Previous: 6.6](#guide-section-6-6) · [Back to section index](#guide-part-6-index) · [Next: 6.8 →](#guide-section-6-8)
 
@@ -5601,9 +5628,11 @@ Cost estimates alone do not determine the decision: the value of satisfying a se
 <a id="guide-section-6-8"></a>
 ### 6.8 Turn the outcome into verifiable requirements
 
-**Decision question:** What conditions must the system satisfy, without simply restating the preferred design?
+**Decision question:** What conditions must the system satisfy, and how will they be demonstrated, without simply restating the preferred design?
 
-Use the [Requirements / Needs View](#src-sv-112-requirements--needs-view), [Functional / Logical View](#src-sv-15-functional--logical-view), and [Allocation / Traceability View](#src-sv-111-allocation--traceability-view). Apply [requirements quality and traceability analysis](#src-an-28-requirements-analysis-quality-allocation-and-traceability).
+Use the [Requirements / Needs View](#src-sv-112-requirements--needs-view), [Functional / Logical View](#src-sv-15-functional--logical-view), [Operational View](#src-sv-13-operational-view), [Allocation / Traceability View](#src-sv-111-allocation--traceability-view), and [Verification, Validation, and Test View](#src-sv-113-verification-validation-and-test-view). Apply [requirements quality and traceability analysis](#src-an-28-requirements-analysis-quality-allocation-and-traceability) and [verification planning](#src-an-42-verification-planning-coverage-evidence-sufficiency-and-closure-analysis).
+
+This section formalizes and reviews the preliminary requirements and verification intentions developed in 6.5, informed by the feasibility and trade-space analysis in 6.6–6.7. It is an iteration, not first writing requirements after selecting a solution. Stakeholders review the necessary outcomes, scenario limits, degraded-mode policy, and tradeoffs independently of the staffing choice. Requirements which cannot be satisfied or objectively demonstrated lead to explicit revision of the requirement, verification approach, or candidate design, as appropriate.
 
 The candidate requirements below are **illustrative** and must be approved with real stakeholders. They distinguish conditions, measures, and acceptance thresholds:
 
@@ -5611,7 +5640,7 @@ The candidate requirements below are **illustrative** and must be approved with 
 | --- | --- | --- |
 | **SYS-PERF-01** | During the defined two-hour nominal peak at 24 arrivals/hour, at least 95% of arriving residents shall begin service within 10 minutes of recorded arrival. | Arrival-to-service-start timestamps across a specified scenario and sample; people who leave before service count as not meeting the target |
 | **SYS-PERF-02** | During the defined surge scenario at 28.8 arrivals/hour and the nominal service mix, at least 95% shall begin service within 10 minutes. | Representative surge test with the same timestamp and counting rules |
-| **SYS-RES-01** | With one service position unavailable during the nominal peak, at least 95% shall begin service within 10 minutes. | Degraded-mode scenario, correct configuration captured |
+| **SYS-RES-01** | With one operational service position unavailable during the defined nominal peak, at least 95% shall begin service within 10 minutes. | Agreed degraded-mode scenario at nominal load; correct configuration captured. Concurrent surge and loss of a position require a separate decision and condition. |
 | **SYS-DATA-01** | The system shall retain a unique request identifier and recorded arrival, service-start, and completion events for every processed request. | Interface and record integrity tests, including interruptions and recovery |
 | **SYS-SEC-01** | Only authorized roles shall be able to access or modify personal request information. | Role/permission inspection and negative access tests under a defined security policy |
 
@@ -5619,7 +5648,11 @@ The sample size, time window, case mix, tolerance, clock accuracy, statistical c
 
 The architecture is *not* required to contain seven positions by the stakeholder requirement. Seven positions are an **allocated design choice** informed by analysis; a different design may also satisfy the same requirement.
 
-**Output carried forward:** baselined system-level obligations, clear scenarios, requirement IDs, accepted metrics, and initial verification cases.
+Similarly, the illustrative degraded requirement must be reviewed against the capability need and intended failure scenario, not assumed to be justified because a seven-position candidate happens to retain six available positions. If architecture exploration reveals thin margins or a different failure mechanism, the team reopens both the design and the affected requirements with documented rationale.
+
+Verification intentions now become more specific, including the target configuration, scenario coverage, measurement system, counting rule, and decision criteria. Validation intentions remain separately traced to the original mission and ConOps. The need to observe arrival and service-start events informs the detailed design and data interfaces in 6.9–6.10.
+
+**Output carried forward:** candidate system-level obligations, clear scenarios, requirement IDs, metrics, trace links, and verification intentions; in a real project these are reviewed and baselined before controlled implementation. For the remaining illustrative case, assume the nominal, surge, and separate nominal-load degraded scenarios are agreed for design and test planning, subject to the stated limitations.
 
 [← Previous: 6.7](#guide-section-6-7) · [Back to section index](#guide-part-6-index) · [Next: 6.9 →](#guide-section-6-9)
 
@@ -5630,17 +5663,11 @@ The architecture is *not* required to contain seven positions by the stakeholder
 
 **Decision question:** What functions and elements are needed to realize the selected concept?
 
+**Lifecycle context:** As-designed synthesis and allocation against the agreed illustrative requirements. **Viewpoints:** [Functional / Logical](#src-sv-15-functional--logical-view), [Physical / Structural](#src-sv-19-physical--structural-view), [Interface](#src-sv-110-interface-view), [Allocation / Traceability](#src-sv-111-allocation--traceability-view), and [Analysis / Performance](#src-sv-114-analysis--performance--simulation-view). The question is no longer simply why the current service is congested; it is how a candidate system can be defined to satisfy system-level obligations.
+
 Start with an implementation-independent functional decomposition:
 
-```mermaid
-flowchart TD
-    Serve["Provide timely resident service"] --> Intake["Capture and validate request"]
-    Serve --> Manage["Maintain queue and priority rules"]
-    Serve --> Assign["Assign work to available position"]
-    Serve --> Perform["Perform service and resolve case"]
-    Serve --> Record["Record outcomes and timestamps"]
-    Serve --> Recover["Preserve and recover work after faults"]
-```
+![Functional decomposition into capture and validate, queue management, work assignment, service, records, and failure recovery.](img/15-functional-decomposition.svg)
 
 Then allocate functions to actual elements. This creates the bridge from the [Functional View](#src-sv-15-functional--logical-view) to the [Physical View](#src-sv-19-physical--structural-view):
 
@@ -5694,22 +5721,11 @@ A preliminary interface contract might specify that **CreateRequest** returns a 
 
 **Decision question:** How should the solution behave when messages, positions, and requests are not in the nominal state?
 
+**Viewpoints:** [Behavioral / Dynamic](#src-sv-16-behavioral--dynamic-view), [Interface](#src-sv-110-interface-view), [Safety / Security / Assurance](#src-sv-115-safety--security--assurance-view), and [V&V](#src-sv-113-verification-validation-and-test-view). These views expose expected transitions and controls in the proposed design, and help derive test cases before realization.
+
 One request-state model might be:
 
-```mermaid
-stateDiagram-v2
-    [*] --> Received
-    Received --> Queued: validated
-    Received --> NeedsCorrection: incomplete
-    NeedsCorrection --> Received: corrected
-    Queued --> Assigned: position available
-    Assigned --> InService: resident called
-    Assigned --> Queued: assignment canceled / recovered
-    InService --> Completed: case finished
-    InService --> OnHold: interruption
-    OnHold --> InService: restored
-    Completed --> [*]
-```
+![Request state model from received through queued, assigned, in service, and completed, with correction, canceled assignment, hold, and restoration transitions.](img/16-request-state-model.svg)
 
 This model invites new test questions: Can duplicate assignment events occur? What if a request is restored after the resident leaves? What is the retention rule? How is a status update reconciled after an interface outage?
 
@@ -5733,6 +5749,8 @@ Perform an initial [FMEA/FMECA](#src-an-32-fmea-and-fmeca), [safety/hazard analy
 
 **Decision question:** What exactly will be implemented and how do we ensure it matches the selected design?
 
+**Lifecycle context:** Transition from as-designed to as-realized. **Viewpoints:** [Physical / Structural](#src-sv-19-physical--structural-view), [Interface](#src-sv-110-interface-view), [Deployment / Installation / Operational Support](#src-sv-116-deployment--installation--operational-support-view), and [Allocation / Traceability](#src-sv-111-allocation--traceability-view).
+
 The concept becomes an implementation package: staffing roster and training plan; workstation and facility layout; approved queue-management configuration; data schemas; interface implementations; operating procedures; monitoring and backup/recovery provisions. This is where physical resources, software, human roles, and procedures become part of one realized system.
 
 Important controls include:
@@ -5754,6 +5772,8 @@ Methods here include [statistical process control and measurement-system analysi
 
 **Decision question:** Do elements work together, and does the realized system satisfy its specified requirements?
 
+**Lifecycle context:** As-realized configuration being evaluated against controlled definitions. **Viewpoints:** [Verification, Validation, and Test](#src-sv-113-verification-validation-and-test-view), [Requirements / Needs](#src-sv-112-requirements--needs-view), [Interface](#src-sv-110-interface-view), [Behavioral / Dynamic](#src-sv-16-behavioral--dynamic-view), and [Allocation / Traceability](#src-sv-111-allocation--traceability-view). The test intentions established during requirements and architecture work now need suitable procedures, configuration evidence, and measured results. This is not the same claim as the predictive concept analysis in 6.6.
+
 A credible verification path is staged:
 
 1. **Unit/component level:** Verify queue state transitions, event timestamps, permission rules, and data recovery with controlled inputs.
@@ -5771,7 +5791,7 @@ An illustrative verification cross-reference matrix (VCRM) might be:
 | SYS-DATA-01 | Inspection, interface test, recovery test | Interrupted and repeated messages | Unique IDs and complete event records, per approved criteria |
 | SYS-SEC-01 | Access-control inspection and negative tests | Authorized vs unauthorized roles | Correct access restrictions and audit results |
 
-To illustrate why **statistical evidence requires interpretation**, imagine a hypothetical 50-hour performance exercise under the nominal condition. At 24 arrivals/hour, that is approximately **1,200 arrivals**; suppose **1,177** begin service within ten minutes. The observed fraction is:
+To illustrate why **statistical evidence requires interpretation**, imagine a hypothetical nominal-load performance exercise spanning a total of 50 hours of representative peak windows (for example, 25 two-hour windows with justified initial queue conditions). At 24 arrivals/hour, that is approximately **1,200 arrivals**; suppose **1,177** begin service within ten minutes. The observed fraction is:
 
 ```math
 \hat{p}_{\mathrm{nominal}} = \frac{1{,}177}{1{,}200} \approx 98.08\%
@@ -5781,7 +5801,7 @@ Under a simplified independent-binomial model, the approximate two-sided 95% Wil
 
 But arrival outcomes in a queue are often **dependent**, and behavior varies across peak windows. The independent-binomial interval can be overconfident. A real acceptance plan must address sampling by time window, possible nonstationarity, queue carryover, warm-up effects, case mix, test-to-field equivalence, clock error, and the authorized decision rule. **The example figures are not a claim of verification closure.**
 
-For an equally illustrative 50-hour surge exercise, 28.8 arrivals/hour implies about 1,440 arrivals; if 1,400 begin service within ten minutes, the aggregate observed proportion would be:
+For an equally illustrative surge exercise totaling 50 hours of representative windows, 28.8 arrivals/hour implies about 1,440 arrivals; if 1,400 begin service within ten minutes, the aggregate observed proportion would be:
 
 ```math
 \hat{p}_{\mathrm{surge}} = \frac{1{,}400}{1{,}440} \approx 97.22\%
@@ -5808,6 +5828,8 @@ The associated analyses are [design of experiments/statistical verification](#sr
 
 **Decision question:** Even if the system meets its testable requirements, has the public service experience actually improved for the intended users?
 
+**Lifecycle context:** Intended-use evaluation in representative operational context. **Viewpoints:** [Operational](#src-sv-13-operational-view), [Mission / Strategic](#src-sv-11-enterprise--mission--strategic-view), [Stakeholder / Context](#src-sv-12-stakeholder--context-view), and [Verification, Validation, and Test](#src-sv-113-verification-validation-and-test-view). Return to the mission measures and scenarios from 6.2–6.3, not merely the technical test plan. The operational validation intention developed before architecture commitment guides this evaluation.
+
 A technically compliant design could still create inaccessible intake steps, confusing queue visibility, inequitable prioritization, an unmanageable staffing burden, or new delays outside the measured queue. Therefore the validation effort uses real or representative residents, staff, and operating conditions and compares outcomes with the original mission gap.
 
 A practical pilot should examine:
@@ -5819,11 +5841,11 @@ A practical pilot should examine:
 
 The validation plan should compare equivalent scenarios before and after implementation, distinguish change caused by the system from seasonal demand or policy changes, and record negative findings rather than treating the pilot as ceremonial approval.
 
-**Verification claim:** The configured system met SYS-PERF-01 under specified test conditions.
+**Example verification claim to establish:** The configured system met SYS-PERF-01 under specified test conditions.
 
-**Validation claim:** In representative operation, residents experienced improved and equitable access to the service they needed.
+**Example validation claim to establish:** In representative operation, residents experienced improved and equitable access to the service they needed.
 
-Those claims require different evidence. See [validation, operational evaluation, pilots, and benefit-realization analysis](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis).
+Those claims require different evidence; neither is established by the fictional results alone. See [validation, operational evaluation, pilots, and benefit-realization analysis](#src-an-43-validation-operational-evaluation-pilot-and-benefit-realization-analysis).
 
 [← Previous: 6.12](#guide-section-6-12) · [Back to section index](#guide-part-6-index) · [Next: 6.14 →](#guide-section-6-14)
 
@@ -5833,6 +5855,8 @@ Those claims require different evidence. See [validation, operational evaluation
 ### 6.14 Operations, change, and eventual retirement close the learning loop
 
 **Decision question:** Does the system keep meeting the need, and how should evidence from real use change it?
+
+**Lifecycle context:** As-operated, beyond the development V. **Viewpoints:** [Operational](#src-sv-13-operational-view), [Analysis / Performance](#src-sv-114-analysis--performance--simulation-view), [Deployment / Support](#src-sv-116-deployment--installation--operational-support-view), and [Project / Lifecycle / Evolution](#src-sv-117-project--lifecycle--evolution-view). The same demand and capacity analyses are now applied to observed field conditions and new forecasts to identify change, reassess assumptions, and initiate another engineering iteration.
 
 The fielded system should continually compare model assumptions with actual performance. A monitoring plan could track hourly arrival rates, staff availability, service-time distributions, ten-minute service-level attainment, abandonment, rework, fault incidents, accessibility complaints, support cost, and data integrity.
 
@@ -5852,28 +5876,16 @@ A single system performance obligation can be traced across the whole engineerin
 | Trace element | Illustrative content | Why the connection matters |
 | --- | --- | --- |
 | **Stakeholder need** | Timely, equitable access to walk-in services | Establishes why the system exists |
-| **Operational scenario** | Two-hour peak with a defined arrival mix and degraded conditions | Defines when the need must be met |
+| **Operational scenario** | Two-hour nominal peak with defined arrival mix; distinct surge and degraded scenarios | Defines when the need must be met |
 | **Requirement** | SYS-PERF-01: 95% begin service within ten minutes at nominal peak | Makes success measurable |
 | **Functional responsibility** | Admit, queue, assign, provide service, and record time | Describes behavior required without prescribing a technology |
 | **Architecture allocation** | Queue process, staffed positions, records, and interfaces | Identifies the responsible elements |
 | **Analytical justification** | Demand, capacity, M/M/c, scenario sensitivity, feasibility and lifecycle costs | Explains why the design was selected and where it may fail |
-| **Verification case** | Controlled nominal-load exercise with timestamps, configuration, and an acceptance rule | Evaluates conformance of the realized system |
-| **Validation scenario** | Representative residents complete services during actual peak operation | Evaluates usefulness for the intended mission |
+| **Verification intention and case** | Planned with SYS-PERF-01: controlled nominal-load exercise with timestamps, configuration, and acceptance rule; refined and executed on the realized system | Links the specified claim to an appropriate planned method and later evidence |
+| **Validation intention and scenario** | Planned with the mission need and ConOps: representative residents complete services during peak operation | Evaluates usefulness for the intended mission, distinct from technical compliance |
 | **Operational monitoring** | Wait distribution, demand drift, support costs, and user outcomes | Detects when assumptions or design need revision |
 
-```mermaid
-flowchart TD
-    N["Need: timely public service"] --> O["Peak-service operational scenario"]
-    O --> R["SYS-PERF-01 / 02 and degraded requirement"]
-    R --> F["Intake, queue, assign, serve, record"]
-    F --> S["Allocated people, software, interfaces"]
-    S --> T["Integrated and system verification"]
-    T --> V["Operational validation / pilot"]
-    V --> P["Performance monitoring and change"]
-    P -. "new evidence" .-> N
-    A["Capacity, queueing, alternatives, risk"] -. "support targets and design" .-> R
-    A -. "compare architectures" .-> S
-```
+![Trace chain from need and scenario to requirements, functions and allocated design; verification, validation and monitoring are connected by planned bases, configuration and feedback.](img/17-case-trace-chain.svg)
 
 [← Previous: 6.14](#guide-section-6-14) · [Back to section index](#guide-part-6-index) · [Next: 6.16 →](#guide-section-6-16)
 
@@ -5882,21 +5894,25 @@ flowchart TD
 <a id="guide-section-6-16"></a>
 ### 6.16 Review the entire case against the V
 
-| Lifecycle step | Question and decision | Most useful representation | Method or evidence |
-| --- | --- | --- | --- |
-| Mission/problem | Is long waiting a real mission gap? | Goal and capability-gap model | Baseline observations, root-cause and gap analysis |
-| Concept exploration | Which interventions could help? | Alternatives and trade-space model | Feasibility, lifecycle cost, sensitivity |
-| Stakeholder needs/ConOps | What is successful service in context? | Context diagram, workflows, scenarios | Stakeholder and operational analysis |
-| Requirements | What must be measurable? | Requirement hierarchy and VCRM | Requirements quality, queue/capacity-derived targets |
-| Architecture | How can the obligation be realized? | Functional/physical models, allocation matrix | Sizing, tradeoff, performance margin |
-| Detailed design | Which interfaces and failure behaviors matter? | State machine and interface contracts | Interface analysis, FMEA, security review |
-| Implementation | What has actually been configured? | As-built baseline, configuration records | Build, measurement, and quality controls |
-| Unit verification | Does each element do its assigned job? | Component test cases | Functional and negative tests |
-| Integration verification | Do connected elements interact correctly? | Interface and sequence test cases | Interface/failure injection evidence |
-| System verification | Does the integrated system satisfy its requirements? | VCRM and system test results | Controlled load tests, statistical closure |
-| System validation/transition | Does the solution help real users? | Pilot operational scenarios | User evaluation and benefit realization |
-| Operations/evolution | Are outcomes sustained and assumptions still valid? | KPI trends and support models | SPC, capacity update, improvement analysis |
-| Retirement/replacement | How is continuity preserved during change? | Transition and disposition plan | Migration, retirement, and knowledge-transfer analysis |
+The table summarizes the case by engineering question, relevant viewpoints, representation, and analytical or evidence purpose. Its order reflects the logical lifecycle reference in [Part II](#guide-lifecycle); the actual case iterates concept exploration, ConOps, requirements, design, and evidence planning.
+
+| Lifecycle step | Question and decision | First useful viewpoints | Most useful representation | Method or evidence |
+| --- | --- | --- | --- | --- |
+| Mission/problem (as-is / emerging need) | Is long waiting a real mission gap, and what capability is needed? | Mission, Capability, Stakeholder / Context | Goal and capability-gap model | Baseline observations, root-cause and gap analysis |
+| Concept exploration (to-be) | Which interventions could help? | Capability, Operational, Functional, Performance | Alternatives and trade-space model | Feasibility, lifecycle cost, sensitivity |
+| Stakeholder needs/ConOps (to-be) | What is successful service in context? | Stakeholder / Context, Operational, Behavioral | Context diagram, workflows, scenarios | Stakeholder and operational analysis; validation intention |
+| Requirements (to-be / as-designed) | What must be measurable and demonstrable? | Requirements, Performance, V&V, Traceability | Candidate and controlled requirements, VCRM | Requirements quality, queue/capacity-derived targets, verification planning |
+| Architecture (as-designed) | How can the obligation be realized? | Functional, Physical, Performance, Interface, Allocation | Functional/physical models, allocation matrix | Sizing, tradeoff, performance margin |
+| Detailed design (as-designed) | Which interfaces and failure behaviors matter? | Interface, Behavioral, Safety / Security, V&V | State machine, interface contracts, planned tests | Interface analysis, FMEA, security review |
+| Implementation (as-built) | What has actually been configured? | Physical, Interface, Deployment / Support | As-built baseline, configuration records | Build, measurement, and quality controls |
+| Unit verification (as-built) | Does each element do its assigned job? | Requirements, V&V, Physical, Traceability | Component test cases | Functional and negative tests |
+| Integration verification (as-built) | Do connected elements interact correctly? | Interface, Behavioral, Physical, V&V | Interface and sequence test cases | Interface/failure injection evidence |
+| System verification (as-built) | Does the integrated system satisfy its requirements? | Requirements, V&V, Performance, Traceability | VCRM and system test results | Controlled load tests, statistical closure |
+| System validation/transition (representative operation) | Does the solution help real users? | Mission, Operational, Stakeholder, V&V | Pilot operational scenarios | User evaluation and benefit realization |
+| Operations/evolution (as-operated) | Are outcomes sustained and assumptions still valid? | Operational, Performance, Deployment / Support, Lifecycle | KPI trends and support models | SPC, capacity update, improvement analysis |
+| Retirement/replacement (as-operated / successor) | How is continuity preserved during change? | Deployment / Support, Lifecycle, Interface, Information | Transition and disposition plan | Migration, retirement, and knowledge-transfer analysis |
+
+The repeated viewpoints and analyses are intentional: their relevance is driven by the question, and their content and evidentiary role change with the lifecycle and system state. Compare this summary with [Part III](#guide-views), [Part IV](#guide-analyses), and the [question-to-view/model/method matrix](#guide-selector-matrix).
 
 [← Previous: 6.15](#guide-section-6-15) · [Back to section index](#guide-part-6-index) · [Next: 6.17 →](#guide-section-6-17)
 
@@ -5912,7 +5928,11 @@ flowchart TD
 5. **Why might a system that passes its performance test fail validation?** It could still be inaccessible, confusing, unfair, unaffordable to sustain, or ineffective at producing the intended public-service outcome.
 6. **What changes if peak arrivals rise by 20%?** Revisit demand and queue models, staffing allocation, requirements envelope, test conditions, cost, and the original design decision rather than updating a single diagram in isolation.
 
-**Final lesson:** A mature engineering argument is not “we made a diagram” or “the model says it works.” It is a traceable chain from **concern → views and representations → analysis → justified decisions → realized system → objective evidence → learning in operation**. That is the connection between the two reference disciplines and the systems engineering V.
+7. **Why does the same capacity calculation have different meanings in 6.4 and 6.6?** In 6.4 it investigates the current arrangement using illustrative baseline inputs; in 6.6 it compares proposed configurations using common planning assumptions. Neither automatically establishes realized compliance.
+8. **Why are requirements and verification planning present before the architecture decision?** Candidate objectives and verifiable obligations guide screening; feasibility analysis informs their refinement; planning how to demonstrate them influences the design, instrumentation, and scenarios. The eventual staffing allocation is a design choice, not the originating need.
+9. **Why can an Operational View appear on both sides of the V?** It can describe current conditions, define future intended operation, support validation planning, and represent actual outcomes. The viewpoint remains useful while the engineering question and observed or proposed content change.
+
+**Final lesson:** The engineering V connects needs, requirements, architecture, realization, verification, validation, and operation. At every stage, concerns generate engineering questions; those questions guide viewpoint selection, representations, and analytical or evidence methods. The resulting requirements, decisions, models, and claims are traced forward and backward so the definition of the system and the evidence about it remain coherent. It is not enough to say “we made a diagram” or “the model says it works”; the engineer must be able to explain what was being established, for which system state and lifecycle purpose, and what the result supports.
 
 ---
 

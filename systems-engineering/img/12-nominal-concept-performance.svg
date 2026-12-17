@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+<title id="title">Nominal peak: compare candidate architectures</title><desc id="desc">M/M/c predictions at 24 arrivals/hour. Target: at least 95% begin service within 10 minutes.</desc>
+<defs><marker id="a-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#64778a"/></marker><marker id="a-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#286393"/></marker><marker id="a-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#13786e"/></marker><marker id="a-gold" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#9b651e"/></marker><marker id="a-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#a84337"/></marker></defs>
+<rect x="0" y="0" width="1200" height="660" rx="16" fill="#ffffff" stroke="#c6d3de" stroke-width="2" />
+<rect x="29" y="26" width="7" height="37" rx="3" fill="#286393" stroke="#286393" stroke-width="0" />
+<text x="52" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold" fill="#172c40" text-anchor="start" >Nominal peak: compare candidate architectures</text>
+<text x="52" y="84" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >M/M/c predictions at 24 arrivals/hour. Target: at least 95% begin service within 10 minutes.</text>
+<text x="366" y="131" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#4d6478" text-anchor="start" >Predicted share beginning service within 10 minutes</text>
+<path d="M 366.0,151 L 366.0,529" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="366.0" y="552" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >0%</text>
+<path d="M 491.6,151 L 491.6,529" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="491.6" y="552" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >20%</text>
+<path d="M 617.2,151 L 617.2,529" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="617.2" y="552" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >40%</text>
+<path d="M 742.8,151 L 742.8,529" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="742.8" y="552" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >60%</text>
+<path d="M 868.4,151 L 868.4,529" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="868.4" y="552" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >80%</text>
+<path d="M 994.0,151 L 994.0,529" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="994.0" y="552" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >100%</text>
+<path d="M 962.6,147 L 962.6,529" fill="none" stroke="#13786e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<rect x="863.26" y="130" width="101.34" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="959.6" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#13786e" text-anchor="end" >95% target</text>
+<text x="1165" y="131" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#4d6478" text-anchor="end" >Mean wait</text>
+<text x="44" y="189" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#172c40" text-anchor="start" >A  Faster service</text>
+<text x="44" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >4 positions × 8 min</text>
+<rect x="366" y="170" width="628" height="36" rx="4" fill="#f0f4f7" stroke="#f0f4f7" stroke-width="0" />
+<rect x="366" y="170" width="490.46799999999996" height="36" rx="4" fill="#64778a" stroke="#64778a" stroke-width="0" />
+<text x="846.468" y="195" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="end" >78.1%</text>
+<text x="1165" y="195" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="end" >5.96 min</text>
+<text x="44" y="273" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#172c40" text-anchor="start" >B  Add one</text>
+<text x="44" y="299" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >5 positions × 10 min</text>
+<rect x="366" y="254" width="628" height="36" rx="4" fill="#f0f4f7" stroke="#f0f4f7" stroke-width="0" />
+<rect x="366" y="254" width="499.888" height="36" rx="4" fill="#64778a" stroke="#64778a" stroke-width="0" />
+<text x="855.8879999999999" y="279" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="end" >79.6%</text>
+<text x="1165" y="279" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="end" >5.54 min</text>
+<text x="44" y="357" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#172c40" text-anchor="start" >C  Add two</text>
+<text x="44" y="383" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >6 positions × 10 min</text>
+<rect x="366" y="338" width="628" height="36" rx="4" fill="#f0f4f7" stroke="#f0f4f7" stroke-width="0" />
+<rect x="366" y="338" width="603.5079999999999" height="36" rx="4" fill="#13786e" stroke="#13786e" stroke-width="0" />
+<text x="959.5079999999999" y="363" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="end" >96.1%</text>
+<text x="1165" y="363" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="end" >1.42 min</text>
+<text x="44" y="441" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#172c40" text-anchor="start" >D  Add three</text>
+<text x="44" y="467" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >7 positions × 10 min</text>
+<rect x="366" y="422" width="628" height="36" rx="4" fill="#f0f4f7" stroke="#f0f4f7" stroke-width="0" />
+<rect x="366" y="422" width="623.604" height="36" rx="4" fill="#13786e" stroke="#13786e" stroke-width="0" />
+<text x="979.604" y="447" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#ffffff" text-anchor="end" >99.3%</text>
+<text x="1165" y="447" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="end" >0.45 min</text>
+<rect x="44" y="573" width="1112" height="48" rx="7" fill="#f0f4f7" stroke="#c6d3de" stroke-width="1.1" />
+<text x="58" y="603" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="start" >Existing arrangement: 4 × 10 min has utilization 100%; no stationary prediction.</text>
+</svg>

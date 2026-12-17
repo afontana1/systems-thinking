@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">From need to realized evidence: one traceable chain</title><desc id="desc">Municipal-service example — trace the rationale, planning basis, realized configuration and operational feedback.</desc>
+<defs><marker id="a-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#64778a"/></marker><marker id="a-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#286393"/></marker><marker id="a-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#13786e"/></marker><marker id="a-gold" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#9b651e"/></marker><marker id="a-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#a84337"/></marker></defs>
+<rect x="0" y="0" width="1200" height="850" rx="16" fill="#ffffff" stroke="#c6d3de" stroke-width="2" />
+<rect x="29" y="26" width="7" height="37" rx="3" fill="#286393" stroke="#286393" stroke-width="0" />
+<text x="52" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold" fill="#172c40" text-anchor="start" >From need to realized evidence: one traceable chain</text>
+<text x="52" y="84" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >Municipal-service example — trace the rationale, planning basis, realized configuration and operational feedback.</text>
+<text x="57" y="125" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#286393" text-anchor="start" >DEFINITION AND REALIZATION</text>
+<text x="731" y="125" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#13786e" text-anchor="start" >EVALUATION AND LEARNING</text>
+<rect x="57" y="146" width="412" height="86" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="73" y="185.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="start" >Need</text>
+<text x="73" y="209.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Timely, equitable public service.</text>
+<rect x="57" y="261" width="412" height="86" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="73" y="290.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="start" >Operational scenario</text>
+<text x="73" y="314.9" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Representative nominal, surge and degraded</text>
+<text x="73" y="334.09999999999997" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >use.</text>
+<rect x="57" y="376" width="412" height="86" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="73" y="415.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="start" >System requirements</text>
+<text x="73" y="439.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >SYS-PERF-01 / 02 and degraded requirement.</text>
+<rect x="57" y="491" width="412" height="86" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="73" y="530.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="start" >Functions</text>
+<text x="73" y="554.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Intake, queue, assign, serve and record.</text>
+<rect x="57" y="606" width="412" height="86" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="73" y="645.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="start" >Allocated design / realization</text>
+<text x="73" y="669.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >People, software, procedures and interfaces.</text>
+<path d="M 263,232 L 263,261" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<path d="M 263,347 L 263,376" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<path d="M 263,462 L 263,491" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<path d="M 263,577 L 263,606" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<rect x="731" y="376" width="412" height="86" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="747" y="405.28" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="start" >Integrated and system verification</text>
+<text x="747" y="429.32" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Controlled requirement evidence; configuration</text>
+<text x="747" y="448.52" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >and test criteria.</text>
+<rect x="731" y="491" width="412" height="86" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="747" y="520.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="start" >Operational validation / pilot</text>
+<text x="747" y="544.9" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Representative users and intended mission</text>
+<text x="747" y="564.1" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >outcomes.</text>
+<rect x="731" y="606" width="412" height="86" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="747" y="635.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="start" >Monitoring and change</text>
+<text x="747" y="659.9000000000001" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Actual performance, workload, support and</text>
+<text x="747" y="679.1000000000001" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >new issues.</text>
+<path d="M 937,462 L 937,491" fill="none" stroke="#13786e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-teal)"/>
+<path d="M 937,577 L 937,606" fill="none" stroke="#13786e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-teal)"/>
+<path d="M 469,419 L 731,419" fill="none" stroke="#13786e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-teal)"/>
+<rect x="526.05" y="395" width="147.91" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="600" y="410" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#13786e" text-anchor="middle" >verification basis</text>
+<path d="M 469,304 L 679,304 L 679,534 L 731,534" fill="none" stroke="#13786e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-teal)"/>
+<rect x="507.48" y="280" width="137.03" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="576" y="295" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#13786e" text-anchor="middle" >validation basis</text>
+<path d="M 469,649 L 704,649 L 704,440 L 731,440" fill="none" stroke="#13786e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-teal)"/>
+<rect x="504.27" y="627" width="175.47" height="22" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="592" y="641" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#13786e" text-anchor="middle" >realized configuration</text>
+<rect x="731" y="146" width="412" height="100" rx="11" fill="#fff3df" stroke="#9b651e" stroke-width="1.6" />
+<text x="747" y="181.07999999999998" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="start" >Analysis rationale</text>
+<text x="747" y="206.11999999999998" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >Capacity, queueing, alternatives and risk</text>
+<text x="747" y="226.51999999999998" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >inform targets and architecture.</text>
+<path d="M 731,190 L 520,190 L 520,397 L 469,397" fill="none" stroke="#9b651e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-gold)"/>
+<rect x="556.11" y="168" width="107.78" height="22" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="610" y="182" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#9b651e" text-anchor="middle" >justify target</text>
+<path d="M 731,216 L 554,216 L 554,627 L 469,627" fill="none" stroke="#9b651e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-gold)"/>
+<rect x="562" y="602" width="115.16" height="22" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="567" y="616" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#9b651e" text-anchor="start" >inform design</text>
+<path d="M 937,692 L 937,741 L 27,741 L 27,189 L 57,189" fill="none" stroke="#13786e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-teal)"/>
+<rect x="419.68" y="718" width="348.64" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="594" y="733" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#13786e" text-anchor="middle" >new operational evidence / changed need</text>
+<text x="52" y="816.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Dashed links are planning, rationale and feedback relationships. Evidence is tied back to the relevant claim and baseline.</text>
+</svg>

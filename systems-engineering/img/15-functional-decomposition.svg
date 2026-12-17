@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="545" viewBox="0 0 1200 545" role="img" aria-labelledby="title desc">
+<title id="title">Functional decomposition: service capability</title><desc id="desc">These are required responsibilities, not design allocations or a prescribed sequence of activities.</desc>
+<defs><marker id="a-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#64778a"/></marker><marker id="a-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#286393"/></marker><marker id="a-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#13786e"/></marker><marker id="a-gold" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#9b651e"/></marker><marker id="a-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#a84337"/></marker></defs>
+<rect x="0" y="0" width="1200" height="545" rx="16" fill="#ffffff" stroke="#c6d3de" stroke-width="2" />
+<rect x="29" y="26" width="7" height="37" rx="3" fill="#286393" stroke="#286393" stroke-width="0" />
+<text x="52" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold" fill="#172c40" text-anchor="start" >Functional decomposition: service capability</text>
+<text x="52" y="84" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >These are required responsibilities, not design allocations or a prescribed sequence of activities.</text>
+<rect x="245" y="120" width="710" height="62" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="600.0" y="160.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="bold" fill="#172c40" text-anchor="middle" >Provide timely resident service</text>
+<path d="M 600,182 L 600,231" fill="none" stroke="#286393" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 125,231 L 1075,231" fill="none" stroke="#286393" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 124,231 L 124,273" fill="none" stroke="#286393" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<rect x="34" y="273" width="180" height="104" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="124.0" y="309.42" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Capture &amp;</text>
+<text x="124.0" y="330.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >validate</text>
+<text x="124.0" y="355.18" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="middle" >request</text>
+<path d="M 314,231 L 314,273" fill="none" stroke="#286393" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<rect x="224" y="273" width="180" height="104" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="314.0" y="309.42" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Maintain</text>
+<text x="314.0" y="330.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >queue</text>
+<text x="314.0" y="355.18" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="middle" >and priority rules</text>
+<path d="M 504,231 L 504,273" fill="none" stroke="#286393" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<rect x="414" y="273" width="180" height="104" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="504.0" y="309.66" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Assign work</text>
+<text x="504.0" y="334.54" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="middle" >to available</text>
+<text x="504.0" y="354.94" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="middle" >position</text>
+<path d="M 694,231 L 694,273" fill="none" stroke="#286393" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<rect x="604" y="273" width="180" height="104" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="694.0" y="309.42" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Perform</text>
+<text x="694.0" y="330.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >service</text>
+<text x="694.0" y="355.18" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="middle" >and resolve case</text>
+<path d="M 884,231 L 884,273" fill="none" stroke="#286393" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<rect x="794" y="273" width="180" height="104" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="884.0" y="309.42" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Record</text>
+<text x="884.0" y="330.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >outcomes</text>
+<text x="884.0" y="355.18" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="middle" >and timestamps</text>
+<path d="M 1074,231 L 1074,273" fill="none" stroke="#286393" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<rect x="984" y="273" width="180" height="104" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="1074.0" y="309.42" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Preserve &amp;</text>
+<text x="1074.0" y="330.3" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >recover</text>
+<text x="1074.0" y="355.18" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="middle" >work after faults</text>
+<rect x="34" y="418" width="1130" height="70" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.5" />
+<text x="599" y="445" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Next: allocate the functions to candidate people, procedures, software and physical resources.</text>
+<text x="599" y="471" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="middle" >Use Allocation, Physical and Interface Views to make responsibilities and interactions explicit.</text>
+</svg>

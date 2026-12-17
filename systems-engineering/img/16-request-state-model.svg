@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Request lifecycle: states and transitions</title><desc id="desc">Behavioral View — events and recovery paths create design obligations and verification scenarios.</desc>
+<defs><marker id="a-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#64778a"/></marker><marker id="a-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#286393"/></marker><marker id="a-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#13786e"/></marker><marker id="a-gold" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#9b651e"/></marker><marker id="a-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#a84337"/></marker></defs>
+<rect x="0" y="0" width="1200" height="760" rx="16" fill="#ffffff" stroke="#c6d3de" stroke-width="2" />
+<rect x="29" y="26" width="7" height="37" rx="3" fill="#286393" stroke="#286393" stroke-width="0" />
+<text x="52" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold" fill="#172c40" text-anchor="start" >Request lifecycle: states and transitions</text>
+<text x="52" y="84" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >Behavioral View — events and recovery paths create design obligations and verification scenarios.</text>
+<rect x="105" y="274" width="148" height="70" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="179.0" y="315.84" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >Received</text>
+<rect x="333" y="274" width="148" height="70" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="407.0" y="315.84" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >Queued</text>
+<rect x="561" y="274" width="148" height="70" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="635.0" y="315.84" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >Assigned</text>
+<rect x="789" y="274" width="148" height="70" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="863.0" y="315.84" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >InService</text>
+<rect x="1017" y="274" width="148" height="70" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="1091.0" y="315.84" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >Completed</text>
+<circle cx="48" cy="309" r="10" fill="#172c40" stroke="#172c40" stroke-width="0"/>
+<path d="M 60,309 L 105,309" fill="none" stroke="#64778a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gray)"/>
+<path d="M 253,309 L 333,309" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<text x="293.0" y="375" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#286393" text-anchor="middle" >validated</text>
+<path d="M 293.0,319 L 293.0,356" fill="none" stroke="#286393" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 481,309 L 561,309" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<text x="521.0" y="237" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#286393" text-anchor="middle" >position</text>
+<text x="521.0" y="255" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#286393" text-anchor="middle" >available</text>
+<path d="M 521.0,263 L 521.0,292" fill="none" stroke="#286393" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 709,309 L 789,309" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<text x="749.0" y="237" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#286393" text-anchor="middle" >resident</text>
+<text x="749.0" y="255" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#286393" text-anchor="middle" >called</text>
+<path d="M 749.0,263 L 749.0,292" fill="none" stroke="#286393" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 937,309 L 1017,309" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<text x="977.0" y="237" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#286393" text-anchor="middle" >case</text>
+<text x="977.0" y="255" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#286393" text-anchor="middle" >finished</text>
+<path d="M 977.0,263 L 977.0,292" fill="none" stroke="#286393" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="105" y="133" width="190" height="66" rx="11" fill="#fff3df" stroke="#9b651e" stroke-width="1.6" />
+<text x="200.0" y="172.12" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#172c40" text-anchor="middle" >NeedsCorrection</text>
+<path d="M 148,274 L 148,199" fill="none" stroke="#9b651e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gold)"/>
+<rect x="46.27" y="222" width="95.73" height="22" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="137" y="236" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#9b651e" text-anchor="end" >incomplete</text>
+<path d="M 245,199 L 245,274" fill="none" stroke="#9b651e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gold)"/>
+<rect x="252" y="222" width="83.28" height="22" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="257" y="236" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#9b651e" text-anchor="start" >corrected</text>
+<path d="M 635,344 L 635,434 L 407,434 L 407,344" fill="none" stroke="#9b651e" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-gold)"/>
+<rect x="382.08" y="411" width="277.84" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="521" y="426" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#9b651e" text-anchor="middle" >assignment canceled / recovered</text>
+<rect x="772" y="512" width="182" height="72" rx="11" fill="#fff3df" stroke="#9b651e" stroke-width="1.6" />
+<text x="863.0" y="555.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="middle" >OnHold</text>
+<path d="M 823,344 L 823,512" fill="none" stroke="#9b651e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gold)"/>
+<rect x="711.44" y="466" width="106.56" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="813" y="481" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#9b651e" text-anchor="end" >interruption</text>
+<path d="M 902,512 L 902,344" fill="none" stroke="#13786e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-teal)"/>
+<rect x="909" y="466" width="78.73" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="914" y="481" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#13786e" text-anchor="start" >restored</text>
+<circle cx="1091" cy="436" r="13" fill="#ffffff" stroke="#172c40" stroke-width="2.2"/>
+<circle cx="1091" cy="436" r="7.5" fill="#172c40" stroke="#172c40" stroke-width="0"/>
+<path d="M 1091,344 L 1091,423" fill="none" stroke="#13786e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-teal)"/>
+<rect x="42" y="639" width="1116" height="65" rx="11" fill="#f0f4f7" stroke="#64778a" stroke-width="1.6" />
+<text x="600.0" y="678.34" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >Test design questions: duplicate events • recovery • abandoned requests • record reconciliation</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Trace the definition and the evidence</title><desc id="desc">Follow the reason for a commitment forward to realization—and follow evidence back to its source.</desc>
+<defs><marker id="a-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#64778a"/></marker><marker id="a-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#286393"/></marker><marker id="a-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#13786e"/></marker><marker id="a-gold" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#9b651e"/></marker><marker id="a-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#a84337"/></marker></defs>
+<rect x="0" y="0" width="1200" height="650" rx="16" fill="#ffffff" stroke="#c6d3de" stroke-width="2" />
+<rect x="29" y="26" width="7" height="37" rx="3" fill="#286393" stroke="#286393" stroke-width="0" />
+<text x="52" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold" fill="#172c40" text-anchor="start" >Trace the definition and the evidence</text>
+<text x="52" y="84" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >Follow the reason for a commitment forward to realization—and follow evidence back to its source.</text>
+<rect x="34" y="182" width="196" height="85" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="132.0" y="219.75" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >Need / mission</text>
+<text x="132.0" y="242.93" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >outcome</text>
+<rect x="268" y="182" width="196" height="85" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="366.0" y="219.75" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >Operational</text>
+<text x="366.0" y="242.93" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >scenario</text>
+<rect x="502" y="182" width="196" height="85" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="600.0" y="231.34" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >Requirement</text>
+<rect x="736" y="182" width="196" height="85" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="834.0" y="219.75" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >Function and</text>
+<text x="834.0" y="242.93" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >behavior</text>
+<rect x="970" y="182" width="196" height="85" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="1068.0" y="208.16" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >Allocated</text>
+<text x="1068.0" y="231.34" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >element /</text>
+<text x="1068.0" y="254.51999999999998" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >interface</text>
+<path d="M 230,224.5 L 268,224.5" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<path d="M 464,224.5 L 502,224.5" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<path d="M 698,224.5 L 736,224.5" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<path d="M 932,224.5 L 970,224.5" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<rect x="502" y="436" width="270" height="84" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="637.0" y="473.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="middle" >Verification case and</text>
+<text x="637.0" y="497.4" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="middle" >evidence</text>
+<rect x="88" y="436" width="270" height="84" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="223.0" y="473.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="middle" >Validation scenario</text>
+<text x="223.0" y="497.4" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="middle" >and outcome</text>
+<path d="M 366,267 L 366,325 L 223,325 L 223,436" fill="none" stroke="#13786e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-teal)"/>
+<rect x="174.12" y="306" width="153.77" height="22" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="251" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#13786e" text-anchor="middle" >intended-use basis</text>
+<path d="M 600,267 L 600,436" fill="none" stroke="#13786e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-teal)"/>
+<rect x="600" y="360" width="147.91" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="605" y="375" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#13786e" text-anchor="start" >verification basis</text>
+<path d="M 1068,267 L 1068,402 L 637,402 L 637,436" fill="none" stroke="#13786e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-teal)"/>
+<rect x="788.27" y="382" width="175.47" height="22" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="876" y="396" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#13786e" text-anchor="middle" >realized configuration</text>
+<rect x="742" y="118" width="420" height="42" rx="11" fill="#fff3df" stroke="#9b651e" stroke-width="1.6" />
+<text x="952.0" y="145.48" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Analysis assumptions and results</text>
+<path d="M 862,160 L 862,170 L 600,170 L 600,182" fill="none" stroke="#9b651e" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-gold)"/>
+<rect x="690.29" y="150" width="57.42" height="22" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="719" y="164" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#9b651e" text-anchor="middle" >justify</text>
+<path d="M 1068,160 L 1068,182" fill="none" stroke="#9b651e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-gold)"/>
+<rect x="835" y="443" width="331" height="93" rx="11" fill="#f0f4f7" stroke="#64778a" stroke-width="1.6" />
+<text x="851" y="467.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="bold" fill="#172c40" text-anchor="start" >Impact analysis</text>
+<text x="851" y="489.56" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="start" >A change or failed claim prompts</text>
+<text x="851" y="507.56" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="start" >review of linked definitions and</text>
+<text x="851" y="525.56" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="start" >evidence.</text>
+<text x="52" y="616.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >A trace is a typed relationship: derivation, allocation, satisfaction, evidence basis, or impact—not just a link.</text>
+</svg>

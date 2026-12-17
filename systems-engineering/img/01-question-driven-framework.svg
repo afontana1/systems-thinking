@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">The engineering question connects the guide</title><desc id="desc">Lifecycle, viewpoints and analytical methods are complementary—not a fixed deliverable list.</desc>
+<defs><marker id="a-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#64778a"/></marker><marker id="a-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#286393"/></marker><marker id="a-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#13786e"/></marker><marker id="a-gold" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#9b651e"/></marker><marker id="a-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#a84337"/></marker></defs>
+<rect x="0" y="0" width="1200" height="650" rx="16" fill="#ffffff" stroke="#c6d3de" stroke-width="2" />
+<rect x="29" y="26" width="7" height="37" rx="3" fill="#286393" stroke="#286393" stroke-width="0" />
+<text x="52" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold" fill="#172c40" text-anchor="start" >The engineering question connects the guide</text>
+<text x="52" y="84" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >Lifecycle, viewpoints and analytical methods are complementary—not a fixed deliverable list.</text>
+<rect x="40" y="120" width="342" height="104" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="56" y="157.92000000000002" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#172c40" text-anchor="start" >Lifecycle objective</text>
+<text x="56" y="183.28000000000003" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >Define, realize, verify, validate or</text>
+<text x="56" y="203.68000000000004" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >evolve.</text>
+<rect x="429" y="120" width="342" height="104" rx="11" fill="#f0f4f7" stroke="#64778a" stroke-width="1.6" />
+<text x="445" y="157.92000000000002" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#172c40" text-anchor="start" >State of the system</text>
+<text x="445" y="183.28000000000003" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >As-is, proposed, designed, built or</text>
+<text x="445" y="203.68000000000004" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >operated.</text>
+<rect x="818" y="120" width="342" height="104" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="834" y="157.92000000000002" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#172c40" text-anchor="start" >Stakeholder concern</text>
+<text x="834" y="183.28000000000003" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >Need, interest, uncertainty or</text>
+<text x="834" y="203.68000000000004" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >constraint.</text>
+<path d="M 211,224 L 211,255 L 600,255 L 600,278" fill="none" stroke="#64778a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 600,224 L 600,255 L 600,255 L 600,278" fill="none" stroke="#64778a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 989,224 L 989,255 L 600,255 L 600,278" fill="none" stroke="#64778a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 600,255 L 600,278" fill="none" stroke="#64778a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gray)"/>
+<rect x="330" y="278" width="540" height="77" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="600.0" y="310.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#172c40" text-anchor="middle" >Engineering question + intended</text>
+<text x="600.0" y="339.78" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="bold" fill="#172c40" text-anchor="middle" >output</text>
+<path d="M 600,355 L 600,382 L 301,382 L 301,407" fill="none" stroke="#286393" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-blue)"/>
+<path d="M 600,355 L 600,382 L 899,382 L 899,407" fill="none" stroke="#9b651e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gold)"/>
+<rect x="40" y="407" width="522" height="108" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="56" y="447.34000000000003" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#172c40" text-anchor="start" >Viewpoints and representations</text>
+<text x="56" y="472.86" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >Which aspects must be understood or defined? Construct</text>
+<text x="56" y="493.26" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >or retrieve views and models.</text>
+<rect x="638" y="407" width="522" height="108" rx="11" fill="#fff3df" stroke="#9b651e" stroke-width="1.6" />
+<text x="654" y="447.34000000000003" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#172c40" text-anchor="start" >Analysis and evaluation methods</text>
+<text x="654" y="472.86" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >How can the claim be investigated, compared, predicted</text>
+<text x="654" y="493.26" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >or demonstrated?</text>
+<path d="M 562,461 L 638,461" fill="none" stroke="#64778a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#a-gray)" marker-start="url(#a-gray)"/>
+<path d="M 301,515 L 301,542 L 600,542 L 600,560" fill="none" stroke="#13786e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 899,515 L 899,542 L 600,542 L 600,560" fill="none" stroke="#13786e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-teal)"/>
+<rect x="245" y="560" width="710" height="62" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="600.0" y="585.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#172c40" text-anchor="middle" >Engineering outputs, trace links, rationale and</text>
+<text x="600.0" y="612.34" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#172c40" text-anchor="middle" >evidence</text>
+</svg>

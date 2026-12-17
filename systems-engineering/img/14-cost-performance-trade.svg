@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+<title id="title">Choosing surge margin has a recurring cost</title><desc id="desc">Illustrative direct peak staffing cost versus predicted surge service level; excludes other lifecycle costs.</desc>
+<defs><marker id="a-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#64778a"/></marker><marker id="a-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#286393"/></marker><marker id="a-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#13786e"/></marker><marker id="a-gold" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#9b651e"/></marker><marker id="a-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#a84337"/></marker></defs>
+<rect x="0" y="0" width="1200" height="640" rx="16" fill="#ffffff" stroke="#c6d3de" stroke-width="2" />
+<rect x="29" y="26" width="7" height="37" rx="3" fill="#286393" stroke="#286393" stroke-width="0" />
+<text x="52" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold" fill="#172c40" text-anchor="start" >Choosing surge margin has a recurring cost</text>
+<text x="52" y="84" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >Illustrative direct peak staffing cost versus predicted surge service level; excludes other lifecycle costs.</text>
+<rect x="120" y="153.0" width="680" height="91.75" rx="0" fill="#e8f4f1" stroke="#e8f4f1" stroke-width="0" />
+<path d="M 120,520.0 L 800,520.0" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="105" y="526.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="end" >80%</text>
+<path d="M 120,428.25 L 800,428.25" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="105" y="434.25" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="end" >85%</text>
+<path d="M 120,336.5 L 800,336.5" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="105" y="342.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="end" >90%</text>
+<path d="M 120,244.75 L 800,244.75" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="105" y="250.75" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="end" >95%</text>
+<path d="M 120,153.0 L 800,153.0" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="105" y="159.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="end" >100%</text>
+<text x="120.0" y="546" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >$25k</text>
+<text x="217.14285714285714" y="546" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >$30k</text>
+<text x="314.2857142857143" y="546" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >$35k</text>
+<text x="411.42857142857144" y="546" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >$40k</text>
+<text x="508.57142857142856" y="546" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >$45k</text>
+<text x="605.7142857142858" y="546" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >$50k</text>
+<text x="702.8571428571429" y="546" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >$55k</text>
+<text x="800.0" y="546" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="normal" fill="#4d6478" text-anchor="middle" >$60k</text>
+<path d="M 120,520 L 800,520" fill="none" stroke="#64778a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 120,520 L 120,153.0" fill="none" stroke="#64778a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 120,244.75 L 800,244.75" fill="none" stroke="#13786e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<rect x="614.11" y="221.75" width="185.89" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="795" y="236.75" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#13786e" text-anchor="end" >95% candidate target</text>
+<text x="460.0" y="575" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Additional direct staffing cost per year</text>
+<text x="34" y="336" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" transform="rotate(-90 34 336)">Predicted surge service level</text>
+<circle cx="314.2857142857143" cy="439.2599999999999" r="10" fill="#9b651e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="654.2857142857143" cy="209.88499999999988" r="10" fill="#13786e" stroke="#ffffff" stroke-width="2"/>
+<rect x="327.29" y="410.2599999999999" width="98.09" height="26" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="332.2857142857143" y="428.2599999999999" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" fill="#9b651e" text-anchor="start" >C: 84.4%</text>
+<rect x="541.83" y="181.88499999999988" width="99.45" height="26" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="636.2857142857143" y="199.88499999999988" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" fill="#13786e" text-anchor="end" >D: 96.9%</text>
+<rect x="845" y="151" width="310" height="100" rx="11" fill="#fff3df" stroke="#9b651e" stroke-width="1.6" />
+<text x="861" y="184.88" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="start" >Concept C · six positions</text>
+<text x="861" y="210.92" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >$35,000 / year • below surge</text>
+<text x="861" y="232.51999999999998" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >target</text>
+<rect x="845" y="269" width="310" height="100" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="861" y="302.04" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#172c40" text-anchor="start" >Concept D · seven positions</text>
+<text x="861" y="327.76" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >$52,500 / year • meets surge</text>
+<text x="861" y="349.36" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >target in the model</text>
+<rect x="845" y="387" width="310" height="130" rx="11" fill="#f0f4f7" stroke="#64778a" stroke-width="1.6" />
+<text x="861" y="425.92" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="bold" fill="#172c40" text-anchor="start" >Added direct cost</text>
+<text x="861" y="452.28000000000003" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >+$17,500 per year for +12.5</text>
+<text x="861" y="473.88000000000005" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >percentage points of predicted</text>
+<text x="861" y="495.48" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >surge attainment.</text>
+<text x="52" y="606.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >Illustrative model and cost assumptions; affordability, feasibility, variability and pilot evidence still matter.</text>
+</svg>

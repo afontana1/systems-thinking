@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="615" viewBox="0 0 1200 615" role="img" aria-labelledby="title desc">
+<title id="title">One capacity method, different engineering claims</title><desc id="desc">The object of reasoning and the required evidence change—even when the calculation remains the same.</desc>
+<defs><marker id="a-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#64778a"/></marker><marker id="a-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#286393"/></marker><marker id="a-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#13786e"/></marker><marker id="a-gold" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#9b651e"/></marker><marker id="a-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#a84337"/></marker></defs>
+<rect x="0" y="0" width="1200" height="615" rx="16" fill="#ffffff" stroke="#c6d3de" stroke-width="2" />
+<rect x="29" y="26" width="7" height="37" rx="3" fill="#286393" stroke="#286393" stroke-width="0" />
+<text x="52" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold" fill="#172c40" text-anchor="start" >One capacity method, different engineering claims</text>
+<text x="52" y="84" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >The object of reasoning and the required evidence change—even when the calculation remains the same.</text>
+<rect x="30" y="126" width="204" height="59" rx="11" fill="#f0f4f7" stroke="#64778a" stroke-width="1.6" />
+<text x="132.0" y="162.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="middle" >As-is</text>
+<path d="M 132,185 L 132,214" fill="none" stroke="#64778a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gray)"/>
+<rect x="30" y="214" width="204" height="105" rx="11" fill="#ffffff" stroke="#c6d3de" stroke-width="1.6" />
+<text x="132.0" y="262.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Why is service</text>
+<text x="132.0" y="283.96" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >slow?</text>
+<text x="132" y="352" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#4d6478" text-anchor="middle" >INPUT BASIS</text>
+<text x="132" y="377.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#172c40" text-anchor="middle" >Observed demand,</text>
+<text x="132" y="398.59" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#172c40" text-anchor="middle" >rates, delays</text>
+<path d="M 132,431 L 132,463" fill="none" stroke="#9b651e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gold)"/>
+<rect x="30" y="463" width="204" height="90" rx="11" fill="#f0f4f7" stroke="#64778a" stroke-width="1.6" />
+<text x="132.0" y="503.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Potential current</text>
+<text x="132.0" y="525.46" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >constraint</text>
+<rect x="264" y="126" width="204" height="59" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="366.0" y="162.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="middle" >Proposed</text>
+<path d="M 366,185 L 366,214" fill="none" stroke="#64778a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gray)"/>
+<rect x="264" y="214" width="204" height="105" rx="11" fill="#ffffff" stroke="#c6d3de" stroke-width="1.6" />
+<text x="366.0" y="262.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Which concept</text>
+<text x="366.0" y="283.96" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >looks feasible?</text>
+<text x="366" y="352" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#4d6478" text-anchor="middle" >INPUT BASIS</text>
+<text x="366" y="377.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#172c40" text-anchor="middle" >Forecasts,</text>
+<text x="366" y="398.59" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#172c40" text-anchor="middle" >hypothetical</text>
+<text x="366" y="420.18" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#172c40" text-anchor="middle" >configurations</text>
+<path d="M 366,431 L 366,463" fill="none" stroke="#9b651e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gold)"/>
+<rect x="264" y="463" width="204" height="90" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="366.0" y="503.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Concept</text>
+<text x="366.0" y="525.46" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >comparison</text>
+<rect x="498" y="126" width="204" height="59" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="600.0" y="162.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="middle" >As-designed</text>
+<path d="M 600,185 L 600,214" fill="none" stroke="#64778a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gray)"/>
+<rect x="498" y="214" width="204" height="105" rx="11" fill="#ffffff" stroke="#c6d3de" stroke-width="1.6" />
+<text x="600.0" y="262.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Will the design</text>
+<text x="600.0" y="283.96" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >meet the target?</text>
+<text x="600" y="352" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#4d6478" text-anchor="middle" >INPUT BASIS</text>
+<text x="600" y="377.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#172c40" text-anchor="middle" >Specified allocations,</text>
+<text x="600" y="398.59" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#172c40" text-anchor="middle" >model assumptions</text>
+<path d="M 600,431 L 600,463" fill="none" stroke="#9b651e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gold)"/>
+<rect x="498" y="463" width="204" height="90" rx="11" fill="#eaf2fa" stroke="#286393" stroke-width="1.6" />
+<text x="600.0" y="503.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Budget, margin,</text>
+<text x="600.0" y="525.46" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >risk</text>
+<rect x="732" y="126" width="204" height="59" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="834.0" y="162.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="middle" >As-built</text>
+<path d="M 834,185 L 834,214" fill="none" stroke="#64778a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gray)"/>
+<rect x="732" y="214" width="204" height="105" rx="11" fill="#ffffff" stroke="#c6d3de" stroke-width="1.6" />
+<text x="834.0" y="262.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Does the realized</text>
+<text x="834.0" y="283.96" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >system comply?</text>
+<text x="834" y="352" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#4d6478" text-anchor="middle" >INPUT BASIS</text>
+<text x="834" y="377.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#172c40" text-anchor="middle" >Controlled</text>
+<text x="834" y="398.59" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#172c40" text-anchor="middle" >configuration and</text>
+<text x="834" y="420.18" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#172c40" text-anchor="middle" >applicable evidence</text>
+<path d="M 834,431 L 834,463" fill="none" stroke="#9b651e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gold)"/>
+<rect x="732" y="463" width="204" height="90" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="834.0" y="503.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Requirement</text>
+<text x="834.0" y="525.46" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >disposition</text>
+<rect x="966" y="126" width="204" height="59" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="1068.0" y="162.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="middle" >As-operated</text>
+<path d="M 1068,185 L 1068,214" fill="none" stroke="#64778a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gray)"/>
+<rect x="966" y="214" width="204" height="105" rx="11" fill="#ffffff" stroke="#c6d3de" stroke-width="1.6" />
+<text x="1068.0" y="262.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Is the benefit</text>
+<text x="1068.0" y="283.96" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >sustained?</text>
+<text x="1068" y="352" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#4d6478" text-anchor="middle" >INPUT BASIS</text>
+<text x="1068" y="377.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#172c40" text-anchor="middle" >Field trends,</text>
+<text x="1068" y="398.59" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#172c40" text-anchor="middle" >incidents, outcomes</text>
+<path d="M 1068,431 L 1068,463" fill="none" stroke="#9b651e" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-gold)"/>
+<rect x="966" y="463" width="204" height="90" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="1068.0" y="503.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >Monitoring and</text>
+<text x="1068.0" y="525.46" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" >improvement</text>
+<text x="52" y="581.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >These are examples, not exclusive phase–method assignments. Evidence must support the particular claim.</text>
+</svg>

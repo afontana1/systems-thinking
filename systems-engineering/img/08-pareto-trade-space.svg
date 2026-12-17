@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+<title id="title">Trade-space screening and Pareto efficiency</title><desc id="desc">Illustrative cost–performance alternatives: screen infeasible options before comparing tradeoffs.</desc>
+<defs><marker id="a-gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#64778a"/></marker><marker id="a-blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#286393"/></marker><marker id="a-teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#13786e"/></marker><marker id="a-gold" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#9b651e"/></marker><marker id="a-red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8 L2,4 Z" fill="#a84337"/></marker></defs>
+<rect x="0" y="0" width="1200" height="660" rx="16" fill="#ffffff" stroke="#c6d3de" stroke-width="2" />
+<rect x="29" y="26" width="7" height="37" rx="3" fill="#286393" stroke="#286393" stroke-width="0" />
+<text x="52" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="bold" fill="#172c40" text-anchor="start" >Trade-space screening and Pareto efficiency</text>
+<text x="52" y="84" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#4d6478" text-anchor="start" >Illustrative cost–performance alternatives: screen infeasible options before comparing tradeoffs.</text>
+<rect x="110" y="140.0" width="740" height="156.0" rx="0" fill="#e8f4f1" stroke="#e8f4f1" stroke-width="0" />
+<path d="M 110,530.0 L 850,530.0" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95" y="536.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="end" >50</text>
+<path d="M 110,452.0 L 850,452.0" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95" y="458.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="end" >60</text>
+<path d="M 110,374.0 L 850,374.0" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95" y="380.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="end" >70</text>
+<path d="M 110,296.0 L 850,296.0" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95" y="302.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="end" >80</text>
+<path d="M 110,218.0 L 850,218.0" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95" y="224.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="end" >90</text>
+<path d="M 110,140.0 L 850,140.0" fill="none" stroke="#c6d3de" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95" y="146.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="end" >100</text>
+<text x="110.0" y="555" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="middle" >20</text>
+<text x="295.0" y="555" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="middle" >40</text>
+<text x="480.0" y="555" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="middle" >60</text>
+<text x="665.0" y="555" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="middle" >80</text>
+<text x="850.0" y="555" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="middle" >100</text>
+<path d="M 110,530 L 850,530" fill="none" stroke="#64778a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 110,530 L 110,140.0" fill="none" stroke="#64778a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 110,296.0 L 850,296.0" fill="none" stroke="#13786e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<rect x="595.47" y="273.0" width="239.53" height="23" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="830" y="288.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#13786e" text-anchor="end" >minimum performance = 80</text>
+<text x="480.0" y="580" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="middle" >Lifecycle cost (illustrative units) — lower is better</text>
+<text x="30" y="335" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#172c40" text-anchor="middle" transform="rotate(-90 30 335)">Performance — higher is better</text>
+<path d="M 341.25,272.6 L 489.25,210.2 L 655.75,171.2" fill="none" stroke="#13786e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<circle cx="230.25" cy="374.0" r="9" fill="#a84337" stroke="#ffffff" stroke-width="2"/>
+<rect x="240.25" y="344.0" width="25.0" height="26" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="245.25" y="362.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" fill="#a84337" text-anchor="start" >A</text>
+<circle cx="341.25" cy="272.6" r="9" fill="#13786e" stroke="#ffffff" stroke-width="2"/>
+<rect x="351.25" y="242.60000000000002" width="25.03" height="26" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="356.25" y="260.6" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" fill="#13786e" text-anchor="start" >B</text>
+<circle cx="489.25" cy="210.2" r="9" fill="#13786e" stroke="#ffffff" stroke-width="2"/>
+<rect x="499.25" y="180.2" width="25.27" height="26" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="504.25" y="198.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" fill="#13786e" text-anchor="start" >C</text>
+<circle cx="655.75" cy="171.2" r="9" fill="#13786e" stroke="#ffffff" stroke-width="2"/>
+<rect x="665.75" y="141.2" width="26.62" height="26" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="670.75" y="159.2" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" fill="#13786e" text-anchor="start" >D</text>
+<circle cx="591.0" cy="257.0" r="9" fill="#64778a" stroke="#ffffff" stroke-width="2"/>
+<rect x="601.0" y="227.0" width="24.0" height="26" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="606.0" y="245.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" fill="#64778a" text-anchor="start" >E</text>
+<circle cx="729.75" cy="218.0" r="9" fill="#64778a" stroke="#ffffff" stroke-width="2"/>
+<rect x="739.75" y="188.0" width="22.92" height="26" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="0" />
+<text x="744.75" y="206.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="normal" fill="#64778a" text-anchor="start" >F</text>
+<rect x="893" y="138" width="266" height="106" rx="11" fill="#faeae6" stroke="#a84337" stroke-width="1.6" />
+<text x="909" y="176.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#172c40" text-anchor="start" >Hard constraint</text>
+<text x="909" y="201.7" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >A fails the minimum</text>
+<text x="909" y="222.1" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >performance threshold.</text>
+<rect x="893" y="260" width="266" height="126" rx="11" fill="#e8f4f1" stroke="#13786e" stroke-width="1.6" />
+<text x="909" y="297.88" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="start" >Efficient alternatives</text>
+<text x="909" y="322.92" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >B, C and D trade higher</text>
+<text x="909" y="343.32" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >performance for higher</text>
+<text x="909" y="363.72" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >cost.</text>
+<rect x="893" y="402" width="266" height="126" rx="11" fill="#f0f4f7" stroke="#64778a" stroke-width="1.6" />
+<text x="909" y="429.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="start" >Dominated</text>
+<text x="909" y="451.04" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="bold" fill="#172c40" text-anchor="start" >alternatives</text>
+<text x="909" y="476.08" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >E and F cost more than C</text>
+<text x="909" y="496.47999999999996" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >while providing less</text>
+<text x="909" y="516.88" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="normal" fill="#4d6478" text-anchor="start" >performance.</text>
+<text x="52" y="626.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="normal" fill="#4d6478" text-anchor="start" >The efficient frontier does not select a winner by itself; stakeholder value, uncertainty and constraints still matter.</text>
+</svg>
