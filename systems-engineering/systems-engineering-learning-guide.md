@@ -221,7 +221,7 @@ The **left side** of the V moves from why the system is needed toward how it is 
 
 These are not merely phases of increasing model fidelity. They are different engineering objectives that give rise to different questions and determine which viewpoints and analyses are useful.
 
-![lifecycle](v-lifecycle.png)
+![lifecycle](img/v-lifecycle.png)
 
 | Definition / realization activity | Question and typical viewpoints | Related evidence question and viewpoints |
 | --- | --- | --- |
