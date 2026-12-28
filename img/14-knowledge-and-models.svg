@@ -1,1 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" width="1100" height="430" role="img" aria-labelledby="title desc"><title id="title">Different questions about what can be known</title><desc id="desc">Evidence is related to a model, a measurement process, and a specified analytical use.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#17293b"/></marker><marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#176497"/></marker><marker id="teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16796d"/></marker><marker id="amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9a5b13"/></marker><marker id="gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#53677b"/></marker><marker id="red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#aa4b4b"/></marker></defs><rect x="0" y="0" width="1100" height="430" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/><text x="32" y="43" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#17293b" font-weight="bold" text-anchor="start"><tspan x="32" dy="0">Different questions about what can be known</tspan></text><text x="32" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#53677b" font-weight="normal" text-anchor="start"><tspan x="32" dy="0">Evidence is related to a model, a measurement process, and a specified analytical use.</tspan></text><line x1="32" y1="95" x2="1068" y2="95" stroke="#b8c7d3" stroke-width="1" stroke-linecap="round"/><rect x="338" y="120" width="424" height="68" rx="9" fill="#f4f7f9" stroke="#b8c7d3" stroke-width="1.4"/><text x="550.0" y="159.94" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#17293b" font-weight="bold" text-anchor="middle"><tspan x="550.0" dy="0">Inputs, measurement data and model</tspan></text><rect x="32" y="245" width="330" height="125" rx="12" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/><text x="50" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#176497" font-weight="bold" text-anchor="start"><tspan x="50" dy="0">Observability</tspan></text><text x="50" y="303" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#53677b" font-weight="normal" text-anchor="start"><tspan x="50" dy="0">Can internal states be</tspan><tspan x="50" dy="20">reconstructed?</tspan></text><text x="48" y="350" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#176497" font-weight="bold" text-anchor="start"><tspan x="48" dy="0">Change instrumentation / state model</tspan></text><path d="M 550 188 V 212 H 197 V 245" fill="none" stroke="#176497" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/><rect x="385" y="245" width="330" height="125" rx="12" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/><text x="403" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#16796d" font-weight="bold" text-anchor="start"><tspan x="403" dy="0">Identifiability</tspan></text><text x="403" y="303" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#53677b" font-weight="normal" text-anchor="start"><tspan x="403" dy="0">Can different parameters or</tspan><tspan x="403" dy="20">structures be distinguished?</tspan></text><text x="401" y="350" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#16796d" font-weight="bold" text-anchor="start"><tspan x="401" dy="0">Design informative experiments</tspan></text><path d="M 550 188 V 212 H 550 V 245" fill="none" stroke="#16796d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/><rect x="738" y="245" width="330" height="125" rx="12" fill="#fff2dd" stroke="#9a5b13" stroke-width="1.4"/><text x="756" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#9a5b13" font-weight="bold" text-anchor="start"><tspan x="756" dy="0">Predictive validity</tspan></text><text x="756" y="303" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#53677b" font-weight="normal" text-anchor="start"><tspan x="756" dy="0">Are predictions accurate enough</tspan><tspan x="756" dy="20">for the intended use?</tspan></text><text x="754" y="350" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#9a5b13" font-weight="bold" text-anchor="start"><tspan x="754" dy="0">Validate within operating domain</tspan></text><path d="M 550 188 V 212 H 903 V 245" fill="none" stroke="#9a5b13" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#amber)"/><text x="32" y="405" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start"><tspan x="32" dy="0">Uncertainty can arise in data, parameters, dynamics, model structure and scenario assumptions.</tspan></text></svg>
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 430" width="1100" height="430" role="img" aria-labelledby="14-knowledge-and-models-title 14-knowledge-and-models-desc">
+  <title id="14-knowledge-and-models-title">Different questions about what can be known</title>
+  <desc id="14-knowledge-and-models-desc">Evidence is related to a model, a measurement process, and a specified analytical use.</desc>
+  <rect x="0" y="0" width="1100" height="430" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="32" y="43" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="32" dy="0">Different questions about what can be known</tspan>
+  </text>
+  <text x="32" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">Evidence is related to a model, a measurement process, and a specified analytical use.</tspan>
+  </text>
+  <line x1="32" y1="95" x2="1068" y2="95" stroke="#b8c7d3" stroke-width="1" stroke-linecap="round"/>
+  <rect x="338" y="120" width="424" height="68" rx="9" fill="#f4f7f9" stroke="#b8c7d3" stroke-width="1.4"/>
+  <text x="550.0" y="159.94" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#17293b" font-weight="bold" text-anchor="middle">
+    <tspan x="550.0" dy="0">Inputs, measurement data and model</tspan>
+  </text>
+  <rect x="32" y="245" width="330" height="125" rx="12" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/>
+  <text x="50" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#176497" font-weight="bold" text-anchor="start">
+    <tspan x="50" dy="0">Observability</tspan>
+  </text>
+  <text x="50" y="303" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="50" dy="0">Can internal states be</tspan>
+    <tspan x="50" dy="20">reconstructed?</tspan>
+  </text>
+  <text x="48" y="350" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#176497" font-weight="bold" text-anchor="start">
+    <tspan x="48" dy="0">Change instrumentation / state model</tspan>
+  </text>
+  <path d="M 550 188 V 212 H 197 V 245" fill="none" stroke="#176497" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="204.35000,231.77000 197.00000,246.47000 189.65000,231.77000" fill="#176497"/>
+  <rect x="385" y="245" width="330" height="125" rx="12" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/>
+  <text x="403" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#16796d" font-weight="bold" text-anchor="start">
+    <tspan x="403" dy="0">Identifiability</tspan>
+  </text>
+  <text x="403" y="303" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="403" dy="0">Can different parameters or</tspan>
+    <tspan x="403" dy="20">structures be distinguished?</tspan>
+  </text>
+  <text x="401" y="350" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#16796d" font-weight="bold" text-anchor="start">
+    <tspan x="401" dy="0">Design informative experiments</tspan>
+  </text>
+  <path d="M 550 188 V 212 H 550 V 245" fill="none" stroke="#16796d" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="557.35000,231.77000 550.00000,246.47000 542.65000,231.77000" fill="#16796d"/>
+  <rect x="738" y="245" width="330" height="125" rx="12" fill="#fff2dd" stroke="#9a5b13" stroke-width="1.4"/>
+  <text x="756" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#9a5b13" font-weight="bold" text-anchor="start">
+    <tspan x="756" dy="0">Predictive validity</tspan>
+  </text>
+  <text x="756" y="303" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="756" dy="0">Are predictions accurate enough</tspan>
+    <tspan x="756" dy="20">for the intended use?</tspan>
+  </text>
+  <text x="754" y="350" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#9a5b13" font-weight="bold" text-anchor="start">
+    <tspan x="754" dy="0">Validate within operating domain</tspan>
+  </text>
+  <path d="M 550 188 V 212 H 903 V 245" fill="none" stroke="#9a5b13" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="910.35000,231.77000 903.00000,246.47000 895.65000,231.77000" fill="#9a5b13"/>
+  <text x="32" y="405" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">Uncertainty can arise in data, parameters, dynamics, model structure and scenario assumptions.</tspan>
+  </text>
+</svg>

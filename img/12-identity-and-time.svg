@@ -1,1 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 414" width="1100" height="414" role="img" aria-labelledby="title desc"><title id="title">Identity is not configuration</title><desc id="desc">Illustrative persistent service ID, changing baselines, and the time claims were recorded.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#17293b"/></marker><marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#176497"/></marker><marker id="teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#16796d"/></marker><marker id="amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9a5b13"/></marker><marker id="gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#53677b"/></marker><marker id="red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#aa4b4b"/></marker></defs><rect x="0" y="0" width="1100" height="414" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/><text x="32" y="43" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#17293b" font-weight="bold" text-anchor="start"><tspan x="32" dy="0">Identity is not configuration</tspan></text><text x="32" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#53677b" font-weight="normal" text-anchor="start"><tspan x="32" dy="0">Illustrative persistent service ID, changing baselines, and the time claims were recorded.</tspan></text><line x1="32" y1="95" x2="1068" y2="95" stroke="#b8c7d3" stroke-width="1" stroke-linecap="round"/><rect x="52" y="124" width="996" height="58" rx="10" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/><text x="550" y="159" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="#176497" font-weight="bold" text-anchor="middle"><tspan x="550" dy="0">Persistent referent  •  service-001</tspan></text><text x="52" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#17293b" font-weight="bold" text-anchor="start"><tspan x="52" dy="0">Valid time</tspan></text><rect x="178" y="201" width="255" height="63" rx="7" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/><text x="305.5" y="226" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#176497" font-weight="bold" text-anchor="middle"><tspan x="305.5" dy="0">Baseline v1</tspan></text><text x="305.5" y="249" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="middle"><tspan x="305.5" dy="0">Jan 1 to Apr 1</tspan></text><rect x="433" y="201" width="255" height="63" rx="7" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/><text x="560.5" y="226" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16796d" font-weight="bold" text-anchor="middle"><tspan x="560.5" dy="0">Baseline v2</tspan></text><text x="560.5" y="249" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="middle"><tspan x="560.5" dy="0">Apr 1 to Sep 1</tspan></text><rect x="688" y="201" width="350" height="63" rx="7" fill="#fff2dd" stroke="#9a5b13" stroke-width="1.4"/><text x="863.0" y="226" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#9a5b13" font-weight="bold" text-anchor="middle"><tspan x="863.0" dy="0">Baseline v3</tspan></text><text x="863.0" y="249" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="middle"><tspan x="863.0" dy="0">From Sep 1</tspan></text><text x="52" y="313" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#17293b" font-weight="bold" text-anchor="start"><tspan x="52" dy="0">Record time</tspan></text><line x1="178" y1="306" x2="1038" y2="306" stroke="#53677b" stroke-width="2" stroke-linecap="round" marker-end="url(#gray)"/><circle cx="294" cy="306" r="7" fill="#176497" stroke="#ffffff" stroke-width="2"/><text x="294" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="middle"><tspan x="294" dy="0">v1 entered</tspan></text><circle cx="604" cy="306" r="7" fill="#16796d" stroke="#ffffff" stroke-width="2"/><text x="604" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="middle"><tspan x="604" dy="0">v2 entered</tspan></text><circle cx="855" cy="306" r="7" fill="#9a5b13" stroke="#ffffff" stroke-width="2"/><text x="855" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="middle"><tspan x="855" dy="0">v3 entered</tspan></text><path d="M 433 264 C 453 290 532 295 604 300" fill="none" stroke="#16796d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)" stroke-dasharray="5 4"/><text x="32" y="389" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start"><tspan x="32" dy="0">Record time, valid time, and hypothetical model/scenario time are independent metadata.</tspan></text></svg>
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 414" width="1100" height="414" role="img" aria-labelledby="12-identity-and-time-title 12-identity-and-time-desc">
+  <title id="12-identity-and-time-title">Identity is not configuration</title>
+  <desc id="12-identity-and-time-desc">Illustrative persistent service ID, changing baselines, and the time claims were recorded.</desc>
+  <rect x="0" y="0" width="1100" height="414" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="32" y="43" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="32" dy="0">Identity is not configuration</tspan>
+  </text>
+  <text x="32" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">Illustrative persistent service ID, changing baselines, and the time claims were recorded.</tspan>
+  </text>
+  <line x1="32" y1="95" x2="1068" y2="95" stroke="#b8c7d3" stroke-width="1" stroke-linecap="round"/>
+  <rect x="52" y="124" width="996" height="58" rx="10" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/>
+  <text x="550" y="159" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="#176497" font-weight="bold" text-anchor="middle">
+    <tspan x="550" dy="0">Persistent referent  •  service-001</tspan>
+  </text>
+  <text x="52" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="52" dy="0">Valid time</tspan>
+  </text>
+  <rect x="178" y="201" width="255" height="63" rx="7" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/>
+  <text x="305.5" y="226" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#176497" font-weight="bold" text-anchor="middle">
+    <tspan x="305.5" dy="0">Baseline v1</tspan>
+  </text>
+  <text x="305.5" y="249" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="middle">
+    <tspan x="305.5" dy="0">Jan 1 to Apr 1</tspan>
+  </text>
+  <rect x="433" y="201" width="255" height="63" rx="7" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/>
+  <text x="560.5" y="226" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16796d" font-weight="bold" text-anchor="middle">
+    <tspan x="560.5" dy="0">Baseline v2</tspan>
+  </text>
+  <text x="560.5" y="249" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="middle">
+    <tspan x="560.5" dy="0">Apr 1 to Sep 1</tspan>
+  </text>
+  <rect x="688" y="201" width="350" height="63" rx="7" fill="#fff2dd" stroke="#9a5b13" stroke-width="1.4"/>
+  <text x="863.0" y="226" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#9a5b13" font-weight="bold" text-anchor="middle">
+    <tspan x="863.0" dy="0">Baseline v3</tspan>
+  </text>
+  <text x="863.0" y="249" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="middle">
+    <tspan x="863.0" dy="0">From Sep 1</tspan>
+  </text>
+  <text x="52" y="313" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="52" dy="0">Record time</tspan>
+  </text>
+  <line x1="178" y1="306" x2="1038" y2="306" stroke="#53677b" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="1025.40000,299.00000 1039.40000,306.00000 1025.40000,313.00000" fill="#53677b"/>
+  <circle cx="294" cy="306" r="7" fill="#176497" stroke="#ffffff" stroke-width="2"/>
+  <text x="294" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="middle">
+    <tspan x="294" dy="0">v1 entered</tspan>
+  </text>
+  <circle cx="604" cy="306" r="7" fill="#16796d" stroke="#ffffff" stroke-width="2"/>
+  <text x="604" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="middle">
+    <tspan x="604" dy="0">v2 entered</tspan>
+  </text>
+  <circle cx="855" cy="306" r="7" fill="#9a5b13" stroke="#ffffff" stroke-width="2"/>
+  <text x="855" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="middle">
+    <tspan x="855" dy="0">v3 entered</tspan>
+  </text>
+  <path d="M 433 264 C 453 290 532 295 604 300" fill="none" stroke="#16796d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+  <polygon points="591.91522,292.14392 605.39664,300.09699 590.94533,306.11028" fill="#16796d"/>
+  <text x="32" y="389" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">Record time, valid time, and hypothetical model/scenario time are independent metadata.</tspan>
+  </text>
+</svg>
