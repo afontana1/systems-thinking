@@ -127,10 +127,10 @@ The proposed admissibility criterion is
 
 $$
 \begin{aligned}
-\operatorname{AdmissibleSystemView}_q(E,R,B)\iff {}&
+\mathrm{AdmissibleSystemView}_q(E,R,B)\iff {}&
 E\ne\varnothing \\
 &\land E=E_B \\
-&\land\operatorname{Organized}_q(E,R).
+&\land\mathrm{Organized}_q(E,R).
 \end{aligned}
 $$
 
