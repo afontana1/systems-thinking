@@ -5,8 +5,18 @@
 **Part I — Conceptual foundations**
 
 - [1. What counts as a system?](#1-what-counts-as-a-system)
+  - [1.1 Formal definition and criteria for systemhood](#11-formal-definition-and-criteria-for-systemhood)
+  - [1.2 Complementary views and working vocabulary](#12-complementary-views-and-working-vocabulary)
+  - [1.3 Extended formal representation](#13-extended-formal-representation)
+  - [1.4 A relational or network representation](#14-a-relational-or-network-representation)
 - [2. Rules for constructing the taxonomy](#2-rules-for-constructing-the-taxonomy)
-- [3. Three layers and their proper interpretation](#3-three-layers-and-their-proper-interpretation)
+  - [2.1 Ontological and semantic principles](#21-ontological-and-semantic-principles)
+  - [2.2 Epistemic and representational principles](#22-epistemic-and-representational-principles)
+  - [2.3 Methodological principles](#23-methodological-principles)
+  - [2.4 Shared assertion contract](#24-shared-assertion-contract)
+- [3. Formal foundations of the taxonomy and three layers](#3-formal-foundations-of-the-taxonomy-and-three-layers)
+  - [3.1 From systemhood to classification and analysis](#31-from-systemhood-to-classification-and-analysis)
+  - [3.2 Three layers and their proper interpretation](#32-three-layers-and-their-proper-interpretation)
 
 **Part II — The 13-axis taxonomy**
 
@@ -49,10 +59,14 @@
 
 ## Executive summary
 
-A single branching tree is inadequate for classifying all systems. A watershed, aircraft, hospital, economic market, algorithm, and regional power grid differ in many *simultaneous* ways. A useful general taxonomy therefore needs two mechanisms:
+A single branching tree is inadequate for classifying all systems. A watershed, aircraft, hospital, economic market, algorithm, and regional power grid differ in many *simultaneous* ways. A useful general framework therefore needs four mutually supporting components:
 
-1. **A common ontology:** what constitutes a system, its elements, boundary, environment, interfaces, behaviors, purposes, stakeholders, and models.
-2. **A multidimensional classification:** an explicit description of the system using facets that need not be mutually exclusive, followed by selection of modeling and engineering methods appropriate to the question.
+1. **A formal definition and minimal scoped representation:** an identifiable organized whole described through elements, relationships or constraints, and a boundary under a stated context.
+2. **A common ontology:** typed entities, relationships, properties, contexts, assertions and permitted inferences.
+3. **A multidimensional taxonomy:** a profile of system characteristics using explicitly constrained facets that need not be mutually exclusive.
+4. **Modeling and analysis:** evidence-backed, purpose-specific representations and methods for scientific and engineering questions.
+
+Twelve construction principles govern semantics, evidence, and methodological quality. The definition does not require all thirteen axes to apply or be known.
 
 This framework groups **13 primary axes** into three layers:
 
@@ -81,7 +95,67 @@ It is not a universal claim that all systems have a designer, intention, control
 
 ## 1. What counts as a system?
 
-For this framework, a **system** is an identifiable arrangement of elements and relationships considered as a whole for a specified question, purpose, or scope of observation. Its identity depends not only on which elements are included but also on **how they are organized, what they exchange, how they change, and what distinguishes them from their environment**. A system need not be intentionally designed, centrally controlled, or goal-directed: natural processes, social institutions, engineered assets, and conceptual structures can all be studied as systems. What matters is that the chosen description identifies an intelligible whole and the interactions or constraints relevant to understanding it.
+### 1.1 Formal definition and criteria for systemhood
+
+> **System.** An identifiable whole constituted by one or more elements organized through relationships or constraints, distinguishable from its environment under a specified context and level of resolution.
+
+This is the proposed domain-neutral definition used throughout this framework. It applies to physical, biological, social, computational, institutional, processual, and abstract systems. It does not require a designer, intention, physical enclosure, measurable objective, input/output exchange, temporal dynamics, feedback, centralized control, adaptation, or emergence. These are **classifiable characteristics**, not necessary conditions of systemhood.
+
+**Systemhood and the system of interest are distinct.** A referent can exist independently of an analyst's representation. A *system of interest* (SoI) is a particular referent selected for inquiry; its analyzed elements, boundary, organization, and descriptive resolution are qualified by the inquiry. A system's identity is established by a stated continuity or individuation criterion rather than by equality of its current parts or labels. Multiple descriptions may concern the same referent; multiple incompatible interpretations may also be retained as hypotheses. Neither situation makes the referent identical to a model.
+
+#### Minimal formal representation
+
+Let $s$ denote a candidate referent and $q$ a declared inquiry context (question, viewpoint, level of resolution, and relevant horizon or conditions). Let $U_q$ be a declared universe of eligible elements and $B_{s,q}$ a boundary/membership policy delimiting the candidate whole. The **minimal scoped representation** is
+
+$$
+\boxed{\mathcal S^0_{s,q}=(E_{s,q},R_{s,q},B_{s,q})}.
+$$
+
+For compactness, the variables **E**, **R**, and **B** below suppress the indices:
+
+- **E** — the nonempty collection of constitutive elements at the selected resolution;
+- **R** — typed organizing relationships, operations, or constraints on the elements; the representation may also capture boundary-crossing relationships to external entities;
+- **B** — the membership policy that distinguishes included elements from the surrounding context.
+
+In the simplest, crisp-boundary case, take $B:U_q\to\{0,1\}$, where 1 denotes inclusion. Then
+
+$$
+E_B=\{e\in U_q\mid B(e)=1\}.
+$$
+
+The proposed admissibility criterion is
+
+$$
+\begin{aligned}
+\operatorname{AdmissibleSystemView}_q(E,R,B)\iff {}&
+E\ne\varnothing \\
+&\land E=E_B \\
+&\land\operatorname{Organized}_q(E,R).
+\end{aligned}
+$$
+
+Here `Organized` means that at least one relevant relationship, operation, or constraint contributes to specifying or explaining the whole's constitution, permitted configurations, collective structure, behavior, or identity. Mere co-listing, a shared label, or an arbitrary relation introduced only to make a set connected does not by itself establish organization. The relationship or constraint may be empirical (e.g., physical dependence) or specified (e.g., algebraic operations and axioms); it need not be a causal mechanism or a material flow.
+
+This is an **explicit modeling criterion for admissible system descriptions**, not a mechanically decidable universal theory of existence. The organization predicate is a declared semantic commitment whose domain-specific evidence and operational definition must be supplied; it is not proven merely by writing a tuple. A particular classification of a real-world referent as a system can remain provisional until that criterion is adequately supported. The crisp membership equation is one special case: competing boundaries, context-dependent memberships, uncertain knowledge about membership, and graded boundaries can be represented explicitly by alternative policies, qualified assertions, or suitable extensions. An unknown membership claim is not the same as exclusion. The default profile assumes nonempty constitution; special degenerate formal structures may require an explicit extension.
+
+![An illustrative system boundary showing internal elements, organizing relationships and an external entity linked by an interface.](img/01-system-boundary.svg)
+
+*Figure 1. The minimal core is a distinction at a stated resolution, not necessarily a physical enclosure. Dashed boundaries denote the chosen membership policy; relationships, interfaces, and actual exchange are different concepts.*
+
+#### Boundary cases and counterexamples
+
+| Candidate description | Why it does or does not satisfy the proposed criterion |
+|---|---|
+| Arbitrary list of unrelated items | Mere inclusion in a list is insufficient; a meaningful organizing relation or constraint has not been established. |
+| Ecosystem | Biotic and abiotic elements interact through ecological and physical mechanisms; no designer or central controller is required. |
+| Mathematical group | Elements, an operation, and defining axioms specify an abstract organized whole; matter and temporal behavior are not required. |
+| Hospital care-delivery process | Constitutive roles, activities, information and handoffs organize a processual and sociotechnical referent; stakeholder purposes may differ. |
+| A black-box controller represented as one element | May qualify at the chosen resolution when its internal organization or specified behavior is justified; abstraction does not entail an absence of organization. |
+| A simulation of an ecosystem | May be a computational system in its own right, but its ecological referent and its computational realization must not be identified with one another. |
+
+The objective is not to declare whether every imaginable collection is intrinsically a system. It is to require analysts to make the constitution, organization, boundary, and context that justify the system interpretation explicit. See Rule 12 for testing boundary cases and Section 19 for operational ontology semantics.
+
+### 1.2 Complementary views and working vocabulary
 
 A system can be described through several complementary views. Its **composition** identifies elements, including components that may themselves be systems when examined at a finer scale. Its **relational or network structure** describes how those elements are linked, organized, or constrained; topology alone does not establish that material, energy, information, or value actually flows along each connection. Its **process and flow structure** identifies exchanges, transformations, accumulation, and feedback across elements and the system boundary. Its **dynamic description** addresses states, events, transitions, operating regimes, and the history that may influence future behavior. Its **informational description** addresses stored records, encoded rules, learned representations, and the knowledge used by participating agents, where such concepts are meaningful. Finally, its **context** identifies environmental conditions, interfaces, stakeholders, constraints, and the inquiry for which the boundary was drawn.
 
@@ -91,9 +165,10 @@ The following terms form the working vocabulary of the framework. Their meanings
 
 | Term | Working definition | Example |
 |---|---|---|
+| **System** | An identifiable whole constituted by elements organized through relationships or constraints (Section 1.1). | Hospital care-delivery process, ecosystem, or formal logical system. |
 | **System of interest (SoI)** | The particular whole selected for inquiry, design, operation, or assessment, with a declared question and scope. | A hospital's medication-delivery process, from order to administration. |
 | **Element** | A distinguishable constituent at the chosen level of resolution; it may be physical, biological, computational, social, or conceptual. | Nurse, barcode scanner, database, dosage rule. |
-| **Subsystem / recursive component** | An element or grouping that can itself be represented as a system with its own elements, relationships, boundary, and behavior. | An order-validation service with its own rules, modules, and interfaces. |
+| **Subsystem / recursive component** | A system treated as a constituent in a scoped structural or functional decomposition of a parent system, with its own elements, relationships and boundary; behavior may be applicable. | An order-validation service with its own rules, modules, and interfaces. |
 | **Composition / decomposition** | The part–whole organization of a system and the analytical choice to resolve an element into finer-scale constituents; not every association is a part–whole relation. | A pharmacy service decomposed into ordering, dispensing, and delivery functions. |
 | **Relationship** | A typed association between elements, such as connection, dependency, membership, control, or causal influence; relationships need not carry a flow. | A prescription's authorization depends on a clinician's credential. |
 | **Network / topology** | The pattern of nodes and typed links, including direction, connectivity, clustering, or hierarchy, without by itself specifying dynamic behavior. | Wards connected to a central medication-ordering service. |
@@ -122,22 +197,22 @@ The following terms form the working vocabulary of the framework. Their meanings
 | **Evidence / provenance** | Observations, records, analyses, and source information supporting a claim, including how and when that support was obtained. | Audit logs and test results substantiating an interface-performance claim. |
 | **Enabling system** | A separate system that supports the creation, deployment, operation, maintenance, or retirement of another system. | Training organization, test facility, or medicine supply chain. |
 
-The choice of **scale is recursive**: a scanner is an element of a clinical workflow but may itself be analyzed as a system of sensors, processors, software, interfaces, and power supplies. Conversely, the clinical workflow may be one element of a hospital service, which may participate in a regional healthcare system. Thus *element*, *subsystem*, and *system* are roles relative to an explicitly chosen system of interest, not fixed ranks occupied by an object in every possible analysis.
+The choice of **scale is recursive**: a scanner is an element of a clinical workflow but may itself be analyzed as a system of sensors, processors, software, interfaces, and power supplies. Conversely, the clinical workflow may be one element of a hospital service, which may participate in a regional healthcare system. Thus an **element** is a contextual constituent, a **subsystem** is a system in a scoped part–whole relation to a parent, and a **system of interest** is a system selected for inquiry. Systemhood is not a fixed rank in a hierarchy of sizes.
 
 A system description also need not contain every term in the table. An abstract logical system may have no physical flows; an ecosystem may have no centralized controller or declared purpose; a short-lived static representation may require no meaningful transition history. A complete **working description** is one that states the relevant distinctions, identifies omissions, and provides enough structure to answer the question at hand—not one that fills every possible field regardless of applicability.
 
-### 1.1 A general formal representation
+### 1.3 Extended formal representation
 
-A useful, deliberately broad modeling template is:
+The minimal view of Section 1.1 can be extended where a question demands additional modeling commitments. A useful, deliberately broad template is:
 
 $$
-\mathcal{S}_q=\bigl(E,R,B,D,\Phi,X,U,Y,F,G,K,H,C,T\bigr)
+\mathcal{S}^{\mathrm{ext}}_{s,q}=\bigl(E,R,B,D,\Phi,X,U,Y,F,G,K,H,C,T\bigr)
 $$
 
-Here, the subscript **q** denotes the particular inquiry or viewpoint. The terms group into composition and boundary (**E, R, B, D**), exchange and dynamics (**Φ, X, U, Y, F, G, T**), and information and context (**K, H, C**):
+Here **s** identifies the referent, **q** denotes the particular inquiry or viewpoint, and **E, R, B** are the minimal core. The remaining entries extend that core, as applicable. The terms group into composition and boundary (**E, R, B, D**), exchange and dynamics (**Φ, X, U, Y, F, G, T**), and information and context (**K, H, C**):
 
 - **E:** elements or entities included at the selected scale;
-- **R:** typed relationships, including network links, causal dependencies, functional allocations, and interfaces;
+- **R:** typed organizing relationships, operations and constraints, including network links, causal dependencies, functional allocations, and interfaces;
 - **B:** boundary and membership criteria that separate the SoI from its environment;
 - **D:** optional recursive decomposition that maps a selected element to a more detailed subsystem description;
 - **Φ:** typed flows or exchanges along relevant pathways and across the boundary, where applicable;
@@ -180,15 +255,15 @@ where **φ** denotes quantities transferred per modeled time step and **s** repr
 Recursive decomposition can be expressed schematically as:
 
 $$
-e_i\in E(\mathcal S_q),\qquad D(e_i)=\mathcal S_i
+e_i\in E(\mathcal S^{\mathrm{ext}}_{s,q}),\qquad D(e_i)=\mathcal S^0_{e_i,q^{\prime}}
 \quad\text{when }e_i\text{ is analyzed as a subsystem.}
 $$
 
-The subsystem **Sᵢ** then has its own elements, relations, interfaces, boundary, and possibly its own finer decomposition. This is a change in resolution, not proof that each component is operationally independent or that every nested arrangement qualifies as a *system of systems*. The decomposition stops at the level needed for the inquiry; it need not continue to fundamental physical particles or the smallest organizational roles.
+The subsystem view uses its own resolution/context $q^{\prime}$, elements, relations and boundary; interfaces and further decomposition can be added where applicable. This is a change in resolution, not proof that each component is operationally independent or that every nested arrangement qualifies as a *system of systems*. The decomposition stops at the level needed for the inquiry; it need not continue to fundamental physical particles or the smallest organizational roles.
 
 A deterministic, static, social, biological, or conceptual system may require a different or much simpler formalization. **These expressions specify optional modeling commitments, not a universal physical law or metaphysical definition of a system.**
 
-### 1.2 A relational or network representation
+### 1.4 A relational or network representation
 
 Many systems can also be represented as a typed graph:
 
@@ -202,41 +277,30 @@ Direction, weight, time dependence, and multiple relation types can be added whe
 
 ## 2. Rules for constructing the taxonomy
 
-The taxonomy is intended to support three tasks simultaneously: **recognizing comparable kinds of systems**, **describing the properties of particular systems**, and **supporting scientific or engineering judgments about those systems**. These tasks are related, but they are not interchangeable. A taxonomic rule determines how an assertion is formed and interpreted; it does not, by itself, prove that the assertion is true. The following rules therefore govern not only the vocabulary and its hierarchy, but also the choice of system boundary, the evidence behind a label, the permitted inferences, and the maintenance of the classification over time. They are design rules proposed for this framework, informed by systems science, systems engineering, and ontology practice—not a verbatim set of normative requirements from any single standard [R1–R3, R17–R20].
+The taxonomy serves three complementary tasks: **recognizing comparable kinds of systems**, **describing particular systems**, and **supporting scientific or engineering judgments**. These tasks are not interchangeable. A classification rule specifies how a claim is formed or interpreted; it does not establish its truth. The twelve foundational principles are organized into three complementary groups: ontological and semantic, epistemic and representational, and methodological. These are proposed design principles informed by systems science, systems engineering, and ontology practice, rather than verbatim normative requirements of any standard [R1–R3, R17–R20].
 
-**Rule 1 — Distinguish identity from attributes.** A system's *kind* should not be confused with a property it happens to exhibit or a judgment made about it. “Biological” concerns constitutive substrate; “distributed” concerns architectural organization; “safety-critical” concerns the consequences of failure within a particular operational context. These statements are compatible because they answer different questions. An engineered medical device can simultaneously be biological-interface-intensive, distributed, safety-critical, and software-controlled. The initial classification should identify the system's referent and kind; the remaining axes should describe it without pretending that every descriptor denotes a separate ontological species. Even an apparently stable identity may be viewpoint-dependent: a hospital can be considered a legal organization, a care-delivery service, or a collection of interdependent technical and human systems. The classification must make clear which sense is intended.
+![Twelve construction principles arranged into ontological and semantic, epistemic and representational, and methodological groups.](img/02-construction-principles.svg)
 
-**Rule 2 — Distinguish kind from scale.** “Subsystem,” “system,” and “system of systems” are not ordinary species arranged by physical size. A propulsion controller is a system in its own right when analyzed independently, yet a subsystem when the aircraft is the system of interest. Likewise, a system of systems (SoS) is not merely a sufficiently large or intricate assembly: operational and managerial independence of its constituent systems are particularly important diagnostic considerations [R4]. A campus may contain thousands of devices without satisfying the relevant SoS criteria, whereas a small coalition of independently managed emergency-response organizations may exhibit important SoS characteristics. Declare the level of aggregation and the basis for any SoS designation; do not infer ontological kind from component count, geographical reach, or budget.
+*Figure 2. Construction principles clarify what is meant, how claims are supported, and how the vocabulary is tested and maintained.*
 
-**Rule 3 — Allow multiple labels.** A system can legitimately occupy several categories on the same axis or across different axes. A hospital may be a service system, an enterprise, a sociotechnical system, and a constituent of a regional health network. Similarly, a control application may combine event-driven software with continuous physical dynamics, making “hybrid” a more faithful description than a forced choice of “discrete” or “continuous.” Multi-label classification is not a failure of taxonomic rigor when the labels describe overlapping capabilities, substrates, or contexts. The important requirement is to state whether the overlap is **intended**, **permissible but unusual**, or **evidence of an ambiguous definition**. Do not resolve a genuine combination by arbitrarily choosing the “dominant” label unless the particular application explicitly requires a primary label; if it does, preserve the secondary labels in the record.
+### 2.1 Ontological and semantic principles
 
-**Rule 4 — Specify the observer and question.** Classification starts with an inquiry, not a list of adjectives. A city analyzed as a transportation network, political jurisdiction, ecological habitat, or energy-consumption system has different elements, relationships, boundaries, evidence requirements, and useful models. The observer's perspective does not mean that all statements are equally valid; it means that the *unit of analysis* and the *claim being made* must be explicit. Record the decision or explanation sought, stakeholder viewpoints, temporal horizon, system of interest, included elements, and exclusions. When stakeholders propose conflicting boundaries, retain the competing interpretations until their implications have been assessed. A systems engineering boundary is often established for a design or assurance decision, whereas a systems science boundary may be selected to explain a mechanism [R3, R6, R14].
+**Rule 1 — Ontological distinction.** Distinguish an entity, its kind, role, attributes, relationships, and judgments about it.
 
-**Rule 5 — Preserve unknowns.** Never fill a classification slot merely to obtain a visually complete profile. At minimum, distinguish **known/established**, **provisional**, **unknown** (insufficient evidence), **undetermined** (not yet analyzed or resolved), **not applicable** (the concept does not meaningfully apply), and **contested** (credible incompatible interpretations remain). Also distinguish an *explicitly negative* result—“not autonomous in this task”—from a missing assertion. For example, “governance unknown” is different from “no centralized governor exists,” and “owner not applicable” can be appropriate for a natural process whereas “owner unidentified” would imply an existing but unknown ownership relation. A controlled vocabulary should record why a field is unknown or not applicable and, where practical, what observation or decision would resolve it. This prevents uncertainty from being silently converted into false certainty.
+- A **class** has defining membership conditions; an **individual** has an identity criterion; a **role** expresses contextual participation; an **attribute** characterizes an entity or relationship. “Aircraft” is a class, an identified airframe is an individual, “lead aircraft” is a mission role, and engine count is a configuration-dependent property. Roles may change or coexist without a change of individual identity. Use distinct type, role, and property assertions (Section 19).
+- Separate descriptive and evaluative statements. “Distributed,” “nonlinear,” and “stochastic” characterize a structure or behavior under stated assumptions; “safe enough,” “acceptable,” and “efficient enough” require criteria, context, and often stakeholder values. A measured failure rate is not a demonstration of compliance with a safety requirement.
+- Separately represent observations, model-based inferences, stakeholder interpretations, hypotheses, requirements, prescriptions, preferences, and decisions. A routing policy currently in use differs from a claim that the authority is legitimate, a requirement for continuity of service, and a judgment that the architecture is preferable. For an evaluation, record its criterion, threshold, scenario, pertinent stakeholders, and decision authority. Contested norms need not be encoded as natural facts [R11, R14–R17, R24].
 
-**Rule 6 — Separate description from evaluation.** Terms such as “distributed,” “nonlinear,” and “stochastic” describe structural or behavioral properties, often with an implicit model and operating regime. Terms such as “acceptable,” “unsafe,” “efficient,” and “resilient enough” require specified criteria, stakeholders, measurements, and consequences. “The pump has a measured failure rate” and “the pump meets a safety requirement” are different kinds of assertions; the latter depends on a stated requirement and the sufficiency of supporting evidence. A risk label should not be treated as an intrinsic class independent of the use case: a component can be low consequence in a test bench and safety-critical when installed in life-support equipment. Where a classification reflects a judgment, record the assessment framework, acceptance threshold, decision authority, and applicable configuration [R11, R16, R24].
+**Rule 2 — Context and scale.** Declare the inquiry, referent, boundary, viewpoint, level of resolution, and basis for aggregation before assigning labels.
 
-**Rule 7 — Allow time-dependent classification.** Architecture, governance, autonomy, operating purpose, dependency, and criticality can change through development, deployment, adaptation, degradation, reorganization, and retirement. A multi-organization network might move from voluntary collaboration to emergency central coordination, and a software-intensive system may receive an upgrade that alters its autonomy or interfaces. Distinguish the **time the claim was recorded** from the **interval in which the claim is valid**; also distinguish an observed historical condition from an intended future configuration. A defensible profile should support multiple time-stamped classifications for one persistent system identifier, rather than overwriting its past. Classifications should be reviewed at significant configuration changes, transitions between lifecycle phases, or changes in the surrounding environment.
+- Specify the scientific explanation or decision sought, SoI identity, included and excluded entities, stakeholders, horizon, and environmental context. A city can be analyzed as a habitat, transportation network, jurisdiction, or energy system; alternative boundary interpretations should be retained until their consequences are understood. Perspective does not make all claims equally valid [R3, R6, R14].
+- Distinguish kind from level of organization. A flight controller is a system in its own right and a subsystem in an aircraft study. Size, number of constituents, budget, and geographical reach are not sufficient for system-of-systems status; assess meaningful operational and managerial independence where the SoS classification is proposed [R4].
+- State the aggregation operation, dimensional scale, and unresolved mechanisms whenever drawing conclusions across levels. A redundant assembly may be more available than its components, and averages may conceal local vulnerability. Neither upward inference from parts to a whole nor downward inference from a whole to its parts is automatically justified. Document coarse-graining assumptions and losses of resolution.
 
-**Rule 8 — Do not confuse the model with its referent.** A digital simulation of a wetland is a computational artifact representing a biological-ecological system; the simulation does not thereby become a wetland. A deterministic model can represent a system with stochastic disturbances; a linearization can represent a nonlinear process over a restricted regime; and a graph can omit dynamics even if the real system is dynamic. Consequently, record both the **referent** and the **representation**: model type, intended use, included phenomena, abstraction level, assumptions, calibration, and known limits. Avoid transferring properties from one to the other without justification. A high-fidelity model may still omit organizational behavior, human adaptation, institutional constraints, or unmodeled failure mechanisms [R12].
+**Rule 3 — Faceted classification.** Permit multiple labels and declare each subfacet's exclusivity, exhaustiveness, and cardinality.
 
-**Rule 9 — Use hierarchical categories locally, not globally.** Throughout this document, **Level 1** names an axis, **Level 2** introduces a family of distinctions, and **Level 3** provides a subtype, value, or more specific descriptor. These levels are a *navigation and classification convention*, not a claim that every indentation represents strict logical subsumption. In particular, Level 3 values in different Level 2 families may be jointly applicable. Within a genuinely taxonomic branch, however, a child class must satisfy the defining conditions of its parent. A tree of functional categories, a tree of physical parts, and a list of operating regimes must not be interleaved as though all edges meant `is-a`. A browsing hierarchy can be convenient without being a valid machine-reasoning ontology; Section 19 provides the separate semantic relation vocabulary.
-
-**Rule 10 — Retain provenance.** Each consequential classification should identify the analyst or responsible agent, date, method, source, evidentiary basis, operating context, and review status. A statement derived from a field test should not be indistinguishable from a stakeholder assertion, an inferred architectural property, or an unverified design assumption. Provenance should attach to *individual assertions*, not merely to the document as a whole, because different labels can have different sources, confidence levels, and validity intervals. When evidence changes, it should be possible to identify which labels, analytical conclusions, requirements, or decisions depended on it. The machine-readable profile uses such contextual assertions so that an apparent fact is not detached from the conditions under which it was established [R19].
-
-**Rule 11 — Distinguish classes, individuals, roles, and properties.** A **class** defines a kind of thing, an **individual** is a particular identifiable entity, a **role** describes what an entity does or how it participates in a context, and a **property** characterizes an entity or relation. “Aircraft” is a class; a specific airframe is an individual; “lead aircraft” is a role within a mission; “has four engines” is a property of a particular configuration. Roles may be acquired, relinquished, shared, or disputed without requiring the individual to change identity. A human being may be a controller, operator, stakeholder, and affected party in different relations. Treating role labels as immutable types produces misleading inheritance and prevents accurate modeling of organizational change. In a formal ontology, separate `instance-of`, `plays-role-in`, and property assertions; use explicit context or time qualification for role occupancy [R17].
-
-**Rule 12 — Keep subtype, part, membership, and participation relations separate.** `is-a` (subtype of), `instance-of`, `part-of`, `member-of`, and `participates-in` answer different questions and generally support different inferences. A turbine **is-a** rotating machine; turbine T17 **instance-of** a turbine design class; its rotor is **part-of** T17; a technician is **member-of** a maintenance team; and that technician **participates-in** a repair activity. None of the last three relations establishes taxonomic subclasshood. In particular, `part-of` relationships among physical components need not have the same temporal scope or transitivity conditions as ownership, organizational membership, or functional decomposition. In SoS analysis, distinguish a **constituent system** participating in a larger mission from a tightly integrated, centrally managed subsystem. The expanded relationship table in Section 19 gives preferred semantics and common modeling mistakes.
-
-**Rule 13 — State exactly what subclass inheritance entails.** When—and only when—a genuine subtype relation has been asserted, its intended reading should be explicit. With classes represented as sets of instances, ordinary extensional inclusion permits the inference:
-
-$$
-A\subseteq B\quad\Longrightarrow\quad \forall x\,\bigl(A(x)\Rightarrow B(x)\bigr).
-$$
-
-Thus, if every *centrifugal pump* is defined to be a *pump*, an individual classified as a centrifugal pump can be inferred to be a pump. The converse does not follow, and neither does the transfer of all *typical* properties of pumps to every subtype. A prototype, an exception, or a degraded instance can violate typical performance expectations without invalidating the type relation. Generic statements such as “hospitals are usually regulated” should not be encoded as hard universal restrictions unless that universal claim is actually warranted. Where inheritance is only a practical browsing convenience, state that it is not intended as logical entailment [R17, R18].
-
-**Rule 14 — Declare exclusivity, exhaustiveness, and cardinality instead of assuming them.** Two sibling labels may be **mutually exclusive**, **jointly allowable**, or **partially overlapping**; a collection of labels may be **exhaustive** for its declared scope or deliberately incomplete. These properties must not be inferred from indentation in a list. For a declared classification universe `U`, disjointness and exhaustiveness are distinct conditions:
+- A hospital may be a service, enterprise, sociotechnical system, and constituent of a larger arrangement; a cyber-physical model may have continuous dynamics and discrete events. Preserve compatible secondary labels. Distinguish intended overlap, permissible overlap, and overlap arising from unclear definitions.
+- For a declared classification universe $U$, disjointness and exhaustiveness are different conditions:
 
 $$
 A_i\cap A_j=\varnothing\quad(i\ne j),
@@ -244,55 +308,116 @@ A_i\cap A_j=\varnothing\quad(i\ne j),
 \bigcup_i A_i=U.
 $$
 
-The first says that two classes cannot share an instance; the second says that the list covers the specified universe. Neither is generally valid for all 13 umbrella axes. The technical categories “continuous,” “discrete-event,” and “hybrid,” for instance, may refer to different aspects of a single model rather than forming exclusive species of real-world systems. If an application requires exactly one value, explicitly mark that constraint and explain whether a multi-label case is represented by a compound label, by decomposition into subdimensions, or by an acknowledged simplification. In a formal implementation, state `zero-or-one`, `one`, `many`, or constrained cardinality per field or relation.
+Neither condition follows from sibling indentation or applies universally to the thirteen umbrellas. Declare whether the value set is exhaustive, disjoint, overlapping, or conditional in the relevant scope; specify zero-or-one, exactly one, many, or other cardinality constraints. If a particular application needs a primary label, state the selection rule and retain additional labels. Use separate subdimensions when a compound label would obscure independent properties.
 
-**Rule 15 — Give every relation a semantic contract.** A relation name should have a defined meaning, admissible subject and object kinds, direction, context requirements, and permitted inferences. `depends-on` is not interchangeable with `is-caused-by`; `owns` is not the same as `governs`; `connects-to` does not automatically imply `exchanges-with`. Some relations are symmetric, some directed, and some transitive only under restrictive assumptions. A generic statement that “systems interact” is too weak to establish interface requirements, failure propagation, or control authority. Where possible, model the relation as a qualified assertion with its operand, interface, role, validity interval, and evidence. This enables meaningful queries—such as which safety functions depend on an external service—without importing unjustified inferences. Section 19's predicate table and the companion YAML illustrate how familiar human-readable labels can be mapped to precise canonical predicates.
+**Rule 4 — Hierarchy and inheritance.** Use genuine type hierarchies locally and grant inference only to explicitly defined semantic relations.
 
-**Rule 16 — Define operational evidence tests for important labels.** A category should be sufficiently explicit that two competent analysts, using the same evidence and stated viewpoint, can usually agree on how to apply it. For a “distributed” architecture, specify what is distributed: computation, information, decision rights, physical assets, or control. For “autonomous,” identify the tasks, operating domain, permitted human interventions, and conditions for transfer of authority. For “open,” state whether matter, energy, information, people, or value crosses the boundary and over what timescale. For “complex,” specify which mechanisms or observations justify complexity beyond mere part count. Operational definitions may use thresholds when the property is measurable, but should not fabricate universal numeric cutoffs for concepts whose meaning is inherently context-dependent. When a rule relies on expert judgment rather than an instrument, record the interpretation protocol and examples that anchor it.
-
-**Rule 17 — Preserve units, measurement models, and the limits of precision.** When a classification is derived from quantitative evidence, record the measured quantity, unit, calibration or estimation procedure, temporal and spatial resolution, relevant uncertainty, and any threshold that converts a continuous value into a discrete label. If the threshold is conventional or decision-driven, make that clear. “High reliability” without a mission duration, failure definition, usage profile, and evidence basis conveys little engineering information. A reliability value over one year cannot be transferred automatically to a different duty cycle. A category defined by a ratio or score must specify how that quantity is calculated, aggregated, and interpreted. Where exact measurement is impossible, acceptable evidence may include bounded estimates, structured expert elicitation, or qualitative observations—provided the distinction from measured fact remains visible [R27].
-
-**Rule 18 — Preserve scale and aggregation effects.** A classification valid for a component is not automatically valid for its parent system, and a property of the whole is not necessarily shared by each element. A redundant architecture may improve system availability even though individual components have low availability; a resilient ecosystem may contain fragile species; a distributed organization may centralize a particular decision process. Conversely, system-level averages can conceal critical local behavior and unequal impacts. State the aggregation rule, relevant scale, and resolution whenever inferring upward or downward. If a coarse-grained model is used, record the lost variables and assumptions. This rule guards against both **composition errors** (inferring a whole's properties from its parts without justification) and **division errors** (imputing whole-system properties to each part). It is especially important in network science, infrastructure, ecology, and human systems.
-
-**Rule 19 — Distinguish association, dependence, influence, and causation.** Two elements may be statistically associated, connected by an interface, operationally dependent, or causally coupled; these are not synonyms. A power outage and a hospital service disruption may be associated, while a particular service's causal dependence must be established through a plausible mechanism, temporal ordering, and, where feasible, intervention or counterfactual analysis. A directed graph edge does not itself prove that manipulating the source will change the target. Correlations can reflect common causes, selection effects, or measurement artifacts. A dependency may also be conditional: a hospital can depend on the grid in normal operation but not during a bounded period of generator-supported operation. Use the weaker relation when the stronger one has not been substantiated, and record the operating circumstances under which an inference holds.
-
-**Rule 20 — Qualify behavioral claims by operating regime and scenario.** A system may be stable near one equilibrium and unstable under another loading condition; autonomous for route following yet human-supervised during fault recovery; linear enough for local design analysis yet globally nonlinear; or resilient to one hazard and fragile to another. Labels such as “stable,” “controllable,” “robust,” or “adaptive” should therefore carry an input range, disturbance set, initial conditions, environmental conditions, and performance criterion where applicable. A general systems taxonomy should not pretend these descriptors are universally invariant. The classification record should distinguish **observed behavior**, **predicted behavior**, **specified behavior**, and **desired behavior**. This lets systems analysis use the same vocabulary for normal, degraded, adversarial, and extreme scenarios without conflating empirical observations with design goals.
-
-**Rule 21 — Distinguish facts, interpretations, norms, and stakeholder commitments.** A statement may describe a directly observed condition, a model-dependent inference, a stakeholder interpretation, an imposed requirement, or a negotiated policy. These should be separately represented even when they concern the same system. For example, “the emergency network currently routes through a central dispatcher” is descriptive; “the central dispatcher is the legitimate coordinating authority” is institutional and may be contestable; “the network shall maintain communications after a single-node failure” is a requirement; and “this architecture is preferable” is a decision involving criteria and trade-offs. Social systems frequently contain competing values and powers. Do not erase those differences by encoding one worldview as an unquestioned natural fact. At the same time, do not assume that every scientific observation is merely subjective: evidence can constrain which interpretations are credible [R14, R15].
-
-**Rule 22 — State the knowledge-world assumption used in interpretation and validation.** An omitted assertion is not necessarily false. In open-world ontology reasoning, missing information can remain unknown; in a deliberately bounded engineering database, completeness constraints may justify treating absent required data as an error. These are different logical and operational policies. For example, the absence of a recorded `owned-by` edge does not prove that no owner exists, while a repository policy can legitimately require an owner field for every active engineered asset. A semantic reasoner may infer subclass relationships without judging record completeness; a validation engine may reject missing required fields without proving any physical claim. Where an ontology or knowledge graph is used, state whether assumptions are open-world, closed-world, or mixed *for a specified predicate and context*. Distinguish consistency checking, data-shape validation, and empirical verification [R17, R20].
-
-**Rule 23 — Represent uncertainty without converting it into invented probabilities.** **Aleatory uncertainty** refers to modeled variability or randomness; **epistemic uncertainty** concerns lack of knowledge; **model uncertainty** concerns structural assumptions, omissions, and approximation error. These categories can coexist. Evidence may justify a probability distribution, numerical interval, confidence interval under a specified statistical model, scenario range, or purely qualitative status. Do not assign a percentage “confidence” solely because a system is described as complex or because experts disagree. If a probabilistic classification is defensible, state the model and evidence used, for example:
+- Level 1 is an umbrella axis, Level 2 a family of distinctions, and Level 3 a taxon, value, or more specific descriptor. A browsing hierarchy is not automatically a logical class hierarchy; its broader concepts, functions, parts, and operating regimes must not all be treated as subclass edges.
+- Distinguish `specializes` / `subclass_of`, `instance_of`, `structural_part_of`, `member_of`, `participates_in`, and other qualified relations. A turbine specializes a rotating-machine class; turbine T17 instantiates the turbine class; its rotor is a structural part; a technician belongs to a team and participates in a repair. Only the first is subclasshood. SoS constituents are not automatically tightly integrated subsystems.
+- For genuine extensional class inclusion, the justified inference is
 
 $$
-P(K\mid E,\mathcal{I}),
+A\subseteq B\quad\Longrightarrow\quad
+\forall x\,(A(x)\Rightarrow B(x)).
 $$
 
-where `K` denotes a classification claim, `E` denotes evidence, and `I` denotes modeling assumptions and background information. The expression is not a requirement that every claim have a probability. A claim's **truth status**, **strength of evidence**, **assessed uncertainty**, and **decision consequence** should be distinct fields [R27].
+The converse does not follow. A typical property of a parent class does not become a universal restriction of every child unless justified. An unverified design assumption or prototype performance expectation is not a hard inherited fact. Scope and time qualifications must be compatible before inferring compositional relations across levels [R17, R18].
 
-**Rule 24 — Do not impose human intention on every system.** Natural and social systems may exhibit functions, recurrent effects, regulation, or apparent goals without having a single designer, owner, controller, or universally agreed purpose. A river transports sediment, but that description does not imply that the river was designed to perform a service; an economy may exhibit coordinated outcomes without a central planner. In biology, “function” may be interpreted in different explanatory traditions, including causal-role and evolutionary accounts. Within engineered systems, a declared design purpose, emergent use, and stakeholder-expected outcome may also differ. Thus distinguish **intended purpose**, **observed effect**, **ascribed function**, **capability**, and **actual performance**. The taxonomy must represent the absence or nonapplicability of purpose and governance without forcing natural systems into engineered-system categories.
+**Rule 5 — Relational semantics.** Give each relation a semantic contract and require evidence appropriate to the inference.
 
-**Rule 25 — Preserve system identity while tracking configuration and change.** Names, labels, roles, and architectures may change while an underlying referent remains identifiable; conversely, two resources sharing a common name may be distinct systems. Use stable identifiers for systems, models, interfaces, claims, and vocabulary terms. State what establishes continuity of identity across time—for example, legal entity continuity, asset serial identity, or a declared continuity rule for an evolving service. Maintain versioned configurations and change histories so that superseded classifications can still be interpreted against their original evidence. When a taxonomic category is renamed, split, merged, deprecated, or redefined, record the migration mapping rather than silently rewriting earlier assertions. Changes to ontology semantics should be separately versioned from changes to the system being described.
+- Specify definition, subject domain, object range, direction, inverse if any, required context and valid time, evidence, cardinality and permitted logical consequences. When relevant, declare symmetry, asymmetry, transitivity, reflexivity, or functionality. A connection is not necessarily an exchange; ownership does not entail governance; operational dependency does not automatically establish causality. A n-ary relation must retain all participants and qualifiers needed for interpretation (Section 19.3–19.5).
+- Distinguish association, connectivity, influence, dependence, and causation. A directed graph edge or correlation does not demonstrate a causal effect. Support a stronger causal assertion with a plausible mechanism, appropriate temporal ordering, and where feasible intervention, counterfactual analysis, or other defensible identification strategy. Consider confounding, selection effects, alternative paths, and the operating conditions in which the dependency applies. A hospital may depend on grid power in nominal operation but retain service for a bounded interval on backup generation.
+- Use the weaker relation when evidence does not support the stronger one. A semantic contract defines allowable inferences; it does not supply empirical evidence that the relation holds.
 
-**Rule 26 — Balance completeness, discrimination, and parsimony.** A useful taxonomy must cover diverse systems while making distinctions that actually affect understanding or engineering practice. Adding ever more labels does not automatically improve it: overlapping synonyms, unexplained thresholds, and near-duplicate classes increase classification burden without improving decisions. Conversely, a vocabulary so broad that a biological organism, industrial plant, and political institution all receive nearly identical profiles is insufficiently discriminating. Before adding a new top-level axis or subtype, ask whether it addresses a recurring and meaningful classification question, whether it overlaps with an existing facet, whether it can be defined and evidenced consistently, and whether it improves scientific comparison, engineering decisions, or analytical method selection. Prefer domain-specific extensions to unrestricted proliferation of global axes.
+**Rule 6 — Domain neutrality.** Do not impose human intention, a designer, centralized control, ownership, or a universal objective on every system.
 
-**Rule 27 — Test the rules against ordinary, boundary, and adversarial examples.** A taxonomy should be reviewed against systems that are easy to classify and systems that reveal conceptual weaknesses: a managed forest, a digital twin, a human-operated autonomous vehicle in fallback mode, an informal economic network, a federated hospital service, a formal mathematical structure, and an evolving SoS. Include **negative tests**: examples that should *not* qualify for a proposed class, despite superficial similarities. Ask independent reviewers to label the same examples using documented evidence, then investigate disagreement. Agreement is evidence of clarity, not proof of truth; some contested cases reflect genuine plural perspectives rather than a defective definition. Evaluate coverage, discrimination, interpretability, auditability, and practical utility. Section 20 provides a complementary set of consistency checks.
+- Distinguish intended purpose, attributed function, observed effect, capability, and measured performance. A river transports sediment without having been designed as a transportation service; biological function may be interpreted as causal role or evolutionary contribution; a social institution may embody conflicting purposes.
+- Allow plural, absent, contested, unknown, and inapplicable purposes, governance and agency in the appropriate context. For engineered systems, distinguish the design intention, actual operation, and emergent use. Treat natural regulation and technical feedback separately from social agency and institutional authority.
 
-**Rule 28 — Connect taxonomy to explicit analytical and engineering use.** A classification is valuable when it helps formulate an explanatory question, establish a boundary, choose a model, identify missing evidence, define an interface or requirement, compare alternatives, or assess consequences. It should not mechanically dictate a single method. A distributed dynamic system might warrant network analysis, hybrid simulation, control analysis, and institutional analysis depending on the question. For each important classification decision, ask: *What can we now infer, what cannot we infer, and what should we do or test differently because of this label?* If a category never changes understanding, communication, assurance, or method choice, reconsider its role in the top-level scheme. The crosswalk in Section 15 and the ontology machinery in Section 19 are intended to turn this principle into a usable workflow.
+### 2.2 Epistemic and representational principles
 
-A concise way to implement these rules is to treat **each classification as a qualified assertion**, rather than as a bare property. For example, the record
+**Rule 7 — Model–referent separation.** Distinguish a real, conceptual, or specified referent from the artifact or abstraction used to represent it.
+
+- Record the referent and model identifiers, intended use, model family, resolution, assumptions, selected and omitted mechanisms, calibration and validity domain. A deterministic simulation can describe a stochastic process under assumptions; a graph omits some dynamics; a linearization can approximate a nonlinear process locally. These are representation choices, not proofs about the referent.
+- A simulation of an ecosystem can itself be a computational system, but its substrate, state and validity properties do not thereby transfer to the ecosystem. Design specifications also differ from their implemented configurations. Justify any inference from model results to the referent with evidence and stated applicability [R12].
+
+**Rule 8 — Epistemic integrity.** Preserve unknowns, explicit negation, applicability, knowledge-world assumptions, and uncertainty as different aspects of an assertion.
+
+- Distinguish established, provisional, unknown (insufficient information), undetermined (not yet resolved), not applicable (meaningless for the scope), contested, and rejected or superseded claims. These are convenient human-facing outcomes, not necessarily one mutually exclusive enumeration: store **polarity**, **modality**, **applicability**, **evidence**, **review status**, and **limitations** as distinct fields. A missing label does not mean false. Do not manufacture a value to complete a profile. Where possible, document why a claim is unresolved and what would resolve it.
+- State the knowledge-world policy for each relevant predicate and context. Under open-world reasoning, an absent ownership assertion is not proof of nonownership. A deliberately complete asset register can enforce a mandatory owner field without thereby establishing ownership of every worldly asset. Distinguish semantic consistency, closed-dataset completeness or shape validation, and empirical verification [R17, R20].
+- Distinguish aleatory variability, epistemic uncertainty, and uncertainty in model structure or approximation. Use probability distributions, intervals, scenarios, bounded estimates, qualitative evidence, or other suitable representations only where justified. If a probability of a classification claim is meaningful, it may be modeled as $P(K\mid E,\mathcal I)$, where $K$ is the claim, $E$ is its evidence, and $\mathcal I$ are the assumptions; no numerical confidence is mandatory. Expert confidence, empirical frequency, and model-based posterior probability are not interchangeable. Truth status, evidence strength, uncertainty, and decision consequence remain separate [R27].
+
+**Rule 9 — Evidential rigor.** Operationalize important terms, preserve measurements and units, and attach provenance to individual assertions.
+
+- Define labels so competent analysts can usually apply them consistently under the same viewpoint and evidence. “Distributed” must identify what is distributed; “autonomous” the task, operating domain, delegation and fallback; “open” the exchanged operand and horizon; “complex” the relevant mechanism or observation. Use examples, counterexamples, measurement conventions, or a documented expert interpretation protocol. Do not invent universal thresholds for inherently contextual properties.
+- Record the quantity, units, sampling interval, spatial resolution, measurement/calibration or estimation model, aggregation, uncertainty, and any classification threshold. “High reliability” without mission duration, a failure definition, duty cycle, and evidence has limited meaning. Bounded estimates, elicitation, and qualitative observations are acceptable when honestly distinguished from direct measurements.
+- Attach the responsible analyst or agent, source/evidence identifiers, originating activity or method, rationale, record date, applicability, and review status to each consequential claim. Separate observed data, stakeholder statements, model-derived results, and design assumptions. Trace later changes in evidence to dependent claims, conclusions, requirements, and decisions [R19, R27].
+
+**Rule 10 — Temporal and configurational validity.** Qualify claims by valid-time interval, operating conditions, system identity, and configuration.
+
+- Maintain stable identifiers for systems, configurations, models, interfaces, assertions, and vocabulary terms. State the identity continuity criterion (e.g., serial asset identity, legal continuity, or continuity of a service). Preserve successive configurations and classification histories rather than overwriting past claims; version ontology semantics separately from referent configurations. Document migrations for split, merged, deprecated, or redefined terms.
+- Differentiate **valid time**, **record/transaction time**, and **model or scenario time**. Distinguish an observed historical baseline from a planned change or simulated future. Review affected classifications after configuration changes, lifecycle transitions, and material environmental changes.
+- Qualify stability, controllability, robustness, adaptation, capacity, autonomy and related behavioral claims by the input range, disturbances, initial conditions, operating mode, environmental regime, and performance criterion as applicable. Separate observed, predicted, specified, and desired behavior. Stability near one equilibrium, for example, does not warrant global stability; supervision needs can differ between nominal and degraded operation.
+
+### 2.3 Methodological principles
+
+**Rule 11 — Parsimony and utility.** Balance coverage, meaningful discrimination, and the practical consequences of classification.
+
+- Introduce a global axis or subtype when it asks a recurring and distinct question, is definable and assessable, and improves comparison, explanation, communication, engineering decisions, or method selection. Avoid synonyms, redundant axes, arbitrary thresholds, and detail irrelevant to the inquiry. Prefer controlled domain extensions when a distinction applies chiefly to one specialty.
+- Connect classifications to explicit scientific and engineering uses: boundaries, model choice, missing evidence, interfaces, requirements, alternative evaluation, assurance, and consequences. Do not mechanically associate one label with one analytical technique. Ask what the label licenses, what it does not establish, and what analysis or action changes because it is known. The thirteen umbrellas are a navigation decision, not a canonical count or proof of coverage.
+
+**Rule 12 — Validation and refinement.** Test the vocabulary, inferential rules, and classification practice against diverse examples and review the results.
+
+- Include ordinary, difficult, borderline and negative examples, spanning natural, technical, social, formal, and mixed systems: managed forest, digital twin, autonomous vehicle in fallback, informal economy, federated hospital service, formal mathematical structure, and evolving SoS. Use examples that should not satisfy a proposed label despite superficial similarities.
+- Ask independent reviewers to classify the same well-described referents under the same evidence and scope. Investigate disagreement, ambiguity, semantic contradictions, classification burden, and inadequate discrimination; recognize genuine competing viewpoints. Agreement is evidence of usability, not truth.
+- Evaluate coverage, reproducibility, interpretability, traceability, logical consistency, utility, and maintenance cost. Use competency questions and the layered validation strategy of Section 19.10–19.11 and maintain a versioned vocabulary and review process (Sections 20–21).
+
+### 2.4 Shared assertion contract
+
+The principles are implemented most coherently as qualified assertions, not bare labels. For example, a classification record may take the conceptual form
 
 $$
-a=\bigl(s,\alpha,k,q,b,\omega,\tau,E,\sigma,p\bigr)
+a=\bigl(s,\alpha,k,q,b,\omega,\tau,E,\sigma,p\bigr),
 $$
 
-identifies the **system**, **axis or subdimension**, **assigned class or value**, **inquiry**, **boundary/viewpoint**, **operating regime**, **validity interval**, **supporting evidence**, **epistemic status**, and **provenance**, in the same order as the displayed tuple. This is an illustrative conceptual contract, not a requirement that every project implement a ten-field tuple in software. It is deliberately compatible with the contextual classification assertions discussed in Sections 14 and 19.
+identifying the system, axis/subdimension, assigned class or value, inquiry, boundary/viewpoint, regime, validity interval, evidence, structured epistemic qualifiers, and provenance. A practical implementation can store related fields as separate linked objects; `σ` should distinguish polarity, modality, applicability and review status (Rule 8), and provenance can include record time (Rule 10). The tuple does not require every attribute to be applicable.
 
-For example, “the regional emergency coordination network is **collaborative**” is incomplete unless it is clear **which network**, **which organizations**, **which period**, and **what governance evidence** support the claim. The same network may become **directed** under a formally invoked emergency authority while retaining operationally independent constituent organizations. Likewise, “a water-treatment process is **closed**” is incomplete unless it specifies the boundary, exchanged quantity, and temporal regime: it could be approximately closed to matter over one short test while still exchanging energy and information. Contextual qualification is therefore not bureaucratic decoration; it changes the proposition being asserted.
+For example, “the regional emergency coordination network is collaborative” needs the identified network, constituent organizations, period, scenario, governance criterion, and basis of evidence. It can change to directed coordination under formally invoked emergency authority without losing constituent independence. Similarly, “the treatment process is closed” needs a named boundary, exchange operand, and time window; approximate closure to matter is compatible with energy exchange.
 
-These rules should be read as mutually supporting constraints. **Identity and boundary** make clear what is being classified; **logical relations and hierarchy** make clear what the labels mean; **evidence and uncertainty** make clear why they are believed; **time and configuration** define when they apply; and **validation and method selection** establish their usefulness. Section 14 applies the rules as a repeatable classification procedure, while Section 19 develops the typed relations and machine-readable representation necessary for a more formal ontology.
+## 3. Formal foundations of the taxonomy and three layers
 
-## 3. Three layers and their proper interpretation
+### 3.1 From systemhood to classification and analysis
+
+The minimal system definition provides a common starting point; the ontology supplies typed entities, properties, predicates, axioms, and constraints; the taxonomy supplies a controlled, multi-label vocabulary of distinctions; and analytical models represent selected system phenomena for specific uses. These are complementary levels of specification, not a claim that all facets or empirical truths follow logically from the minimal core.
+
+| Component | Formal role | Question answered |
+|---|---|---|
+| Definition | System kind and admissible scoped view $\mathcal S^0_{s,q}$ | What qualifies as a system or as a meaningful system description? |
+| Ontology | Typed vocabulary, relations, contextual assertions and constraints $\mathcal K$ (Section 19.1) | What can be asserted, and what follows from explicitly defined semantics? |
+| Taxonomy | Thirteen typed umbrella axes with subfacets and taxon values | In what respects does this system resemble or differ from others? |
+| Modeling and analysis | Purpose-specific representational commitments and methods | How can behavior, structure, consequences, and alternative designs be explained or assessed? |
+
+![Relationship among the system referent, formal definition, ontology, taxonomy, qualified profile, and analytical models.](img/03-formal-framework.svg)
+
+*Figure 3. The referent remains distinct from its scoped representations, claims, and models. Evidence and analysis may revise the profile; an ontology or a model does not manufacture empirical facts.*
+
+For an identified referent $s$ and inquiry context $q$, define the profile
+
+$$
+\mathcal P(s,q)=\langle A_1(s,q),\ldots,A_{13}(s,q)\rangle,
+\qquad
+A_i(s,q)\subseteq\mathcal A_i,
+$$
+
+where $\mathcal A_i$ is the collection of admissible qualified assertion records belonging to axis $i$ and $A_i(s,q)$ is the set recorded for that system and context. Each assertion identifies its subdimension, controlled value (or absence of an assigned value if unresolved or inapplicable), context, applicability, time, evidence, provenance and status. The field-level cardinality constraints of Rule 3 apply to subfacets, not indiscriminately to the whole axis. An empty set of recorded assertions says nothing by itself about truth or applicability.
+
+The profile is not the referent's state and is not the system definition. Its values can be revised with new evidence even when the referent does not change. Many classifications cannot be inferred from $E,R,B$ alone: genesis (Axis 1) can depend on historical evidence, consequence and criticality (Axis 12) on stakeholder expectations and scenarios, and observability (Axis 13) on a specific measurement model. Classification therefore combines the core description with appropriate supplemental ontology commitments, evidence, and analysis (Section 14).
+
+### 3.2 Three layers and their proper interpretation
+
+![All thirteen axes grouped into the three layers.](img/04-axis-map.svg)
+
+*Figure 4. Thirteen umbrella axes, grouped by the questions they answer. The groupings support navigation, not mutual exclusivity or mathematical independence.*
 
 **Layer A: Identity** tends to be relatively stable within the chosen system boundary, although functions and composition can evolve. **Layer B: Characteristics** captures organization and behavior, often dependent on operating conditions. **Layer C: Assessment** is explicitly dependent on analytical objective, environment, regulatory obligations, stakeholder values, and available knowledge.
 
@@ -485,6 +610,10 @@ These are **illustrative analogies**, not a claim that the process/operand pair 
 
 **Analytical implications.** Function classification provides a bridge to functional architecture, requirements allocation, conservation laws, operations research, system dynamics, economic analysis, and stakeholder value models. Multiple purposes may require explicit multiobjective trade studies.
 
+![Function, purpose, capability and performance are separate assertions about a reservoir.](img/05-function-purpose-capability.svg)
+
+*Figure 5. Functions describe contributions; purposes express valued ends; capability is conditional and performance is evidence about accomplishment.*
+
 An important ontological separation is between **function** (the contribution or transformation performed), **purpose** (an actor's reason for valuing or designing that contribution), **capability** (an ability under defined conditions), and **performance** (observed or predicted degree of accomplishment). A pump can perform liquid transport, a utility can aim to supply potable water, a community can value equitable access, and a specific installation may demonstrably deliver only a limited flow under low voltage. These are related claims, but none is a substitute for the others.
 
 Functions can be expressed at different levels: “provide mobility” decomposes into sense, plan, propel, steer, brake, communicate, and maintain safe separation. The decomposition should relate abstract functions to allocated elements and interfaces without asserting a one-to-one mapping. A subsystem can serve several functions, and one function can require many elements. In natural systems, *function* can describe causal contribution to a larger phenomenon without assuming intentional goals—for example, wetland vegetation retaining nutrients.
@@ -558,6 +687,10 @@ This axis is **particularly useful in practice** but **not universal to every na
   - **4.5.2 Enabling/support system:** training, maintenance, logistics, design, or test system supporting the SoI.
   - **4.5.3 External interacting system:** outside the boundary but exchanges resources, information, or control signals with the SoI.
   - **4.5.4 Not applicable/not yet assigned:** no pertinent engineered-system context is being asserted.
+
+![An integrated system with internal subsystems versus a system of systems with independently managed constituents.](img/06-scale-and-sos.svg)
+
+*Figure 6. Recursion and system-of-systems membership are not equivalent: SoS designation requires evidence of constituent independence and coordination.*
 
 **Critical SoS distinction.** A large integrated aircraft is not automatically a system of systems. A genuine SoS typically contains systems that possess meaningful **operational and managerial independence**; geographical distribution and emergence often occur but are not sufficient by themselves [R4].
 
@@ -701,6 +834,10 @@ This axis addresses structural relationships. It includes physical geometry, log
   - **6.4.3 Service-oriented/event-driven:** interactions mediated by published services or events.
   - **6.4.4 Heterogeneous interoperating:** different technologies, owners, or semantics requiring translation/alignment.
 
+![Contrasting star, hierarchy, mesh and modular network topologies.](img/07-network-topologies.svg)
+
+*Figure 7. Illustrative network topologies. Different structural layers may have different topologies; graph edges alone establish neither actual flows nor decision rights.*
+
 **Caveats.** “Centralized,” “distributed,” and “federated” may refer to computation, data, decision authority, ownership, or physical layout. Always specify the **domain of centralization**. A system can be physically distributed, logically centralized, and institutionally federated simultaneously.
 
 **Analytical implications.** Use architecture models and interface control documents for engineered systems; graph/network measures for connectivity; fault trees or dependency graphs for failure propagation; process maps or organizational network analysis for enterprises.
@@ -783,6 +920,10 @@ System boundaries are foundational in systems engineering. Engineers define a So
   - **7.4.2 Reconfigurable:** constituents join, leave, or change roles by policy or design.
   - **7.4.3 Emergent/negotiated:** boundaries shift through evolving norms or interactions.
 
+![Open, closed and isolated thermodynamic systems compared by matter and energy exchange.](img/08-boundary-exchanges.svg)
+
+*Figure 8. Thermodynamic meanings are specific to matter and energy. Other exchange operands and the boundary and horizon require separate specification.*
+
 **Terminology caution.** Thermodynamic *closed* conventionally means no matter crosses a system boundary, while energy may cross; *isolated* means neither matter nor energy is exchanged. In general systems discourse, “closed” is sometimes used more loosely. **Specify the conserved quantity and time window** before making the claim.
 
 For a conserved stock, a balance law is:
@@ -863,6 +1004,10 @@ This is not one exclusive four-way split: *time representation*, *linearity*, *u
 - **8.5 Memory and delay**
   - **8.5.1 Memoryless/Markov under chosen state:** future conditioned on current state, not full history.
   - **8.5.2 Delayed/history-dependent:** lags, accumulated experience, hysteresis, path dependence.
+
+![A discrete mode transition with a continuous state trajectory and mode-dependent evolution.](img/09-hybrid-dynamics.svg)
+
+*Figure 9. A stylized hybrid trajectory, not measured data: a continuous state may evolve while a discrete mode changes its governing dynamics.*
 
 **Canonical model families**
 
@@ -982,6 +1127,10 @@ where **m** is the number of directed edges and **n** the number of nodes. This 
 
 A high part count is not sufficient evidence of complex behavior. An engineered clock may be structurally intricate but comparatively predictable when component dynamics and tolerances are known. A small group of competing agents can be behaviorally complex if actions change one another's incentives, information, and beliefs. Complexity should be characterized along **structural** (heterogeneity, connectivity, modularity), **dynamical** (feedback, nonlinearity, instability, path dependence), **adaptive** (learning and selection), and **epistemic** (limits of data, inference, and forecast) dimensions.
 
+![Local pedestrian interactions producing a group-scale pattern, without requiring each individual to have the group pattern.](img/10-emergence.svg)
+
+*Figure 10. Schematic micro-to-macro explanation of an emergent pattern. The mechanism and evidence must be specified, and a macro-pattern alone is not proof of adaptation or chaos.*
+
 **Emergence** is especially easy to misuse. It means that a pattern or capability of a whole is meaningfully described at a higher level than the micro-interactions from which it arises; it does not automatically mean that lower-level mechanisms are unknowable. Traffic waves can emerge from locally interacting drivers, and an organization's norms can emerge from repeated decisions without central specification. The important question is whether a macro-level model captures a robust regularity that explains or predicts something not readily visible from the description of one isolated element.
 
 **Adaptation** needs a defined unit of learning: controller parameters, individual agent policies, population frequencies, organizational rules, or structure. A self-adjusting thermostat is parameter-adaptive under a narrow definition, but does not entail evolving institutions. Near a critical transition, small disturbances can cause large changes, but not every nonlinear threshold is a mathematically proven phase transition.
@@ -1055,6 +1204,10 @@ Four separate concepts often get conflated here: **control mechanism** (how beha
   - **10.4.3 Federated/negotiated:** separate owners coordinate under agreements.
   - **10.4.4 Collaborative/voluntary:** goals and practices arise through voluntary coordination.
   - **10.4.5 Polycentric/disputed:** multiple overlapping authorities with potential conflict.
+
+![Technical feedback loop contrasted with operator command and institutional governance.](img/11-control-and-governance.svg)
+
+*Figure 11. Regulation of a variable, operational command and authority over rules are distinct semantic relations. A controller need not be an institutional agent.*
 
 **Feedback formalism.** A control law may use observations to determine an action:
 
@@ -1139,6 +1292,10 @@ where $\mathcal{A}$ denotes actors, $\mathcal{D}$ decisions, $\mathcal{R}$ right
 **Analytical implications.** Systems engineering uses lifecycle plans, configuration management, technology readiness, obsolescence analysis, requirements traceability, and maintenance optimization. Systems science uses path dependence, evolutionary modeling, regime transitions, adaptive cycles, and longitudinal network analysis.
 
 A lifecycle description identifies the activities and decisions through which a system is conceived, realized, operated, modified, supported, and retired. An **evolutionary description** explains how its structure or behavior changes, including unplanned adaptation, replacement, selection, aging, and path dependence. The distinction matters because an infrastructure network may be continuously operational while individual devices are being designed, installed, maintained, and decommissioned at the same time.
+
+![A persistent system identifier linked to successive configuration baselines, with separate valid and record times.](img/12-identity-and-time.svg)
+
+*Figure 12. Changes in configuration and claim-entry date are not necessarily changes of referent identity. Intervals are illustrative.*
 
 Versioning and identity require explicit rules. If every server in a cloud service is replaced, is it the same service? Often yes under a continuity rule based on mission, institutional identity, contract, or public interface. If an organization is reorganized after a merger, different stakeholders may reasonably apply different continuity criteria. Engineers should therefore track **persistent identity**, **configuration baseline**, **membership**, **relationships**, and **valid time** separately. Historical provenance is essential for failure analysis and requirements traceability.
 
@@ -1231,6 +1388,10 @@ where **d** is a design or policy alternative. A Pareto-efficient solution canno
 Criticality concerns the **consequences of failure in a particular mission and context**. It is not interchangeable with reliability (how consistently a function is performed), availability (time or probability of readiness), safety (freedom from unacceptable harm), security (protection against relevant threats), resilience (absorbing, adapting, and recovering), or assurance (structured justification supported by evidence). High reliability does not automatically imply safety, as a reliably harmful behavior can be unacceptable. A safety argument must specify hazards, assumptions, mitigations, operating domain, and evidence.
 
 A system can be safety-, mission-, security-, and environment-critical simultaneously. Criticality should be tied to a *hazard–scenario–stakeholder–consequence* record instead of a single vague score. For uncertain futures, expected loss may be insufficient: rare catastrophic failures and unequal exposure warrant tail-risk, worst-case, or equity-sensitive analysis. A formal assurance case should separate claims, argument structure, and supporting evidence, with configuration and validity dates.
+
+![Requirements and intended-use claims linked to verification and validation evidence and an assurance assessment.](img/13-assurance.svg)
+
+*Figure 13. Verification addresses specified requirements; validation addresses fitness for intended use. Assurance assesses the justification for scoped claims from evidence and criteria.*
 
 **Verification** asks whether an implementation meets its specified requirements; **validation** asks whether the selected solution is appropriate for its intended use; **assurance** asks whether justified confidence has been established for specified claims. Passing tests is evidence but does not guarantee safety in every environment. Human, institutional, and environmental harms may also resist reduction to a single numeric utility.
 
@@ -1333,6 +1494,10 @@ where **D** is evidence. The resulting posterior depends on the model, assumptio
 
 **Analytical implications.** Sensor architecture, estimation, experiment design, causal inference, uncertainty quantification, Bayesian analysis, sensitivity testing, validation planning, and robust decision-making. When formal prediction is not justified, qualitative systems mapping and participatory scenario analysis are legitimate, clearly labeled alternatives.
 
+![State observability, parameter identifiability and model predictive validity answer different questions from the same measurements.](img/14-knowledge-and-models.svg)
+
+*Figure 14. Different knowledge limitations call for different tests and interventions; none alone establishes causal truth.*
+
 **Observability** asks whether internal states can be reconstructed from specified inputs and measurements within a model. **Identifiability** asks whether distinct model parameters or structures produce distinguishable evidence. **Predictive validity** asks whether a model produces sufficiently accurate results for its intended use, population, horizon, and conditions. **Uncertainty** describes incomplete knowledge, variability, or disagreement about outcomes or models. A system may be observable but poorly identifiable; well calibrated but invalid under a changed environment; or statistically predictable without a defensible causal mechanism.
 
 In engineering practice these distinctions lead to different interventions. If states are unobservable, instrument the system or revise the state model. If parameters are not identifiable, collect new kinds of data or design informative experiments. If forecasts fail after policy change, investigate distribution shift and feedback between prediction and behavior. If several credible model families yield conflicting outcomes, represent model-form uncertainty rather than tuning one model to apparent precision.
@@ -1400,6 +1565,10 @@ To classify an actual system, do **not** begin by choosing 13 labels in isolatio
 9. **Record provenance:** Document reasons, data sources, responsible analysts, confidence, review dates, and model versions.
 10. **Iterate:** Revise the profile as the system and inquiry evolve.
 
+![Classification workflow beginning with the inquiry and system boundary and returning from review to scope.](img/15-classification-workflow.svg)
+
+*Figure 15. Classification is iterative: define the inquiry and scope; profile the layers; select methods; challenge claims and document provenance.*
+
 ### 14.1 Classification is a function of system *and context*
 
 One can represent the resulting set of labels as:
@@ -1408,7 +1577,7 @@ $$
 \mathcal{C}(S,q,b,t,e)=\{c_1,c_2,\ldots,c_k\}
 $$
 
-where **S** is the referent system, **q** the inquiry, **b** the boundary/viewpoint, **t** the time or lifecycle condition, **e** the available evidence, and **C** a set of classification assertions. This notation emphasizes that classifications need not be permanent or independent of study context.
+where **S** is the referent system, **q** the inquiry, **b** the boundary/viewpoint, **t** the time or lifecycle condition, **e** the available evidence, and **C** a set of qualified classification assertions. Grouping these assertions by axis yields $\mathcal P(s,q)$ in Section 3.1; the apparent functional notation describes the produced profile, not an inevitable or uniquely determined truth. Competing assessments can be retained. Classifications need not be permanent or independent of study context.
 
 ### 14.2 Minimum classification record
 
@@ -1646,14 +1815,14 @@ SYSTEMS (real, postulated, or conceptual systems of interest)
 
 The 13 axes classify systems; an **ontology** additionally describes what kinds of things exist *in the model*, how those things relate, and which inferences are permitted. This difference is fundamental. Two systems may both be sociotechnical, distributed, dynamic, and mission-critical while having radically different constituent relationships, contractual responsibilities, control loops, hazards, and dependencies. The graph of relationships gives a classification its explanatory and engineering value.
 
-This section supplies an **expanded, proposed ontology profile** suitable for adaptation to systems-science studies, systems analysis, architecture repositories, and MBSE. It is **not** an official INCOSE/ISO/OMG ontology or an exact serialization of SysML v2. It intentionally distinguishes *ontological claims about a referent* from *analytical assumptions, classifications, requirements, and evidence-backed judgments*. Formal alignments with SysML v2, OWL, SKOS, PROV-O, and SHACL would require additional mappings, not simply changing file extensions [R17–R22].
+This section supplies an **proposed ontology profile** suitable for adaptation to systems-science studies, systems analysis, architecture repositories, and MBSE. It is **not** an official INCOSE/ISO/OMG ontology or an exact serialization of SysML v2. It intentionally distinguishes *ontological claims about a referent* from *analytical assumptions, classifications, requirements, and evidence-backed judgments*. Formal alignments with SysML v2, OWL, SKOS, PROV-O, and SHACL would require additional mappings, not simply changing file extensions [R17–R22].
 
 **Master relationship table.** The table begins with foundational system relations, followed by a broader set of typed relations. It is intentionally written in ordinary systems-engineering language: the first column gives a human-readable relation; Section 19.3 specifies the more precise candidate predicate names, operand types, and inference caveats. None of these labels is automatically a normative OWL/SysML property. The table is a reference catalog, not a claim that every edge belongs in every model.
 
 | Relationship | Meaning | Example | Common modeling mistake |
 |---|---|---|---|
 | **is-a** | Subtype or specialization | A lithium-ion battery is a type of electrochemical energy-storage system | Treating “part of” as “is-a” |
-| **part-of** | Compositional or membership relation | A flight-control computer is part of an aircraft avionics architecture | Assuming a part inherits all whole-system properties |
+| **part-of** | Scoped compositional relation; use a distinct membership predicate for group membership | A flight-control computer is part of an aircraft avionics architecture | Assuming a part inherits all whole-system properties |
 | **interacts-with** | Exchanges or constraints across an interface | Aircraft receives pilot commands | Omitting direction, medium, or conditions |
 | **performs** | Function/behavior realization | A pump performs fluid transport | Assuming a function is necessarily intentional |
 | **has-property** | Characteristic of an entity under a condition | Grid segment is weakly coupled in a specified model | Treating context-dependent descriptors as universal |
@@ -1741,7 +1910,7 @@ This section supplies an **expanded, proposed ontology profile** suitable for ad
 **Reading and formalization rules for the table:**
 
 1. **`is-a` describes a subtype, not membership of an individual in a class.** Read `LithiumIonBattery is-a Battery` as class specialization (`specializes` or `subclass_of`); read `BatteryUnit17 instance-of LithiumIonBattery` as class instantiation (`instance_of`). Taxonomic inference is valid only when the class membership conditions really establish inclusion. OWL distinguishes subclass axioms from class assertions [R17].
-2. **The original `part-of` wording was informal.** Its reference to “membership” should not be taken as an ontological equivalence: use `structural_part_of` for a defined whole–part relation, `member_of` for organizational/collection membership, `contained_in` for containment, and `constituent_system_of` when system-of-systems independence matters. These relations have different logical and temporal rules.
+2. **Parthood, membership, containment, and constituency are distinct relations.** Use `structural_part_of` for a defined whole–part relation, `member_of` for organizational/collection membership, `contained_in` for containment, and `constituent_system_of` when system-of-systems independence matters. These relations have different logical and temporal rules.
 3. **Interaction, connection, interface, and flow are distinct.** `connects_to` establishes connectivity, `has_interface` identifies an interaction surface or contract, `exchanges_with` records exchange, and directed flows need source, target, operand, and operating conditions. `interacts-with` is a useful human-readable umbrella but too broad to support strong inferences by itself.
 4. **Role, function, capability, performance, and purpose are distinct.** `has_role_in` is scoped to a context, `performs` concerns a function, `provides_capability` concerns a conditional ability, and measured performance needs observations and acceptance criteria. A normative purpose cannot be inferred solely from behavior.
 5. **Dependencies, constraints, influences, and causes require separate predicates.** `depends_on` identifies a directed reliance, `constrains` limits admissible states or designs, `affects` notes influence, and `causes` requires substantive causal justification. Neither an observed correlation nor dependency alone proves causation.
@@ -1769,6 +1938,9 @@ $$
 
 ### 19.1 What the ontology must represent: entities, kinds, roles, and assertions
 
+The core ontology should distinguish a referent identifier $s$, its scoped description $\mathcal S^0_{s,q}$, and the assertions about both. An admissible description identifies elements, typed organizing relationships or constraints, and a membership policy; the ontology records and qualifies those commitments rather than assuming every asserted description is correct. A `SystemView` record may link the referent, context, boundary policy, element references, organizing relation/constraint references, and evidence. Classification assertions link that same referent and context to the profile in Section 3.1.
+
+
 A workable ontology needs at least the following **meta-level categories**. These should remain distinguishable even when a tool provides one convenient object for several purposes.
 
 | Concept | Ontological meaning | Example | Why it must be distinct |
@@ -1790,7 +1962,7 @@ A workable ontology needs at least the following **meta-level categories**. Thes
 | **Agent / stakeholder / authority** | An actor that acts, bears interests, or holds decision rights | Utility, patient group, regulator | Being affected, operating, owning, and governing differ |
 | **Time interval / lifecycle baseline** | Temporal scope and configuration identity | Architecture baseline valid in Q4 | Prevents mixing successive architectures as one snapshot |
 
-A useful top-level typing hierarchy separates **enduring referents** (systems, people, equipment), **occurrents** (events, processes, activities), **information artifacts** (plans, models, requirements, evidence), and **contexts** (viewpoints, scenarios, boundaries). This is a pragmatic separation, not a claim that all philosophical ontologies adopt exactly these labels. In particular, a software service can be represented both as a deployed operational system and as a specification or implementation artifact: the relationship between these representations must be made explicit.
+A useful top-level typing inventory distinguishes **enduring referents** (people, equipment, institutions), **occurrents** (events, processes, activities), **abstract structures** (formal systems, mathematical objects), **information artifacts** (plans, models, requirements, evidence), and **contexts** (viewpoints, scenarios, boundaries). These categories need not be globally disjoint. Under Section 1.1, `System` is a broad kind of organized whole whose instances may occupy more than one such category; it is not restricted to enduring physical objects. This is a pragmatic separation, not a claim that all philosophical ontologies adopt exactly these labels. In particular, a software service can be represented both as a deployed operational system and as a specification or implementation artifact: the relationship between these representations must be made explicit.
 
 An ontology graph can be expressed as:
 
@@ -1809,6 +1981,10 @@ $$
 where **$s_i$** and **$o_i$** are its subject and object, **$p_i$** the typed predicate, **$c_i$** the context/viewpoint, **$[t_i^-,t_i^+)$** its valid-time interval, **$m_i$** the epistemic modality (observed, specified, inferred, hypothesized, required), **$e_i$** the evidence/provenance references, and **$\sigma_i$** the assertion's review status (asserted, provisional, contested, rejected, superseded). Context and time qualifiers may be absent only when the predicate's meaning truly supports an unqualified claim.
 
 This *reified assertion* design makes contradictory stakeholder accounts representable without silently choosing one as truth. It also supports evidence updates, temporal reasoning, and configuration changes.
+
+![A classified-as claim links a particular entity to a taxon and carries contextual qualifiers and evidence.](img/16-ontology-assertion.svg)
+
+*Figure 16. A qualified assertion is a first-class object, not an unqualified type edge; it can remain provisional or contested.*
 
 ### 19.2 Key ontological distinctions and category errors
 
@@ -1848,7 +2024,7 @@ Many ontology failures are not failures to list enough classes; they are failure
 
 **Important nuance on “is-a.”** Some modeling platforms use `is-a` informally for both *subclass of* (class-to-class) and *instance of* (individual-to-class). A rigorous profile should use separate predicates: `specializes` or `subclass_of` for the former, and `instance_of` for the latter. A controlled-vocabulary `broader` relation is a navigational concept relation and is **not automatically equivalent** to formal subclassing: SKOS explicitly provides its own semantics for concept hierarchies and mappings [R18].
 
-**Important nuance on system-of-interest roles.** *System*, *subsystem*, *constituent system*, and *environmental system* may be viewpoint-dependent roles. A power grid is external to a hospital's medication process in one study, but can be the system of interest in another. Preserve a stable identity for the grid while qualifying each role by context.
+**Important nuance on system-of-interest roles.** Use `System` for the broad kind of identifiable organized whole, `system_of_interest` for a contextual role, and `structural_part_of`, `functional_subsystem_of` and `constituent_system_of` for scoped relationships with distinct criteria. Inside/outside status is determined by the declared boundary rather than by these type names. A power grid can be external to a hospital's medication process in one study and be the SoI in another. Preserve its stable identity while qualifying each role by context.
 
 ### 19.3 A richer relation vocabulary, grouped by semantic family
 
@@ -2073,7 +2249,7 @@ A repository should generally adopt an **open-world posture** for real-world kno
 
 ### 19.8 How classification assertions connect to the 13 axes
 
-Store each axis assignment as a **typed classification assertion**, rather than as a single undifferentiated string on a system node. A system can have multiple compatible taxa within an axis and multiple, possibly conflicting, assignments across viewpoints. A classification record should link (a) system identity, (b) axis identifier, (c) controlled taxon code, (d) viewpoint/context, (e) applicability/status, and (f) evidence.
+Store each axis assignment as a **typed classification assertion**, rather than as a single undifferentiated string on a system node. A system can have multiple compatible taxa within an axis and multiple, possibly conflicting, assignments across viewpoints. A classification record should link (a) system identity and scoped view, (b) axis and subdimension identifiers, (c) controlled taxon code when assigned, (d) viewpoint/context and any representation concerned, (e) polarity, modality, applicability and review status, (f) valid time and configuration, and (g) evidence and provenance.
 
 A useful logical relation is:
 
@@ -2101,30 +2277,34 @@ where **$s$** is a system, **$a\in\{1,\ldots,13\}$** an axis, **$k$** a taxon, *
 
 ### 19.9 YAML implementation contract: structure and field semantics
 
-The accompanying YAML example is an **executable data-format illustration in the limited sense that it is syntactically parseable YAML**, not a normative schema or ontology reasoner. It has deliberately explicit identifiers, typed entity records, a predicate registry, contextual relation assertions, classification claims for all thirteen axes, assumptions, interface flow details, requirements, hazards, a simulation model, evidence, and validation rules. The full specification is maintained in the separately linked [`example.yaml`](./example.yaml) file for use in tooling.
+The accompanying YAML example is a **syntactically parseable data-format illustration**, not a normative schema or ontology reasoner. It has deliberately explicit identifiers, typed entity records, a predicate registry, contextual relation assertions, classification claims for all thirteen axes, assumptions, interface flow details, requirements, hazards, a proposed simulation-model description, evidence, and validation rules. The example profile is maintained in the separately linked [`example.yaml`](./example.yaml) file for use in tooling.
 
 | Top-level key | Role in a usable repository | Common requirement |
 |---|---|---|
 | `specification` | Profile identity, version, namespace, external vocabulary alignments | No implied conformance to external standards |
-| `relation_label_mapping` | Backward-compatible human labels (including `is-a`) with canonical predicate resolution | Distinguish canonical names from ambiguous or context-dependent aliases |
+| `relation_label_mapping` | Human-readable labels (including `is-a`) mapped to canonical predicates | Distinguish canonical names from ambiguous or context-dependent aliases |
 | `vocabulary` | Controlled status, modality, axis names, taxon codes | Stable identifiers and versioning |
 | `entity_type_definitions` | Local type inventory and inheritance hints | Distinguish kind, role, process, model, evidence |
 | `predicate_definitions` | Typed relationship registry | Definition, domain/range, permitted inference, inverse if valid |
 | `contexts` | SoI, inquiry, boundaries, stakeholders, horizon | At least one context for nontrivial system claims |
 | `entities` | Individual systems and related referents | Stable ID and declared type |
+| `system_views` | Scoped core representations linked to a referent | Boundary policy, element references, organizing relation/constraint references, identity criterion and context |
 | `assumptions` | Hypotheses and operating assumptions | Status, owner, invalidation consequence |
 | `classification_assertions` | Evidence-backed axis/taxon assignments | System, axis, code, context, status |
 | `relation_assertions` | First-class qualified graph relationships | Subject, predicate, object, context, status |
 | `interface_flows` | Directed exchange specifications | Typed source/target, operand, interface, failure behavior |
 | `scenario_definitions` | Operational/environmental disturbances and bounds | Stressors, duration, measures, assumptions |
 | `observations` | Measurements and data access | Measurement method, units, relevant timestamps |
+| `requirements` | Normative conditions and acceptance criteria | Separate from verified compliance |
+| `hazards` | Hazard scenarios and assessment status | Consequences, scope, mitigations and uncertainty |
+| `evidence` | Source and evidence records | Stable identity, relevance, and stated limitations |
 | `analytical_models` | Model-to-referent and validity relationships | Intended use, limits, evidence, representation |
 | `analysis_questions` | Problems connecting classification to methods | Scope, methods, decision supported |
 | `provenance` | Claim origin, activity, agent, source, review state | Traceability and re-evaluation |
 | `validation_rules` | Local data quality and ontological checks | Error/warning severity and stated semantics |
 | `example_status` | Explicit limitations of illustrative content | Avoid mistaking examples for field-verified assessments |
 
-**Full YAML example:** [Open `example.yaml`](./example.yaml). The YAML is maintained in a separate companion file to keep this reference readable. Save `example.yaml` in the same directory as this Markdown document to follow the relative link. The scenario is hypothetical: its actors, evidence, and criticality labels are **illustrative**; no real regional emergency network has been audited or certified here.
+**Full YAML example:** [Open `example.yaml`](./example.yaml). The companion presents a fictional regional dispatch scenario. It includes a minimal scoped system view and qualified classification claims aligned with Sections 1.1, 2.4, 3.1, and 19.7–19.8. Keep it in the same directory as this Markdown document. No real regional emergency network has been audited or certified here.
 
 
 
@@ -2139,6 +2319,10 @@ A successful YAML parser establishes **only syntax**, not scientific or engineer
 5. **Scientific/engineering claim discipline:** No unproven causal links, assurance claims without criteria, “closed” systems without the named operand, or SoS independence without justification. This layer usually requires human review and domain methods, not merely a schema engine.
 6. **Source and provenance checks:** Evidence is attributable, dated, relevant to the asserted use, and versioned. Supporting records do not themselves prove a proposition; they provide a documented basis for review.
 7. **Reasoning and application tests:** Run competency queries, compare results with expert judgments, and test classification agreement over a set of heterogeneous systems.
+
+![The validation strategy distinguishes syntactic, referential, semantic, temporal, evidential, and application checks.](img/17-validation-layers.svg)
+
+*Figure 17. Each validation layer tests a different failure mode. Parsing or shape conformance alone does not establish empirical validity or assurance.*
 
 **Validation is not logical entailment.** OWL 2 can define vocabulary semantics and infer consequences under its logic [R17]; SHACL can check shapes and graph constraints [R20]. Neither, by itself, proves a safety case or confirms that a model accurately represents reality. The YAML `validation_rules` are human-readable intended checks, **not SHACL code**; implementing them requires a validator or conversion to a formal schema and shape language.
 
@@ -2257,7 +2441,7 @@ This document integrates several overlapping intellectual traditions:
 - **INCOSE, ISO/IEC/IEEE, and NASA practice** inform the engineering emphasis on lifecycle, requirements, architecture, integration, verification/validation, risk, and assurance [R8–R10, R15].
 - **Modeling and analysis disciplines** inform the treatment of mathematical dynamics, systems analysis, simulation, model purpose, uncertainty, and method selection [R11, R12, R16].
 
-**Original decisions in this synthesis:** the grouping into three layers and 13 umbrellas; many of the Level 2–3 divisions; the relationship between classification, evidence, and method selection; and the proposed machine-readable profile and quality checks. These should be treated as hypotheses for further development, not received doctrine.
+**Distinctive contributions of this framework:** the proposed minimal definition and scoped formal criterion, twelve construction principles, the grouping into three layers and 13 umbrellas; many of the Level 2–3 divisions; the relationship between classification, evidence, and method selection; and the proposed machine-readable profile and quality checks. These should be treated as hypotheses for further development, not received doctrine.
 
 ## 23. Source bibliography and further reading
 
@@ -2299,7 +2483,7 @@ Sources are presented as ordinary Markdown links. Official pages and primary wor
 - **[R14]** Checkland, P. (1981), *Systems Thinking, Systems Practice*. See also the SEBoK's [Systems Analysis Approach](https://sebokwiki.org/wiki/Systems_Analysis_Approach) for discussion of soft systems and problem situations. The Checkland tradition emphasizes human activity, models of purposeful activity, and multiple stakeholder worldviews.
 
 
-**Additional references for the expanded mathematical and analytical treatment**
+**Mathematical and analytical references**
 
 - **[R24]** NIST, [*SP 800-30 Rev. 1: Guide for Conducting Risk Assessments*](https://csrc.nist.gov/pubs/sp/800/30/r1/final). Domain-specific risk-assessment framework; its risk guidance does not define the proposed 13-axis taxonomy.
 - **[R25]** NetworkX, [*Algebraic Connectivity*](https://networkx.org/documentation/stable/reference/generated/networkx.linalg.algebraicconnectivity.algebraic_connectivity.html). Second-smallest Laplacian eigenvalue for connectedness of undirected graphs under applicable assumptions.
@@ -2310,6 +2494,9 @@ Sources are presented as ordinary Markdown links. Official pages and primary wor
 
 | Term | Meaning in this document |
 |---|---|
+| **System** | Identifiable organized whole constituted by elements and relationships or constraints, under a scoped representation (Section 1.1) |
+| **System of interest** | A system selected for a stated inquiry; a contextual role rather than a subtype |
+| **System view** | Scoped representation of a referent with a boundary, elements, organization, and context; not the referent itself |
 | **Axis/facet** | A family of descriptive questions and associated classification values; not necessarily one independent scalar dimension |
 | **Type** | A class defined by membership criteria; should not be assumed exclusive of other types |
 | **Attribute/property** | Characteristic assigned to a particular system, context, and sometimes time |
@@ -2332,7 +2519,7 @@ Sources are presented as ordinary Markdown links. Official pages and primary wor
 
 ## 25. Closing synthesis
 
-The **best unifying principle is not “everything belongs in one branch,” but “every system can be described by a disciplined set of facets and relationships appropriate to a stated inquiry.”**
+The **best unifying principle is not “everything belongs in one branch,” but “an identifiable organized whole can be described through a declared boundary, contextual relationships, and disciplined facets appropriate to an inquiry.”** The minimal system definition supports the ontology, the twelve construction principles constrain assertions, and the thirteen axes supply the multidimensional profile; none replaces evidence or purpose-specific modeling.
 
 The proposed operational chain is:
 

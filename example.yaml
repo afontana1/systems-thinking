@@ -1,697 +1,840 @@
-# Companion implementation example for Section 19.
-# Custom illustrative profile format; NOT a normative SysML, OWL, SHACL or ISO schema.
+# Fictional worked profile for A Unified Taxonomy of Systems.
+# Human-readable illustration only; no real network data and no executed simulation.
 specification:
-  name: unified-systems-ontology-profile
-  version: '0.3.0'
-  status: proposed_non_normative
-  language: en
-  generated_for: section_19_reference_example
-  data_model: typed_contextual_property_graph
-  identifier_policy: unique_opaque_ids_with_local_prefixes
-  temporal_policy: ISO_8601_UTC_uses_half_open_validity_intervals
-  epistemic_policy: open_world_with_explicit_negative_claims
-  cardinality_policy: multi_label_classification
-  semantics_note: >-
-    Catalog flags are defaults only. Stronger inferences require documented
-    scope, proof obligations, domain-specific rules, and contextual agreement.
-  namespaces:
-    sys: 'https://example.org/systems/'
-    org: 'https://example.org/organizations/'
-    fn: 'https://example.org/functions/'
-    req: 'https://example.org/requirements/'
-    haz: 'https://example.org/hazards/'
-    model: 'https://example.org/models/'
-    evidence: 'https://example.org/evidence/'
-    ctx: 'https://example.org/contexts/'
-    rel: 'https://example.org/relations/'
-    vocab: 'https://example.org/vocabulary/'
-  external_alignments:
-    - label: PROV-O
-      uri: 'https://www.w3.org/TR/prov-o/'
-      use: provenance_patterns
-    - label: OWL-Time
-      uri: 'https://www.w3.org/TR/owl-time/'
-      use: temporal_intervals
-    - label: SKOS
-      uri: 'https://www.w3.org/TR/skos-reference/'
-      use: controlled_concept_schemes
-    - label: SHACL
-      uri: 'https://www.w3.org/TR/shacl/'
-      use: optional_graph_validation
-    - label: SysML_v2
-      uri: 'https://www.omg.org/spec/SysML/2.0'
-      use: candidate_engineering_model_mapping
-
-# Human-facing labels retained from the original Section 19 table.
-# These are presentation aliases, NOT additional equivalence axioms.
-# A label with multiple candidates cannot be resolved without the claim's meaning.
+  id: systems-taxonomy-demonstrator
+  version: 1.0-example
+  namespace: example:regional-dispatch
+  purpose: Illustrate core system view and qualified assertions; not normative YAML schema, OWL ontology,
+    or operational analysis.
+  knowledge_world_assumption: Open world for world-level claims; local referential integrity and field
+    checks only.
+  external_alignment_candidates:
+  - OWL 2
+  - SKOS
+  - PROV-O
+  - SHACL
+  - OWL-Time
+  - SysML v2 / KerML
 relation_label_mapping:
-  - {label: 'is-a', canonical_predicate: specializes, operand_rule: class_to_class, note: 'Do not use for instance_of'}
-  - {label: 'instance-of', canonical_predicate: instance_of, operand_rule: individual_to_class}
-  - {label: 'part-of', canonical_predicate: structural_part_of, operand_rule: part_to_whole, note: 'Use member_of or constituent_system_of when appropriate'}
-  - {label: 'interacts-with', candidate_predicates: [connects_to, exchanges_with, interfaces_with], note: 'Select based on mechanism and observed transfer'}
-  - {label: 'performs', canonical_predicate: performs}
-  - {label: 'has-property', canonical_predicate: has_property, note: 'Use qualified value records for quantitative properties'}
-  - {label: 'controlled-by', canonical_predicate: controlled_by}
-  - {label: 'governed-by', canonical_predicate: governed_by}
-  - {label: 'constrains', canonical_predicate: constrains}
-  - {label: 'provides-capability-to', canonical_predicate: provides_capability_to, note: 'Qualify the capability and beneficiary context'}
-  - {label: 'models', canonical_predicate: models}
-  - {label: 'represented-by', canonical_predicate: modeled_by}
-  - {label: 'depends-on', canonical_predicate: depends_on}
-  - {label: 'evolves-into', canonical_predicate: evolves_into, note: 'Requires explicit identity and time criteria'}
-
+  is-a: specializes
+  instance-of: instance_of
+  classified-as: classified_as
+  part-of: structural_part_of
+  constituent-system-of: constituent_system_of
+  interfaces-with: interfaces_with
+  modeled-by: modeled_by
 vocabulary:
-  status_values: [asserted, provisional, contested, rejected, superseded]
-  applicability_values: [applicable, not_applicable, undetermined]
-  polarity_values: [positive, negative]
-  evidence_strengths: [low, medium, high]
-  modality_values: [observed, inferred, specified, required, hypothesized]
-  lifecycle_stages: [concept, design, realization, operation, sustainment, retirement]
-  flow_kinds: [matter, energy, information, value, personnel, authority]
-  relation_families:
-    - taxonomic
-    - mereological
-    - structural
-    - functional
-    - interaction
-    - organizational
-    - dependency_causal
-    - representational
-    - lifecycle
-    - assurance
-    - provenance
-  axes:
-    '1': origin_genesis
-    '2': composition_substrate
-    '3': function_purpose_capability
-    '4': engineering_context
-    '5': scale_aggregation
-    '6': architecture_topology
-    '7': boundary_openness_coupling
-    '8': dynamics_mathematical_behavior
-    '9': complexity_emergence_adaptation
-    '10': control_agency_autonomy_governance
-    '11': evolution_lifecycle
-    '12': criticality_value_assurance
-    '13': observability_modelability_uncertainty
-  taxon_registry:
-    - {axis: '1', code: '1.2.2', label: designed_institutional_arrangement}
-    - {axis: '1', code: '1.3.3', label: socially_constructed_emergent}
-    - {axis: '2', code: '2.5.2', label: sociotechnical}
-    - {axis: '3', code: '3.1.6', label: coordinate_integrate}
-    - {axis: '4', code: '4.4.2', label: acknowledged_system_of_systems}
-    - {axis: '5', code: '5.2.2', label: regional}
-    - {axis: '6', code: '6.3.4', label: federated}
-    - {axis: '7', code: '7.3.3', label: feedback_coupled}
-    - {axis: '8', code: '8.1.4', label: discrete_event}
-    - {axis: '9', code: '9.2.3', label: complex_emergent}
-    - {axis: '10', code: '10.4.3', label: federated_negotiated}
-    - {axis: '11', code: '11.2.2', label: incremental_adaptive}
-    - {axis: '12', code: '12.1.3', label: mission_critical}
-    - {axis: '13', code: '13.1.3', label: partially_observable_latent}
-
+  axis_names:
+    1: Origin and genesis
+    2: Composition and substrate
+    3: Function and capability
+    4: Engineering context
+    5: Scale and aggregation
+    6: Architecture and organization
+    7: Boundary and coupling
+    8: Dynamics and behavior
+    9: Complexity and emergence
+    10: Control and governance
+    11: Evolution and lifecycle
+    12: Criticality and assurance
+    13: Observability and uncertainty
+  taxon_codes:
+    1.2.2:
+      axis: 1
+      label: Designed institutional arrangement
+    2.5.2:
+      axis: 2
+      label: Sociotechnical
+    3.1.6:
+      axis: 3
+      label: Coordinate/integrate
+    4.4.3:
+      axis: 4
+      label: Collaborative SoS
+    5.2.2:
+      axis: 5
+      label: Facility/community/regional
+    6.3.4:
+      axis: 6
+      label: Federated
+    7.1.2:
+      axis: 7
+      label: Functional/logical
+    8.1.4:
+      axis: 8
+      label: Discrete-event
+    9.4.2:
+      axis: 9
+      label: Synergistic
+    10.4.3:
+      axis: 10
+      label: Federated/negotiated
+    11.1.4:
+      axis: 11
+      label: Operation/support
+    12.1.3:
+      axis: 12
+      label: Mission-/service-critical
+    13.4.2:
+      axis: 13
+      label: Epistemic/knowledge-limited
+  scope: Selected taxon values only; the Markdown contains the full vocabulary.
+  polarity:
+  - positive
+  - negative
+  modality:
+  - observed
+  - specified
+  - inferred
+  - hypothesized
+  - required
+  review_status:
+  - asserted
+  - provisional
+  - contested
+  - rejected
+  - superseded
+  applicability:
+  - applicable
+  - not_applicable
+  - undetermined
+  unknown_policy: A missing assertion or observation remains unknown; explicit negation and inapplicability
+    require records.
 entity_type_definitions:
-  - {id: System, description: whole_studied_in_context}
-  - {id: ConstituentSystem, parent: System, description: potentially_independent_SoS_member}
-  - {id: Component, description: structural_part_at_a_declared_resolution}
-  - {id: Organization, description: institutional_actor_or_coordinating_body}
-  - {id: Stakeholder, description: actor_with_stake_in_system_outcome}
-  - {id: Function, description: behavior_or_transformation_kind}
-  - {id: Capability, description: ability_under_conditions}
-  - {id: Interface, description: specified_interaction_boundary}
-  - {id: Requirement, description: normative_condition_with_acceptance_criteria}
-  - {id: Hazard, description: potential_source_of_harm}
-  - {id: Model, description: purposeful_representation_not_the_referent}
-  - {id: Evidence, description: support_for_or_against_a_claim}
-  - {id: Scenario, description: possible_operational_or_environmental_conditions}
-  - {id: Observation, description: measured_or_recorded_information}
-  - {id: Context, description: specified_system_boundary_viewpoint_and_question}
-  - {id: Viewpoint, description: conventions_and_concerns_of_a_view}
-  - {id: InformationArtifact, description: document_record_or_data_product}
-  - {id: Agent, description: accountable_actor_human_or_organization}
-  - {id: Activity, description: temporally_extended_process_event_or_action}
-  - {id: PropertyValue, description: qualified_property_value_or_state_record}
-
+  System: Identifiable organized whole; not restricted to enduring physical objects.
+  Organization: Institutional actor; can be a system under an admissible system view.
+  Agreement: Information artifact specifying voluntary coordination and responsibilities.
+  Interface: Defined interaction point or contract.
+  SystemView: Contextual description of a referent (E, R, B), not the referent itself.
+  Model: Purpose-specific representation; may itself be a system if separately justified.
+  ConfigurationBaseline: Named valid-time configuration in the fictional scenario.
 predicate_definitions:
-  # local names, subject/object types and reasoning properties are local design choices
-  - id: instance_of
-    family: taxonomic
-    domain: [System, Component, Organization, Model, Evidence, Agent, Activity]
-    range: [Class]
-    inference: type_assertion_only
-  - id: specializes
-    family: taxonomic
-    domain: [Class]
-    range: [Class]
-    inference: conditional_subclass_transitivity
-  - id: structural_part_of
-    family: mereological
-    domain: [System, Component]
-    range: [System]
-    inference: scoped_acyclic_transitivity_only
-    inverse: has_structural_part
-  - id: constituent_system_of
-    family: mereological
-    domain: [ConstituentSystem]
-    range: [System]
-    inference: no_automatic_loss_of_independence
-  - id: member_of
-    family: mereological
-    domain: [Agent, Organization]
-    range: [Organization]
-    inference: not_structural_part_of
-  - id: participates_in
-    family: functional
-    domain: [System, Agent, Organization]
-    range: [Activity]
-    inference: not_part_of
-  - id: contained_in
-    family: structural
-    domain: [System, Component]
-    range: [System]
-    inference: spatial_or_logical_containment_not_mereology
-  - id: located_in
-    family: structural
-    domain: [System, Agent, Organization]
-    range: [System]
-    inference: no_ownership_or_membership
-  - id: connects_to
-    family: interaction
-    domain: [System, Component, Interface]
-    range: [System, Component, Interface]
-    inference: not_necessarily_directed_transfer
-  - id: exchanges_with
-    family: interaction
-    domain: [System]
-    range: [System]
-    inference: directional_flow_captured_by_flow_records
-  - id: performs
-    family: functional
-    domain: [System, Component, Agent]
-    range: [Function]
-    inference: observed_or_specified_function_only
-  - id: provides_capability
-    family: functional
-    domain: [System]
-    range: [Capability]
-    inference: capability_claim_requires_conditions
-  - id: allocated_to
-    family: functional
-    domain: [Function, Requirement]
-    range: [System, Component]
-    inference: allocation_not_realization
-  - id: controlled_by
-    family: organizational
-    domain: [System, Component]
-    range: [System, Agent, Organization]
-    inference: operational_regulation_not_legal_authority
-  - id: governed_by
-    family: organizational
-    domain: [System, Organization]
-    range: [Organization, Agent]
-    inference: rules_and_accountability_not_feedback
-  - id: owned_by
-    family: organizational
-    domain: [System, Component, Organization]
-    range: [Organization, Agent]
-    inference: ownership_not_control
-  - id: responsible_for
-    family: organizational
-    domain: [Organization, Agent]
-    range: [System, Function, Requirement]
-    inference: responsibility_not_necessarily_authority
-  - id: depends_on
-    family: dependency_causal
-    domain: [System, Function, Capability]
-    range: [System, Function, Capability]
-    inference: directed_dependency_not_proven_causation
-  - id: constrains
-    family: dependency_causal
-    domain: [Requirement, System, Organization]
-    range: [System, Function, Activity]
-    inference: constraint_may_be_nonnumeric
-  - id: causes
-    family: dependency_causal
-    domain: [Activity, Hazard, System]
-    range: [Activity, Hazard, System]
-    inference: requires_causal_evidence_and_mechanism
-  - id: mitigates
-    family: assurance
-    domain: [Requirement, System, Function]
-    range: [Hazard]
-    inference: mitigation_not_zero_risk
-  - id: modeled_by
-    family: representational
-    domain: [System]
-    range: [Model]
-    inverse: models
-    inference: no_property_inheritance_from_referent
-  - id: derived_from
-    family: provenance
-    domain: [Model, Evidence, InformationArtifact]
-    range: [Model, Evidence, InformationArtifact]
-    inference: provenance_not_ontic_part_whole
-  - id: satisfies
-    family: assurance
-    domain: [System, Component]
-    range: [Requirement]
-    inference: only_when_supported_by_acceptance_evidence
-  - id: verifies
-    family: assurance
-    domain: [Evidence, Activity]
-    range: [Requirement]
-    inference: verification_is_conformance_assessment
-  - id: validates
-    family: assurance
-    domain: [Evidence, Activity]
-    range: [Model, System]
-    inference: validity_for_intended_use_only
-  - id: has_hazard
-    family: assurance
-    domain: [System]
-    range: [Hazard]
-    inference: hazard_presence_not_risk_quantification
-  - id: supersedes
-    family: lifecycle
-    domain: [System, Model, Requirement]
-    range: [System, Model, Requirement]
-    inference: replacement_relation_not_identity
-  - id: produced_by
-    family: provenance
-    domain: [Evidence, Model, InformationArtifact]
-    range: [Activity]
-    inference: alignable_with_prov_wasGeneratedBy
-  - id: attributed_to
-    family: provenance
-    domain: [Evidence, Model, InformationArtifact]
-    range: [Agent, Organization]
-    inference: alignable_with_prov_wasAttributedTo
-
-  - id: has_property
-    family: representational
-    domain: [System, Component, Organization, Agent]
-    range: [PropertyValue]
-    inference: property_claim_must_specify_unit_state_and_context_when_applicable
-  - id: provides_capability_to
-    family: functional
-    domain: [System, Organization]
-    range: [System, Organization, Agent]
-    inference: requires_identified_capability_and_conditions
-  - id: evolves_into
-    family: lifecycle
-    domain: [System]
-    range: [System]
-    inference: successive_versions_require_identity_criterion_and_valid_times
-  - id: models
-    family: representational
-    domain: [Model]
-    range: [System]
-    inverse: modeled_by
-    inference: representation_does_not_inherit_referent_properties
-  - id: has_structural_part
-    family: mereological
-    domain: [System]
-    range: [System, Component]
-    inverse: structural_part_of
-    inference: inverse_of_scoped_structural_part_of
-  - id: has_role_in
-    family: organizational
-    domain: [System, Agent, Organization, Component]
-    range: [Context]
-    inference: requires_named_role_and_valid_time
-  - id: interfaces_with
-    family: interaction
-    domain: [System, Component]
-    range: [System, Component]
-    inference: interface_specification_or_evidence_required
-
+- id: specializes
+  domain: Class
+  range: Class
+  definition: Subtype with defining inclusion.
+  direction: subject_to_object
+  context_required: true
+  permitted_inferences: Class inclusion when genuinely defined; no universal inheritance of typical properties.
+- id: instance_of
+  domain: Individual
+  range: Class
+  definition: Defines typing of an identified individual.
+  direction: subject_to_object
+  context_required: true
+  permitted_inferences: No automatic transitive inference.
+- id: classified_as
+  domain: System
+  range: Taxon
+  definition: Context-, time-, evidence- and status-qualified facet assignment.
+  direction: subject_to_object
+  context_required: true
+  permitted_inferences: Do not infer subclasshood or timeless intrinsic properties.
+- id: structural_part_of
+  domain: Entity
+  range: Entity
+  definition: Strict scoped structural composition.
+  direction: subject_to_object
+  context_required: true
+  permitted_inferences: Irreflexive; transitive only for compatible scope and time.
+- id: constituent_system_of
+  domain: System
+  range: System
+  definition: Operationally and managerially independent system contributing to SoS.
+  direction: subject_to_object
+  context_required: true
+  permitted_inferences: Requires independence evidence; not ordinary structural parthood.
+- id: interfaces_with
+  domain: System
+  range: System
+  definition: Interaction through a declared interface.
+  direction: subject_to_object
+  context_required: true
+  permitted_inferences: Connection alone does not establish actual transfer.
+- id: governed_by
+  domain: System
+  range: Agreement
+  definition: Fictional arrangement subject to the named coordination agreement.
+  direction: subject_to_object
+  context_required: true
+  permitted_inferences: Governance does not imply ownership or technical control.
+- id: modeled_by
+  domain: System
+  range: Model
+  definition: A selective model represents the scoped system.
+  direction: subject_to_object
+  context_required: true
+  permitted_inferences: No automatic transfer of model properties to referent.
 contexts:
-  - id: ctx:2026-response
-    type: Context
-    label: regional_disruption_response
-    system_of_interest: sys:network
-    question: >-
-      Can the network coordinate high-priority response for the first 72 hours
-      after a major regional disruption?
-    viewpoint: operational_sociotechnical
-    included_entities: [sys:dispatch, sys:ambulance, sys:hospital-interface]
-    excluded_activities: [inpatient_clinical_treatment, long_term_reconstruction]
-    environment_entities: [sys:grid, org:regional-regulator]
-    boundary_kind: functional_and_organizational
-    flows_crossing_boundary: [information, personnel, energy]
-    horizon:
-      start: '2026-11-25T00:00:00Z'
-      end: '2026-11-28T00:00:00Z'
-      convention: half_open_start_inclusive_end_exclusive
-    stakeholder_interests: [response_time, continuity, safety, interoperability]
-    reference_scenario: scen:grid-disruption
-    analyst: org:systems-team
-    assumptions: [assump:nominal-radio]
-  - id: ctx:model-assessment
-    type: Context
-    label: simulation_validation_scope
-    system_of_interest: sys:network
-    question: Is_the_simulation_adequate_for_high_level_stress_testing?
-    viewpoint: model_assurance
-    horizon:
-      start: '2026-11-25T00:00:00Z'
-      end: '2027-01-01T00:00:00Z'
-      convention: half_open_start_inclusive_end_exclusive
-
+- id: context-001
+  inquiry: How might a two-agency voluntary dispatch service coordinate requests in normal operation?
+  soi_id: system-001
+  soi_role: system_of_interest
+  viewpoint:
+  - functional
+  - organizational
+  - dispatch-event simulation
+  resolution: Agency dispatch services represented as constituent elements; internal implementations out
+    of scope.
+  operating_regime: Nominal voluntary coordination; no emergency mandate or communications outage.
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  stakeholder_ids:
+  - agency-a
+  - agency-b
+  baseline_id: baseline-001
+  external_entities:
+  - external-power
+  - external-hospital
 entities:
-  - id: sys:network
-    entity_type: System
-    name: Regional emergency response coordination network
-    identity_criterion: continuity_of_regional_coordination_mandate
-    genesis: designed_and_coevolved
-    life_stage: operation
-    baseline: architecture_2026_11
-  - {id: sys:dispatch, entity_type: ConstituentSystem, name: Dispatch coordination service}
-  - {id: sys:ambulance, entity_type: ConstituentSystem, name: Ambulance provider network}
-  - {id: sys:hospital-interface, entity_type: ConstituentSystem, name: Hospital handoff network}
-  - {id: sys:grid, entity_type: System, name: Regional electrical supply}
-  - {id: org:regional-regulator, entity_type: Organization, name: Regional emergency oversight body}
-  - {id: org:systems-team, entity_type: Organization, name: Systems assessment team}
-  - {id: fn:coordination, entity_type: Function, name: Coordinate emergency dispatch}
-  - {id: fn:triage, entity_type: Function, name: Prioritize high urgency cases}
-  - {id: cap:response, entity_type: Capability, name: Maintain coordinated regional response}
-  - id: int:handoff
-    entity_type: Interface
-    name: Hospital handoff protocol interface
-    endpoints: [sys:dispatch, sys:hospital-interface]
-    interface_kind: information
-    exchange_contract: schema_pending_review
-  - id: req:continuity
-    entity_type: Requirement
-    text: >-
-      High-priority response coordination shall be maintained for the defined
-      72-hour disruption scenario, subject to agreed acceptance thresholds.
-    acceptance_criteria:
-      status: TBD
-      reason: numerical_thresholds_not_yet_agreed
-    requirement_level: system
-    source: stakeholder_workshop_placeholder
-  - id: haz:coordination-loss
-    entity_type: Hazard
-    name: Loss of cross-agency coordination
-    severity: potentially_high
-    probability: undetermined
-  - id: model:discrete-event
-    entity_type: Model
-    name: Emergency response event simulation
-    representation: discrete_event_simulation
-    intended_uses: [stress_testing, resource_allocation_comparison]
-    excluded_uses: [certification, patient_outcome_prediction]
-    validation_status: concept_only
-  - id: evidence:interview-summary
-    entity_type: Evidence
-    name: Stakeholder interview synthesis
-    evidence_kind: elicited_expert_judgment
-    source_locator: illustrative_no_external_file
-    epistemic_strength: low
-  - {id: scen:grid-disruption, entity_type: Scenario, name: Major electrical disruption}
-  - {id: act:simulation-build, entity_type: Activity, name: Construct simulation prototype}
-  - {id: agent:analyst, entity_type: Agent, name: Illustrative systems analyst}
-
+- id: system-001
+  type: System
+  name: Fictional regional dispatch coordination network
+  identity_criterion: Continuity of the two-agency coordination agreement and shared service identity,
+    unless a successor arrangement is declared.
+- id: dispatch-a
+  type: System
+  name: Agency A dispatch service
+  manager_id: agency-a
+  independence: Stipulated independent operations and management.
+- id: dispatch-b
+  type: System
+  name: Agency B dispatch service
+  manager_id: agency-b
+  independence: Stipulated independent operations and management.
+- id: agency-a
+  type: Organization
+  name: Fictional Agency A
+- id: agency-b
+  type: Organization
+  name: Fictional Agency B
+- id: agreement-001
+  type: Agreement
+  name: Hypothetical mutual coordination agreement
+  design_status: specified_only
+- id: interface-001
+  type: Interface
+  name: Proposed dispatch request message contract
+  design_status: specified_only
+- id: external-power
+  type: System
+  name: Hypothetical external electricity service
+- id: external-hospital
+  type: System
+  name: Hypothetical hospital service
+- id: baseline-001
+  type: ConfigurationBaseline
+  name: Hypothetical nominal baseline
+  system_id: system-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+system_views:
+- id: view-001
+  system_id: system-001
+  context_id: context-001
+  identity_criterion: Continuity of the coordination arrangement under agreement-001.
+  boundary_policy:
+    kind: functional_and_institutional
+    inclusion_criterion: Include the two participating dispatch services as operational constituents;
+      include agreement and interface as supporting specification context, not necessarily structural
+      parts.
+    explicitly_excluded_entity_ids:
+    - external-power
+    - external-hospital
+    note: Exclusion here is scoped, not a claim of physical independence or absence of dependency.
+  element_ids:
+  - dispatch-a
+  - dispatch-b
+  organizing_relation_assertion_ids:
+  - relation-003
+  - relation-004
+  organizing_constraint_refs:
+  - agreement-001
+  - interface-001
+  evidence_ids:
+  - evidence-scenario-001
+  review_status: provisional
+  organization_test: Independent services coordinate jointly through the stipulations of the shared interface
+    and agreement; actual interoperability remains untested.
 assumptions:
-  - id: assump:nominal-radio
-    text: Radio_dispatch_is_available_during_initial_two_hours
-    status: unverified
-    contexts: [ctx:2026-response]
-    failure_consequence: model_results_may_be_optimistic
-
+- id: assumption-001
+  context_id: context-001
+  statement: Both constituent services retain meaningful managerial and operational independence.
+  status: provisional
+  owner_id: agency-a
+  invalidation_consequence: Reassess Axis 4 SoS evidence and governance label.
+- id: assumption-002
+  context_id: context-001
+  statement: Continuous physical phenomena may be abstracted for the hypothetical queueing question.
+  status: provisional
+  owner_id: agency-b
+  invalidation_consequence: Extend representation if relevant timing or physical coupling is omitted.
 classification_assertions:
-  # Each assertion is about a specified referent, in a specified viewpoint/context.
-  - {id: class:01a, subject: 'sys:network', axis: '1', taxon: '1.2.2', context: 'ctx:2026-response', status: asserted, evidence: 'evidence:interview-summary'}
-  - {id: class:01b, subject: 'sys:network', axis: '1', taxon: '1.3.3', context: 'ctx:2026-response', status: provisional, evidence: 'evidence:interview-summary'}
-  - {id: class:02, subject: 'sys:network', axis: '2', taxon: '2.5.2', context: 'ctx:2026-response', status: asserted, evidence: 'evidence:interview-summary'}
-  - {id: class:03, subject: 'sys:network', axis: '3', taxon: '3.1.6', context: 'ctx:2026-response', status: asserted, evidence: 'evidence:interview-summary'}
-  - {id: class:04, subject: 'sys:network', axis: '4', taxon: '4.4.2', context: 'ctx:2026-response', status: provisional, evidence: 'evidence:interview-summary', qualification: constituent_independence_needs_confirmation}
-  - {id: class:05, subject: 'sys:network', axis: '5', taxon: '5.2.2', context: 'ctx:2026-response', status: asserted, evidence: 'evidence:interview-summary'}
-  - {id: class:06, subject: 'sys:network', axis: '6', taxon: '6.3.4', context: 'ctx:2026-response', status: provisional, evidence: 'evidence:interview-summary'}
-  - {id: class:07, subject: 'sys:network', axis: '7', taxon: '7.3.3', context: 'ctx:2026-response', status: provisional, evidence: 'evidence:interview-summary'}
-  - {id: class:08, subject: 'sys:network', axis: '8', taxon: '8.1.4', context: 'ctx:2026-response', status: provisional, evidence: 'evidence:interview-summary', qualification: describes_selected_model_not_entire_referent}
-  - {id: class:09, subject: 'sys:network', axis: '9', taxon: '9.2.3', context: 'ctx:2026-response', status: provisional, evidence: 'evidence:interview-summary'}
-  - {id: class:10, subject: 'sys:network', axis: '10', taxon: '10.4.3', context: 'ctx:2026-response', status: provisional, evidence: 'evidence:interview-summary'}
-  - {id: class:11, subject: 'sys:network', axis: '11', taxon: '11.2.2', context: 'ctx:2026-response', status: provisional, evidence: 'evidence:interview-summary'}
-  - {id: class:12, subject: 'sys:network', axis: '12', taxon: '12.1.3', context: 'ctx:2026-response', status: provisional, evidence: 'evidence:interview-summary'}
-  - {id: class:13, subject: 'sys:network', axis: '13', taxon: '13.1.3', context: 'ctx:2026-response', status: provisional, evidence: 'evidence:interview-summary'}
-  - id: class:alt-assessment
-    subject: sys:network
-    axis: '13'
-    applicability: undetermined
-    context: ctx:model-assessment
-    status: provisional
-    rationale: sensors_data_access_and_model_observability_not_yet_tested
-
+- id: classification-01
+  system_id: system-001
+  axis: 1
+  subdimension: '1.2'
+  taxon_code: 1.2.2
+  taxon_label: Designed institutional arrangement
+  view_id: view-001
+  focus: design
+  rationale: Joint dispatch coordination is stipulated to originate in an agreement between the participating
+    agencies.
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+- id: classification-02
+  system_id: system-001
+  axis: 2
+  subdimension: '2.5'
+  taxon_code: 2.5.2
+  taxon_label: Sociotechnical
+  view_id: view-001
+  focus: composition
+  rationale: The fictional arrangement combines dispatch staff, protocols, software, and communications.
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+- id: classification-03
+  system_id: system-001
+  axis: 3
+  subdimension: '3.1'
+  taxon_code: 3.1.6
+  taxon_label: Coordinate/integrate
+  view_id: view-001
+  focus: function
+  rationale: The agreement specifies coordination of requests and resources rather than measuring achieved
+    performance.
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+- id: classification-04
+  system_id: system-001
+  axis: 4
+  subdimension: '4.4'
+  taxon_code: 4.4.3
+  taxon_label: Collaborative SoS
+  view_id: view-001
+  focus: governance
+  rationale: The hypothetical agencies retain distinct missions, ownership and operational and managerial
+    independence; cooperation is voluntary and has no dominant overarching authority.
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+- id: classification-05
+  system_id: system-001
+  axis: 5
+  subdimension: '5.2'
+  taxon_code: 5.2.2
+  taxon_label: Facility/community/regional
+  view_id: view-001
+  focus: spatial
+  rationale: Scope is a fictional two-agency regional service area, not a national system.
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+- id: classification-06
+  system_id: system-001
+  axis: 6
+  subdimension: '6.3'
+  taxon_code: 6.3.4
+  taxon_label: Federated
+  view_id: view-001
+  focus: governance
+  rationale: Separate agency decision domains use shared protocols; this is a governance/authority architecture
+    claim, not a topology claim.
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+- id: classification-07
+  system_id: system-001
+  axis: 7
+  subdimension: '7.1'
+  taxon_code: 7.1.2
+  taxon_label: Functional/logical
+  view_id: view-001
+  focus: boundary
+  rationale: Membership is determined by participation in the dispatch agreement, not by a geographical
+    enclosure.
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+- id: classification-08
+  system_id: system-001
+  axis: 8
+  subdimension: '8.1'
+  taxon_code: 8.1.4
+  taxon_label: Discrete-event
+  view_id: view-001
+  focus: model
+  rationale: The proposed queueing abstraction represents request arrivals, assignments and completion
+    as discrete events. This describes the model in a dispatch-focused view, not every physical process.
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+  representation_id: model-001
+- id: classification-09
+  system_id: system-001
+  axis: 9
+  subdimension: '9.4'
+  taxon_code: 9.4.2
+  taxon_label: Synergistic
+  view_id: view-001
+  focus: collective-effect
+  rationale: A hypothesized shared cross-agency coordination capability is unavailable to either isolated
+    constituent; joint performance has not been tested.
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: hypothesized
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+- id: classification-10
+  system_id: system-001
+  axis: 10
+  subdimension: '10.4'
+  taxon_code: 10.4.3
+  taxon_label: Federated/negotiated
+  view_id: view-001
+  focus: governance
+  rationale: The two fictional owners coordinate under negotiated common rules and remain accountable
+    for their own operations.
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+- id: classification-11
+  system_id: system-001
+  axis: 11
+  subdimension: '11.1'
+  taxon_code: 11.1.4
+  taxon_label: Operation/support
+  view_id: view-001
+  focus: lifecycle
+  rationale: The scenario stipulates a nominal operational baseline, not an actual deployed service.
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+- id: classification-12
+  system_id: system-001
+  axis: 12
+  subdimension: '12.1'
+  taxon_code: 12.1.3
+  taxon_label: Mission-/service-critical
+  view_id: view-001
+  focus: consequence
+  rationale: Loss of fictional dispatch coordination could compromise essential service objectives. Criticality
+    remains provisional pending consequences and alternatives analysis.
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: hypothesized
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+- id: classification-13
+  system_id: system-001
+  axis: 13
+  subdimension: '13.4'
+  taxon_code: 13.4.2
+  taxon_label: Epistemic/knowledge-limited
+  view_id: view-001
+  focus: uncertainty
+  rationale: The fictional example contains no measured arrival, service-time, reliability or post-event data. The
+    illustrative queueing model has knowledge-limited parameters.
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
 relation_assertions:
-  - id: rel:01
-    subject: sys:dispatch
-    predicate: constituent_system_of
-    object: sys:network
-    context: ctx:2026-response
-    status: provisional
-    justification: independence_to_be_verified
-    epistemics: {modality: hypothesized, confidence: 0.6, strength: medium}
-    evidence: [evidence:interview-summary]
-  - id: rel:02
-    subject: sys:ambulance
-    predicate: constituent_system_of
-    object: sys:network
-    context: ctx:2026-response
-    status: provisional
-    epistemics: {modality: hypothesized, confidence: 0.6, strength: medium}
-    evidence: [evidence:interview-summary]
-  - id: rel:03
-    subject: sys:hospital-interface
-    predicate: constituent_system_of
-    object: sys:network
-    context: ctx:2026-response
-    status: provisional
-    epistemics: {modality: hypothesized, confidence: 0.6, strength: medium}
-    evidence: [evidence:interview-summary]
-  - id: rel:04
-    subject: sys:dispatch
-    predicate: performs
-    object: fn:coordination
-    context: ctx:2026-response
-    status: asserted
-    epistemics: {modality: specified, confidence: null, strength: medium}
-    evidence: [evidence:interview-summary]
-  - id: rel:05
-    subject: fn:coordination
-    predicate: allocated_to
-    object: sys:dispatch
-    context: ctx:2026-response
-    status: asserted
-    epistemics: {modality: specified, confidence: null, strength: medium}
-    evidence: [evidence:interview-summary]
-  - id: rel:06
-    subject: sys:network
-    predicate: provides_capability
-    object: cap:response
-    context: ctx:2026-response
-    conditions: [scen:grid-disruption]
-    status: provisional
-    epistemics: {modality: hypothesized, confidence: null, strength: low}
-    evidence: [evidence:interview-summary]
-  - id: rel:07
-    subject: sys:network
-    predicate: depends_on
-    object: sys:grid
-    context: ctx:2026-response
-    condition: no_sufficient_independent_backup_power
-    dependency_kind: enabling_resource
-    required_availability: operational_communications_and_facilities
-    failure_mode: loss_of_radio_and_IT_capacity
-    status: provisional
-    epistemics: {modality: hypothesized, confidence: null, strength: medium}
-    evidence: [evidence:interview-summary]
-  - id: rel:08
-    subject: sys:network
-    predicate: governed_by
-    object: org:regional-regulator
-    context: ctx:2026-response
-    authority_basis: regional_coordination_mandate_to_be_confirmed
-    valid_time: {start: '2026-11-25T00:00:00Z', end: null}
-    status: provisional
-    epistemics: {modality: specified, confidence: null, strength: low}
-    evidence: [evidence:interview-summary]
-  - id: rel:09
-    subject: sys:network
-    predicate: modeled_by
-    object: model:discrete-event
-    context: ctx:model-assessment
-    coverage: response_coordination_event_flows
-    excludes: [patient_outcomes, detailed_power_flow]
-    status: asserted
-    epistemics: {modality: specified, confidence: null, strength: medium}
-    evidence: [evidence:interview-summary]
-  - id: rel:10
-    subject: sys:network
-    predicate: has_hazard
-    object: haz:coordination-loss
-    context: ctx:2026-response
-    status: provisional
-    epistemics: {modality: inferred, confidence: null, strength: medium}
-    evidence: [evidence:interview-summary]
-  - id: rel:11
-    subject: model:discrete-event
-    predicate: produced_by
-    object: act:simulation-build
-    context: ctx:model-assessment
-    status: provisional
-    epistemics: {modality: specified, confidence: null, strength: low}
-    evidence: [evidence:interview-summary]
-
+- id: relation-001
+  subject_id: dispatch-a
+  predicate: constituent_system_of
+  object_id: system-001
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+  mechanism: Shared agreement; independence stipulated in assumption-001.
+- id: relation-002
+  subject_id: dispatch-b
+  predicate: constituent_system_of
+  object_id: system-001
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+  mechanism: Shared agreement; independence stipulated in assumption-001.
+- id: relation-003
+  subject_id: dispatch-a
+  predicate: interfaces_with
+  object_id: dispatch-b
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+  interface_id: interface-001
+  rationale: Proposed message exchange, not observed transfer.
+- id: relation-004
+  subject_id: system-001
+  predicate: governed_by
+  object_id: agreement-001
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+  rationale: Stipulated voluntary scope of coordination.
+- id: relation-005
+  subject_id: system-001
+  predicate: modeled_by
+  object_id: model-001
+  context_id: context-001
+  valid_interval:
+    start: '2026-01-01'
+    end_exclusive: '2026-04-01'
+  recorded_at: '2026-02-01'
+  baseline_id: baseline-001
+  polarity: positive
+  modality: specified
+  review_status: provisional
+  applicability: applicable
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
+  rationale: Proposed discrete-event abstraction; no validation claim.
 interface_flows:
-  - id: flow:dispatch-hospital
-    source_system: sys:dispatch
-    source_port: message_out
-    target_system: sys:hospital-interface
-    target_port: message_in
-    via_interface: int:handoff
-    operand: information
-    protocol: pending_agreement
-    trigger: high_priority_patient_transfer
-    direction: unidirectional
-    nominal_latency: {value: null, unit: s, status: undetermined}
-    loss_handling: retry_then_manual_fallback
-    security_classification: sensitive_operational_data
-    context: ctx:2026-response
-
+- id: flow-001
+  context_id: context-001
+  source_id: dispatch-a
+  target_id: dispatch-b
+  interface_id: interface-001
+  operand: dispatch request information
+  direction: source_to_target
+  protocol: illustrative message contract
+  quantity: null
+  unit: messages
+  rate: null
+  latency: null
+  loss_behavior: undetermined; to be tested
+  modality: specified
+  review_status: provisional
+  evidence_ids:
+  - evidence-scenario-001
+  provenance_ids:
+  - provenance-001
 scenario_definitions:
-  - id: scen:grid-disruption
-    description: Sustained_widespread_power_disruption_during_peak_call_load
-    assumptions: [assump:nominal-radio]
-    stressors: [power_loss, communication_congestion, resource_scarcity]
-    response_horizon_hours: 72
-    evaluation_measures:
-      - {name: response_coordination_availability, target: TBD, units: percent}
-      - {name: priority_handoff_delay, target: TBD, units: minutes}
-
+- id: scenario-001
+  context_id: context-001
+  name: Normal coordination
+  duration: To be chosen for the study
+  assumption_ids:
+  - assumption-001
+  - assumption-002
+  measure: Request completion and waiting time; exact thresholds require agreement.
+- id: scenario-002
+  context_id: context-001
+  name: Proposed communications outage sensitivity case
+  duration: Undetermined
+  disturbance: Loss of interagency message transport
+  measure: Delayed or uncoordinated requests; alternative fallback not assessed
 observations:
-  - id: obs:dispatch-delay
-    entity_type: Observation
-    observed_system: sys:network
-    property: dispatch_to_hospital_handoff_delay
-    value: null
-    unit: min
-    measurement_method: event_log_join
-    result_status: data_not_yet_collected
-    phenomenon_time: null
-    collection_time: null
-    dataset_provenance: evidence:interview-summary
-    context: ctx:2026-response
-
+- id: observation-plan-001
+  context_id: context-001
+  feature_of_interest_id: system-001
+  quantity: request waiting time
+  unit: seconds
+  method: Timestamp request receipt and disposition in an approved data-collection process.
+  status: planned_not_observed
+  value: null
+  uncertainty: not assessed
+  note: No empirical observations or logs are included.
 analytical_models:
-  - id: model:discrete-event
-    question: response_time_and_resource_contention_under_disruption
-    model_of: sys:network
-    representation_type: discrete_event
-    assumptions: [assump:nominal-radio]
-    state_variables: [queue_length, dispatch_resource_availability]
-    exogenous_inputs: [call_arrival_process, grid_availability]
-    intended_use: comparative_scenario_exploration
-    validation_context: ctx:model-assessment
-    validity_bounds: conceptual_only_not_empirically_validated
-    calibration_evidence: []
-    validation_evidence: []
-    verification_evidence: []
-    confidence: low
-    maintenance_owner: org:systems-team
-
+- id: model-001
+  entity_type: Model
+  name: Proposed discrete-event dispatch model
+  referent_id: system-001
+  context_id: context-001
+  type: discrete_event
+  intended_use: Explore nominal coordination and fallback scenarios only.
+  assumption_ids:
+  - assumption-001
+  - assumption-002
+  state_variables:
+  - pending requests by agency
+  - available units by agency
+  events:
+  - request arrives
+  - request assigned
+  - response completed
+  inputs:
+  - arrival process
+  - service-time assumptions
+  outputs:
+  - waiting-time distributions
+  - unassigned-request counts
+  calibration: not performed
+  validation: not performed
+  limitations: No verified parameters or implemented executable model. Model structure may omit human,
+    institutional or physical mechanisms.
 analysis_questions:
-  - id: aq:continuity
-    statement: Which_failure_modes_cause_loss_of_coordination_within_72_hours?
-    scope: ctx:2026-response
-    relevant_axes: ['6', '7', '8', '9', '10', '12', '13']
-    candidate_methods:
-      - dependency_graph_analysis
-      - discrete_event_simulation
-      - scenario_stress_testing
-      - stakeholder_validation_workshops
-    methods_not_sufficient_alone: [static_classification]
-    decisions_supported: [redundancy_design, protocol_prioritization]
-
+- id: analysis-001
+  context_id: context-001
+  question: How sensitive is stated dispatch capability to message failure and load?
+  method_candidates:
+  - discrete-event simulation
+  - interface review
+  - failure scenario analysis
+  - stakeholder interviews
+  model_ids:
+  - model-001
+  scenario_ids:
+  - scenario-001
+  - scenario-002
+  decision_supported: Whether fallback protocol and additional observations should be investigated.
+requirements:
+- id: requirement-001
+  system_id: system-001
+  context_id: context-001
+  statement: A fallback coordination procedure shall be specified for message transport loss.
+  modality: required
+  review_status: provisional
+  acceptance_criterion: Define approved procedure, responsible actors, and a scenario-specific test before
+    assessing compliance.
+  verification_status: not_verified
+  validation_status: not_validated
+  evidence_ids:
+  - evidence-scenario-001
+hazards:
+- id: hazard-001
+  system_id: system-001
+  scenario_id: scenario-002
+  description: Interagency communication failure may delay coordination.
+  consequence: Potential essential-service interruption; actual severity and likelihood undetermined.
+  mitigation_candidate: Fallback contact protocol
+  requirement_ids:
+  - requirement-001
+  assessment_status: hypothesized_not_assessed
+evidence:
+- id: evidence-scenario-001
+  type: fictional_scenario_specification
+  source: Author-created teaching example included in this package.
+  content: All systems, agreements, relationships, and scenarios above are stipulated for demonstration.
+    No empirical observations, tests, administrative records, or real network details are provided.
+  limitations: Supports interpretation of the illustrative records only; cannot establish real-world facts.
 provenance:
-  activities:
-    - id: act:architecture-review
-      description: illustrative_stakeholder_review
-      time: '2026-11-25T14:00:00Z'
-      agents: [agent:analyst]
-      inputs: []
-      outputs: [evidence:interview-summary]
-  evidence_records:
-    - id: evidence:interview-summary
-      produced_by: act:architecture-review
-      attributed_to: agent:analyst
-      source_uri: null
-      source_status: illustrative_placeholder
-      collection_method: stakeholder_interviews_illustrative
-      limitations: [no_empirical_verification, no_independent_review]
-  created_on: '2026-11-25'
-  assertion_review_due: '2027-02-01'
-  reviewer: null
-  review_status: example_not_a_real_assessment
-
+- id: provenance-001
+  agent: Document authoring process
+  activity: Construction of illustrative profile from the taxonomy
+  recorded_at: '2026-02-01'
+  record_time_note: Illustrative date for the sample, not the date of a real review.
+  source_ids:
+  - evidence-scenario-001
+  reviewer: not assigned
+  status: illustrative
 validation_rules:
-  - id: VAL-001
-    severity: error
-    rule: all_referenced_entity_ids_resolve_in_their_declared_catalogs
-  - id: VAL-002
-    severity: error
-    rule: every_predicate_must_exist_in_predicate_definitions
-  - id: VAL-003
-    severity: error
-    rule: predicate_subject_and_object_types_must_match_domain_and_range
-  - id: VAL-004
-    severity: error
-    rule: classification_codes_must_exist_and_match_the_stated_axis
-  - id: VAL-005
-    severity: error
-    rule: no_strict_part_of_cycles_in_a_fixed_context_and_time_slice
-  - id: VAL-006
-    severity: warning
-    rule: constituent_system_of_requires_independence_justification
-  - id: VAL-007
-    severity: error
-    rule: start_time_must_precede_end_time_when_end_time_is_present
-  - id: VAL-008
-    severity: warning
-    rule: supported_satisfies_or_validates_claims_require_acceptance_criteria_and_evidence
-  - id: VAL-009
-    severity: warning
-    rule: provisional_causal_claims_must_name_the_hypothesized_mechanism
-  - id: VAL-010
-    severity: error
-    rule: numeric_confidence_is_between_zero_and_one_when_present
-  - id: VAL-011
-    severity: warning
-    rule: claimed_autonomy_needs_task_and_operational_design_domain
-  - id: VAL-012
-    severity: warning
-    rule: assessed_criticality_needs_use_context_and_consequence_basis
-  - id: VAL-013
-    severity: error
-    rule: classifications_with_no_taxon_must_have_explicit_applicability_status
-  - id: VAL-014
-    severity: warning
-    rule: flow_records_must_identify_operands_and_directions
-  - id: VAL-015
-    severity: warning
-    rule: inferred_transitive_links_must_preserve_relevant_scope_and_times
-  - id: VAL-016
-    severity: warning
-    rule: do_not_infer_world_falsehood_from_absent_data_in_open_world_mode
-
+- id: validation-001
+  severity: error
+  check: All referenced IDs and sampled taxon codes resolve; axis agrees with code.
+- id: validation-002
+  severity: error
+  check: Core view has nonempty element references, boundary policy, context, and organizing relation
+    or constraint references.
+- id: validation-003
+  severity: error
+  check: Positive applicable classifications carry context, valid interval, evidence reference, modality,
+    review status, and provenance.
+- id: validation-004
+  severity: warning
+  check: An SoS classification needs evidence of operational and managerial independence; a stipulated
+    scenario is not field evidence.
+- id: validation-005
+  severity: warning
+  check: Model-referent properties are not interchangeable; Axis 8 claim names the representation.
+- id: validation-006
+  severity: warning
+  check: No invented confidence probabilities, fabricated observations, or assurance claims without a
+    defined method and evidence.
 example_status:
-  illustrative_only: true
-  validated_in_real_world: false
-  schema_validation_run: syntax_and_reference_checks_only
-  pending_work:
-    - replace_placeholder_evidence_and_requirements
-    - evaluate_independence_of_constituent_systems
-    - determine_acceptance_thresholds
-    - map_to_canonical_IRIs_and_standard_serializations
+  fictional: true
+  empirical_validation: false
+  executable_simulation: false
+  formal_schema: false
+  limitations: Illustrative profile and sampled predicates/taxa, not a complete vocabulary or validated
+    knowledge base. See Markdown Section 19.
