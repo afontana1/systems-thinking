@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" width="1100" height="450" role="img" aria-labelledby="title desc"><title id="title">Three different aspects of coupling</title><desc id="desc">Strength, loop structure and asymmetry can coexist in the same relationship.</desc><defs>
+<marker id="blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#176497"/></marker>
+<marker id="teal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#16796d"/></marker>
+<marker id="red" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#ba3b3b"/></marker>
+<marker id="ink" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#17293b"/></marker>
+</defs>
+<rect x="0" y="0" width="1100" height="450" rx="0" fill="#fff" stroke="none" stroke-width="1.4"/>
+<text x="32" y="44" font-family="DejaVu Sans, Arial, sans-serif" font-size="29" font-weight="700" fill="#17293b" text-anchor="start">Three different aspects of coupling</text>
+<text x="32" y="75" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="400" fill="#53677b" text-anchor="start">Strength, loop structure and asymmetry can coexist in the same relationship.</text>
+<line x1="32" y1="95" x2="1068" y2="95" stroke="#b8c7d3" stroke-width="1" stroke-linecap="round"/>
+<rect x="32" y="115" width="328" height="300" rx="10" fill="#ffffff" stroke="#b8c7d3" stroke-width="1.4"/>
+<text x="48" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#17293b" text-anchor="start">1. Strength</text>
+<text x="48" y="169" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53677b" text-anchor="start">How far does a disturbance propagate?</text>
+<rect x="386" y="115" width="328" height="300" rx="10" fill="#ffffff" stroke="#b8c7d3" stroke-width="1.4"/>
+<text x="402" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#17293b" text-anchor="start">2. Feedback</text>
+<text x="402" y="169" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53677b" text-anchor="start">Does an effect return to its source?</text>
+<rect x="740" y="115" width="328" height="300" rx="10" fill="#ffffff" stroke="#b8c7d3" stroke-width="1.4"/>
+<text x="756" y="145" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#17293b" text-anchor="start">3. Dependence</text>
+<text x="756" y="169" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53677b" text-anchor="start">Which side is harmed more by loss?</text>
+<text x="48" y="185" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#17293b" text-anchor="start">Buffered response</text>
+<rect x="51" y="195" width="77" height="48" rx="7" fill="#fceceb" stroke="#ba3b3b" stroke-width="1.4"/>
+<text x="89.5" y="225.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#17293b" text-anchor="middle">A</text>
+<rect x="264" y="195" width="77" height="48" rx="7" fill="#f4f7f9" stroke="#b8c7d3" stroke-width="1.4"/>
+<text x="302.5" y="225.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#17293b" text-anchor="middle">B</text>
+<line x1="128" y1="219" x2="176" y2="219" stroke="#16796d" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4"/>
+<rect x="176" y="203" width="46" height="32" rx="5" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/>
+<text x="199" y="223" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#17293b" text-anchor="middle">buffer</text>
+<line x1="222" y1="219" x2="264" y2="219" stroke="#16796d" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#teal)"/>
+<text x="48" y="290" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#17293b" text-anchor="start">Substantial response</text>
+<rect x="51" y="300" width="77" height="48" rx="7" fill="#fceceb" stroke="#ba3b3b" stroke-width="1.4"/>
+<text x="89.5" y="330.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#17293b" text-anchor="middle">A</text>
+<rect x="264" y="300" width="77" height="48" rx="7" fill="#fceceb" stroke="#ba3b3b" stroke-width="1.4"/>
+<text x="302.5" y="330.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#17293b" text-anchor="middle">B</text>
+<line x1="128" y1="324" x2="264" y2="324" stroke="#ba3b3b" stroke-width="4" stroke-linecap="round" marker-end="url(#red)"/>
+<text x="48" y="376" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53677b" text-anchor="start">Compare response and timescale,</text>
+<text x="48" y="399" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53677b" text-anchor="start">not just flow volume.</text>
+<rect x="405" y="214" width="92" height="53" rx="7" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/>
+<text x="451.0" y="246.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#17293b" text-anchor="middle">A</text>
+<rect x="603" y="214" width="92" height="53" rx="7" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/>
+<text x="649.0" y="246.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#17293b" text-anchor="middle">B</text>
+<line x1="497" y1="232" x2="603" y2="232" stroke="#176497" stroke-width="3" stroke-linecap="round" marker-end="url(#blue)"/>
+<path d="M649 267 V306 Q649 315 639 315 H461 Q451 315 451 305 V267" fill="none" stroke="#16796d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
+<text x="550" y="218" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#53677b" text-anchor="middle">influence</text>
+<text x="550" y="340" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53677b" text-anchor="middle">return influence</text>
+<text x="402" y="376" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53677b" text-anchor="start">Loop presence does not</text>
+<text x="402" y="399" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53677b" text-anchor="start">determine loop strength.</text>
+<rect x="760" y="205" width="131" height="55" rx="7" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/>
+<text x="825.5" y="238.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#17293b" text-anchor="middle">Supplier</text>
+<rect x="920" y="205" width="128" height="55" rx="7" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/>
+<text x="984.0" y="238.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#17293b" text-anchor="middle">Buyer</text>
+<line x1="891" y1="232" x2="920" y2="232" stroke="#176497" stroke-width="2" stroke-linecap="round" marker-end="url(#blue)"/>
+<line x1="825" y1="270" x2="825" y2="306" stroke="#17293b" stroke-width="1.5" stroke-linecap="round" marker-end="url(#ink)"/>
+<line x1="984" y1="270" x2="984" y2="306" stroke="#ba3b3b" stroke-width="3" stroke-linecap="round" marker-end="url(#red)"/>
+<text x="825" y="329" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#16796d" text-anchor="middle">Small loss</text>
+<text x="984" y="329" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#ba3b3b" text-anchor="middle">Major loss</text>
+<text x="756" y="376" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53677b" text-anchor="start">Compare each side under</text>
+<text x="756" y="399" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#53677b" text-anchor="start">the same disruption scenario.</text></svg>

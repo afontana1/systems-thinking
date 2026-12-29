@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 595" width="1100" height="595" role="img" aria-labelledby="04-axis-map-title 04-axis-map-desc">
+  <title id="04-axis-map-title">The 13-axis taxonomy</title>
+  <desc id="04-axis-map-desc">A map of the umbrella questions; each axis contains multiple potentially applicable subfacets.</desc>
+  <rect x="0" y="0" width="1100" height="595" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="32" y="43" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="32" dy="0">The 13-axis taxonomy</tspan>
+  </text>
+  <text x="32" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">A map of the umbrella questions; each axis contains multiple potentially applicable subfacets.</tspan>
+  </text>
+  <line x1="32" y1="95" x2="1068" y2="95" stroke="#b8c7d3" stroke-width="1" stroke-linecap="round"/>
+  <rect x="32" y="120" width="330" height="405" rx="12" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/>
+  <text x="48" y="155" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#176497" font-weight="bold" text-anchor="start">
+    <tspan x="48" dy="0">A  Identity</tspan>
+  </text>
+  <rect x="44" y="180" width="306" height="36" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="55" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="55" dy="0">01  Origin and genesis</tspan>
+  </text>
+  <rect x="44" y="225" width="306" height="36" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="55" y="249" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="55" dy="0">02  Composition and substrate</tspan>
+  </text>
+  <rect x="44" y="270" width="306" height="36" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="55" y="294" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="55" dy="0">03  Function and capability</tspan>
+  </text>
+  <rect x="44" y="315" width="306" height="36" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="55" y="339" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="55" dy="0">04  Engineering context</tspan>
+  </text>
+  <rect x="385" y="120" width="330" height="405" rx="12" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/>
+  <text x="401" y="155" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#16796d" font-weight="bold" text-anchor="start">
+    <tspan x="401" dy="0">B  Structure &amp; behavior</tspan>
+  </text>
+  <rect x="397" y="180" width="306" height="36" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="408" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="408" dy="0">05  Scale and resolution</tspan>
+  </text>
+  <rect x="397" y="225" width="306" height="36" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="408" y="249" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="408" dy="0">06  Architecture and topology</tspan>
+  </text>
+  <rect x="397" y="270" width="306" height="36" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="408" y="294" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="408" dy="0">07  Boundary and coupling</tspan>
+  </text>
+  <rect x="397" y="315" width="306" height="36" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="408" y="339" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="408" dy="0">08  Dynamics and behavior</tspan>
+  </text>
+  <rect x="397" y="360" width="306" height="36" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="408" y="384" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="408" dy="0">09  Complexity and emergence</tspan>
+  </text>
+  <rect x="397" y="405" width="306" height="36" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="408" y="429" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="408" dy="0">10  Control and governance</tspan>
+  </text>
+  <rect x="397" y="450" width="306" height="36" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="408" y="474" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="408" dy="0">11  Evolution and lifecycle</tspan>
+  </text>
+  <rect x="738" y="120" width="330" height="405" rx="12" fill="#fff2dd" stroke="#9a5b13" stroke-width="1.4"/>
+  <text x="754" y="155" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#9a5b13" font-weight="bold" text-anchor="start">
+    <tspan x="754" dy="0">C  Assessment</tspan>
+  </text>
+  <rect x="750" y="180" width="306" height="36" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="761" y="204" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="761" dy="0">12  Criticality and assurance</tspan>
+  </text>
+  <rect x="750" y="225" width="306" height="36" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="761" y="249" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="761" dy="0">13  Observability and uncertainty</tspan>
+  </text>
+  <text x="32" y="570" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">Multi-label, context-qualified profile  •  No forced one-value-per-axis choice  •  Not independent scalar variables.</tspan>
+  </text>
+</svg>

@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 465" width="1100" height="465" role="img" aria-labelledby="09-hybrid-dynamics-title 09-hybrid-dynamics-desc">
+  <title id="09-hybrid-dynamics-title">Hybrid dynamics combine modes and continuous states</title>
+  <desc id="09-hybrid-dynamics-desc">Stylized elevator example: a discrete switch changes how position evolves.</desc>
+  <rect x="0" y="0" width="1100" height="465" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="32" y="43" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="32" dy="0">Hybrid dynamics combine modes and continuous states</tspan>
+  </text>
+  <text x="32" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">Stylized elevator example: a discrete switch changes how position evolves.</tspan>
+  </text>
+  <line x1="32" y1="95" x2="1068" y2="95" stroke="#b8c7d3" stroke-width="1" stroke-linecap="round"/>
+  <rect x="55" y="128" width="460" height="72" rx="9" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/>
+  <text x="285.0" y="169.94" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#17293b" font-weight="bold" text-anchor="middle">
+    <tspan x="285.0" dy="0">Mode 1: moving</tspan>
+  </text>
+  <rect x="585" y="128" width="460" height="72" rx="9" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/>
+  <text x="815.0" y="169.94" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#17293b" font-weight="bold" text-anchor="middle">
+    <tspan x="815.0" dy="0">Mode 2: stopped</tspan>
+  </text>
+  <line x1="515" y1="164" x2="585" y2="164" stroke="#17293b" stroke-width="2.7" stroke-linecap="round"/>
+  <polygon points="567.99000,154.55000 586.89000,164.00000 567.99000,173.45000" fill="#17293b"/>
+  <text x="550" y="119" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="middle">
+    <tspan x="550" dy="0">arrival event</tspan>
+  </text>
+  <rect x="85" y="235" width="963" height="176" rx="8" fill="#f4f7f9" stroke="none" stroke-width="1.4"/>
+  <rect x="102" y="252" width="448" height="135" rx="0" fill="#e6f2fa" stroke="none" stroke-width="1.4"/>
+  <rect x="550" y="252" width="478" height="135" rx="0" fill="#e7f6f2" stroke="none" stroke-width="1.4"/>
+  <line x1="102" y1="387" x2="102" y2="252" stroke="#17293b" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="95.00000,264.60000 102.00000,250.60000 109.00000,264.60000" fill="#17293b"/>
+  <line x1="102" y1="387" x2="1028" y2="387" stroke="#17293b" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="1015.40000,380.00000 1029.40000,387.00000 1015.40000,394.00000" fill="#17293b"/>
+  <line x1="550" y1="252" x2="550" y2="387" stroke="#53677b" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <path d="M 115 364 C 228 363 277 355 333 319 S 442 276 550 276 L 1019 276" fill="none" stroke="#176497" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="550" cy="276" r="6" fill="#16796d" stroke="#ffffff" stroke-width="2"/>
+  <text x="105" y="246" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="105" dy="0">Position</tspan>
+  </text>
+  <text x="1028" y="407" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#17293b" font-weight="normal" text-anchor="end">
+    <tspan x="1028" dy="0">Time</tspan>
+  </text>
+  <text x="335" y="377" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#176497" font-weight="normal" text-anchor="middle">
+    <tspan x="335" dy="0">continuous motion</tspan>
+  </text>
+  <text x="785" y="377" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#16796d" font-weight="normal" text-anchor="middle">
+    <tspan x="785" dy="0">constant position</tspan>
+  </text>
+  <text x="32" y="440" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">Discrete modes do not require the continuous state itself to jump at every transition.</tspan>
+  </text>
+</svg>

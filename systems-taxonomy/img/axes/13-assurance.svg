@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 435" width="1100" height="435" role="img" aria-labelledby="13-assurance-title 13-assurance-desc">
+  <title id="13-assurance-title">Verification, validation, assurance</title>
+  <desc id="13-assurance-desc">Two distinct evidence pathways support a scoped assessment; neither guarantees universal safety.</desc>
+  <rect x="0" y="0" width="1100" height="435" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="32" y="43" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="32" dy="0">Verification, validation, assurance</tspan>
+  </text>
+  <text x="32" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">Two distinct evidence pathways support a scoped assessment; neither guarantees universal safety.</tspan>
+  </text>
+  <line x1="32" y1="95" x2="1068" y2="95" stroke="#b8c7d3" stroke-width="1" stroke-linecap="round"/>
+  <rect x="32" y="125" width="310" height="90" rx="12" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/>
+  <text x="50" y="155" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="50" dy="0">Specified requirement</tspan>
+  </text>
+  <text x="50" y="183" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="50" dy="0">What must be satisfied</tspan>
+  </text>
+  <rect x="395" y="125" width="310" height="90" rx="12" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/>
+  <text x="413" y="155" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="413" dy="0">Verification</tspan>
+  </text>
+  <text x="413" y="183" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="413" dy="0">Test or analysis against</tspan>
+    <tspan x="413" dy="20">the specified criterion</tspan>
+  </text>
+  <rect x="32" y="250" width="310" height="90" rx="12" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/>
+  <text x="50" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="50" dy="0">Intended use</tspan>
+  </text>
+  <text x="50" y="308" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="50" dy="0">Need, context, stakeholders</tspan>
+  </text>
+  <rect x="395" y="250" width="310" height="90" rx="12" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/>
+  <text x="413" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="413" dy="0">Validation</tspan>
+  </text>
+  <text x="413" y="308" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="413" dy="0">Fitness for intended use</tspan>
+    <tspan x="413" dy="20">in the stated domain</tspan>
+  </text>
+  <line x1="342" y1="170" x2="395" y2="170" stroke="#176497" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="379.25000,161.25000 396.75000,170.00000 379.25000,178.75000" fill="#176497"/>
+  <line x1="342" y1="295" x2="395" y2="295" stroke="#16796d" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="379.25000,286.25000 396.75000,295.00000 379.25000,303.75000" fill="#16796d"/>
+  <rect x="778" y="184" width="290" height="106" rx="12" fill="#fff2dd" stroke="#9a5b13" stroke-width="1.4"/>
+  <text x="796" y="214" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="796" dy="0">Assurance claim</tspan>
+  </text>
+  <text x="796" y="242" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="796" dy="0">Argument, relevant evidence,</tspan>
+    <tspan x="796" dy="20">criteria and residual limits</tspan>
+  </text>
+  <path d="M 705 170 H 742 V 219 H 778" fill="none" stroke="#176497" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="762.88000,210.60000 779.68000,219.00000 762.88000,227.40000" fill="#176497"/>
+  <path d="M 705 295 H 742 V 254 H 778" fill="none" stroke="#16796d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polygon points="762.88000,245.60000 779.68000,254.00000 762.88000,262.40000" fill="#16796d"/>
+  <text x="32" y="410" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">Trace evidence to the exact baseline, assumptions, decision criteria and review authority.</tspan>
+  </text>
+</svg>

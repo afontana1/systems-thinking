@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 570" width="1100" height="570" role="img" aria-labelledby="17-validation-layers-title 17-validation-layers-desc">
+  <title id="17-validation-layers-title">Validation has distinct layers</title>
+  <desc id="17-validation-layers-desc">A well-formed file, logically consistent graph, and scientifically justified assertion are different achievements.</desc>
+  <rect x="0" y="0" width="1100" height="570" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="32" y="43" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="32" dy="0">Validation has distinct layers</tspan>
+  </text>
+  <text x="32" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">A well-formed file, logically consistent graph, and scientifically justified assertion are different achievements.</tspan>
+  </text>
+  <line x1="32" y1="95" x2="1068" y2="95" stroke="#b8c7d3" stroke-width="1" stroke-linecap="round"/>
+  <rect x="55" y="119" width="990" height="49" rx="7" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/>
+  <circle cx="83" cy="143" r="15" fill="#176497" stroke="none" stroke-width="2"/>
+  <text x="83" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">
+    <tspan x="83" dy="0">1</tspan>
+  </text>
+  <text x="111" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#176497" font-weight="bold" text-anchor="start">
+    <tspan x="111" dy="0">Syntax and structure</tspan>
+  </text>
+  <text x="545" y="149" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="545" dy="0">Parse YAML; required fields and value shapes.</tspan>
+  </text>
+  <rect x="55" y="176" width="990" height="49" rx="7" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/>
+  <circle cx="83" cy="200" r="15" fill="#176497" stroke="none" stroke-width="2"/>
+  <text x="83" y="205" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">
+    <tspan x="83" dy="0">2</tspan>
+  </text>
+  <text x="111" y="205" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#176497" font-weight="bold" text-anchor="start">
+    <tspan x="111" dy="0">Referential integrity</tspan>
+  </text>
+  <text x="545" y="206" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="545" dy="0">Resolve IDs, predicates, definitions and taxon codes.</tspan>
+  </text>
+  <rect x="55" y="233" width="990" height="49" rx="7" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/>
+  <circle cx="83" cy="257" r="15" fill="#176497" stroke="none" stroke-width="2"/>
+  <text x="83" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">
+    <tspan x="83" dy="0">3</tspan>
+  </text>
+  <text x="111" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#176497" font-weight="bold" text-anchor="start">
+    <tspan x="111" dy="0">Semantic constraints</tspan>
+  </text>
+  <text x="545" y="263" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="545" dy="0">Check operand types, scope and permitted inferences.</tspan>
+  </text>
+  <rect x="55" y="290" width="990" height="49" rx="7" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/>
+  <circle cx="83" cy="314" r="15" fill="#16796d" stroke="none" stroke-width="2"/>
+  <text x="83" y="319" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">
+    <tspan x="83" dy="0">4</tspan>
+  </text>
+  <text x="111" y="319" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16796d" font-weight="bold" text-anchor="start">
+    <tspan x="111" dy="0">Temporal and configuration consistency</tspan>
+  </text>
+  <text x="545" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="545" dy="0">Check interval order, baselines and competing viewpoints.</tspan>
+  </text>
+  <rect x="55" y="347" width="990" height="49" rx="7" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/>
+  <circle cx="83" cy="371" r="15" fill="#16796d" stroke="none" stroke-width="2"/>
+  <text x="83" y="376" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">
+    <tspan x="83" dy="0">5</tspan>
+  </text>
+  <text x="111" y="376" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16796d" font-weight="bold" text-anchor="start">
+    <tspan x="111" dy="0">Scientific and engineering claims</tspan>
+  </text>
+  <text x="545" y="377" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="545" dy="0">Examine mechanisms, criteria, limitations and justification.</tspan>
+  </text>
+  <rect x="55" y="404" width="990" height="49" rx="7" fill="#fff2dd" stroke="#9a5b13" stroke-width="1.4"/>
+  <circle cx="83" cy="428" r="15" fill="#9a5b13" stroke="none" stroke-width="2"/>
+  <text x="83" y="433" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">
+    <tspan x="83" dy="0">6</tspan>
+  </text>
+  <text x="111" y="433" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#9a5b13" font-weight="bold" text-anchor="start">
+    <tspan x="111" dy="0">Evidence and provenance</tspan>
+  </text>
+  <text x="545" y="434" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="545" dy="0">Review source relevance, attribution, methods and revisions.</tspan>
+  </text>
+  <rect x="55" y="461" width="990" height="49" rx="7" fill="#fff2dd" stroke="#9a5b13" stroke-width="1.4"/>
+  <circle cx="83" cy="485" r="15" fill="#9a5b13" stroke="none" stroke-width="2"/>
+  <text x="83" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">
+    <tspan x="83" dy="0">7</tspan>
+  </text>
+  <text x="111" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#9a5b13" font-weight="bold" text-anchor="start">
+    <tspan x="111" dy="0">Reasoning and application tests</tspan>
+  </text>
+  <text x="545" y="491" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="545" dy="0">Competency queries, counterexamples and reviewer agreement.</tspan>
+  </text>
+  <text x="32" y="545" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">Passing a lower-level check is necessary where applicable, but does not establish the higher-level claim.</tspan>
+  </text>
+</svg>

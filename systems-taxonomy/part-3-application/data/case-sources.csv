@@ -1,0 +1,9 @@
+source_id,title,url,evidence_summary,retrieved
+P1,"USGS, Watersheds and Drainage Basins",https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins,"Explains outlet-defined drainage, precipitation, runoff, storage and upstream influences.",2026-12-29
+P2,"NASA, International Space Station Frequently Asked Questions",https://www.nasa.gov/international-space-station-frequently-asked-questions/,"Describes international crews, facilities, communication, partner operations, and long-running crewed platform.",2026-12-29
+P3,"IETF, RFC 9293 — Transmission Control Protocol",https://datatracker.ietf.org/doc/rfc9293/,"Specifies byte streams, segment exchanges, acknowledgments, retransmission, port and connection concepts.",2026-12-29
+P4,"USGS, Landsat 9",https://www.usgs.gov/landsat-missions/landsat-9,Describes satellite OLI/TIRS instruments and observing visible/infrared and thermal radiation.,2026-12-29
+P5,"NPS, Yellowstone Wolf Management",https://home.nps.gov/yell/learn/management/wolf.htm,Explains reintroduction and ecological interactions with multiple other drivers.,2026-12-29
+P6,"NOAA Tides & Currents, water-level station selection",https://www.tidesandcurrents.noaa.gov/stations.html?type=Water+Levels,Lists active/historic stations with water-level data updated every six minutes.,2026-12-29
+P7,"ICANN, Organization Employee Practices and Resources",https://www.icann.org/employee-practices-resources-en,"Distinguishes Board, organizational executive role and voluntary community participation.",2026-12-29
+P8,"EIA, Electricity delivery to consumers",https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php,"Describes interconnected delivery networks, multiple paths and balancing authorities' supply/demand role.",2026-12-29

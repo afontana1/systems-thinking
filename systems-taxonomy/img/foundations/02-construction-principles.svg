@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" role="img" aria-labelledby="02-construction-principles-title 02-construction-principles-desc">
+  <title id="02-construction-principles-title">Twelve construction principles</title>
+  <desc id="02-construction-principles-desc">Three groups separate meaning, evidential discipline, and methodological quality.</desc>
+  <rect x="0" y="0" width="1100" height="520" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="32" y="43" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#17293b" font-weight="bold" text-anchor="start">
+    <tspan x="32" dy="0">Twelve construction principles</tspan>
+  </text>
+  <text x="32" y="74" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">Three groups separate meaning, evidential discipline, and methodological quality.</tspan>
+  </text>
+  <line x1="32" y1="95" x2="1068" y2="95" stroke="#b8c7d3" stroke-width="1" stroke-linecap="round"/>
+  <rect x="32" y="120" width="330" height="335" rx="12" fill="#e6f2fa" stroke="#176497" stroke-width="1.4"/>
+  <text x="48" y="155" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#176497" font-weight="bold" text-anchor="start">
+    <tspan x="48" dy="0">I  Ontological &amp; semantic</tspan>
+  </text>
+  <rect x="44" y="180" width="306" height="34" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="54" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="54" dy="0">01  Ontological distinction</tspan>
+  </text>
+  <rect x="44" y="223" width="306" height="34" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="54" y="246" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="54" dy="0">02  Context and scale</tspan>
+  </text>
+  <rect x="44" y="266" width="306" height="34" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="54" y="289" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="54" dy="0">03  Faceted classification</tspan>
+  </text>
+  <rect x="44" y="309" width="306" height="34" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="54" y="332" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="54" dy="0">04  Hierarchy and inheritance</tspan>
+  </text>
+  <rect x="44" y="352" width="306" height="34" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="54" y="375" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="54" dy="0">05  Relational semantics</tspan>
+  </text>
+  <rect x="44" y="395" width="306" height="34" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="54" y="418" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="54" dy="0">06  Domain neutrality</tspan>
+  </text>
+  <rect x="385" y="120" width="330" height="335" rx="12" fill="#e7f6f2" stroke="#16796d" stroke-width="1.4"/>
+  <text x="401" y="155" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#16796d" font-weight="bold" text-anchor="start">
+    <tspan x="401" dy="0">II  Epistemic &amp; representation</tspan>
+  </text>
+  <rect x="397" y="180" width="306" height="34" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="407" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="407" dy="0">07  Model–referent separation</tspan>
+  </text>
+  <rect x="397" y="223" width="306" height="34" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="407" y="246" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="407" dy="0">08  Epistemic integrity</tspan>
+  </text>
+  <rect x="397" y="266" width="306" height="34" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="407" y="289" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="407" dy="0">09  Evidential rigor</tspan>
+  </text>
+  <rect x="397" y="309" width="306" height="34" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="407" y="332" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="407" dy="0">10  Time and configuration</tspan>
+  </text>
+  <rect x="738" y="120" width="330" height="335" rx="12" fill="#fff2dd" stroke="#9a5b13" stroke-width="1.4"/>
+  <text x="754" y="155" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#9a5b13" font-weight="bold" text-anchor="start">
+    <tspan x="754" dy="0">III  Methodological</tspan>
+  </text>
+  <rect x="750" y="180" width="306" height="34" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="760" y="203" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="760" dy="0">11  Parsimony and utility</tspan>
+  </text>
+  <rect x="750" y="223" width="306" height="34" rx="5" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+  <text x="760" y="246" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#17293b" font-weight="normal" text-anchor="start">
+    <tspan x="760" dy="0">12  Validation and refinement</tspan>
+  </text>
+  <text x="32" y="495" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#53677b" font-weight="normal" text-anchor="start">
+    <tspan x="32" dy="0">Taken together: define terms and scope  →  qualify and support assertions  →  challenge and improve.</tspan>
+  </text>
+</svg>
