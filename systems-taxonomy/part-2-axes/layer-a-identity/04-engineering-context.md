@@ -1,6 +1,6 @@
 # Axis 4. Engineering context and system-of-interest role
 
-[Home](../../systems-taxonomy.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](03-function-purpose-capability.md) · [Next →](../layer-b-characteristics/05-scale-and-aggregation.md)
+[Home](../../README.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](03-function-purpose-capability.md) · [Next →](../layer-b-characteristics/05-scale-and-aggregation.md)
 
 [Facet contracts](../../part-4-ontology/semantics/facet-contracts.md#axis-4) · [Cross-axis review](../../part-4-ontology/semantics/cross-axis-review.md#axis-4) · [Mathematics reading guide](../../reading-the-mathematics.md)
 

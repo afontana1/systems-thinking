@@ -1,6 +1,6 @@
 # Reading the mathematics without advanced mathematical training
 
-[Home](systems-taxonomy.md) · [Condensed reference](condensed.md) · [Part II — Axes](part-2-axes/intro.md)
+[Home](README.md) · [Condensed reference](condensed.md) · [Part II — Axes](part-2-axes/intro.md)
 
 Mathematics in this taxonomy expresses particular relationships precisely. It supports a classification or analysis; it is not the test of whether a reader understands what a system is. You can first read the intuition, interpretation and worked example in any axis, then return to the equation. Use this short guide when an unfamiliar symbol or operation interrupts your understanding.
 

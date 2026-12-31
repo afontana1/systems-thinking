@@ -1,6 +1,6 @@
 # 1. What counts as a system?
 
-[Home](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Part I](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [Next →](02-taxonomy-construction.md)
+[Home](../README.md) · [Condensed reference](../condensed.md) · [Part I](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [Next →](02-taxonomy-construction.md)
 
 ---
 

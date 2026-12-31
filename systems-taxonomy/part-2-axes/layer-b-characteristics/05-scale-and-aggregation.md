@@ -1,6 +1,6 @@
 # Axis 5. Scale, aggregation, and level of resolution
 
-[Home](../../systems-taxonomy.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](../layer-a-identity/04-engineering-context.md) · [Next →](06-architecture-and-topology.md)
+[Home](../../README.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](../layer-a-identity/04-engineering-context.md) · [Next →](06-architecture-and-topology.md)
 
 [Facet contracts](../../part-4-ontology/semantics/facet-contracts.md#axis-5) · [Cross-axis review](../../part-4-ontology/semantics/cross-axis-review.md#axis-5) · [Mathematics reading guide](../../reading-the-mathematics.md)
 

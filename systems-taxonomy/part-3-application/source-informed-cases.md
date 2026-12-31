@@ -1,6 +1,6 @@
 # Source-informed case profiles
 
-[Home](../systems-taxonomy.md) · [Part III](intro.md) · [Rater protocol](classification-validation.md) · [Method exercises](method-exercises.md)
+[Home](../README.md) · [Part III](intro.md) · [Rater protocol](classification-validation.md) · [Method exercises](method-exercises.md)
 
 ## Design and interpretation
 

@@ -1,6 +1,6 @@
 # Cross-axis review — Distinguishing related questions
 
-[Home](../../systems-taxonomy.md) · [Semantic review](intro.md) · [Compound descriptors](compound-descriptors.md) · [Consistency tests](consistency-tests.md) · [Facet contracts](facet-contracts.md)
+[Home](../../README.md) · [Semantic review](intro.md) · [Compound descriptors](compound-descriptors.md) · [Consistency tests](consistency-tests.md) · [Facet contracts](facet-contracts.md)
 
 ## Assessment
 

@@ -1,6 +1,6 @@
 # Cross-axis consistency tests
 
-[Home](../../systems-taxonomy.md) · [Semantic review](intro.md) · [Facet contracts](facet-contracts.md) · [Cross-axis review](cross-axis-review.md) · [Compound descriptors](compound-descriptors.md)
+[Home](../../README.md) · [Semantic review](intro.md) · [Facet contracts](facet-contracts.md) · [Cross-axis review](cross-axis-review.md) · [Compound descriptors](compound-descriptors.md)
 
 ## Purpose and method
 

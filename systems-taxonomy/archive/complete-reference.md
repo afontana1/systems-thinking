@@ -2,7 +2,7 @@
 
 # A Unified Taxonomy of Systems — Comprehensive reference
 
-[Modular landing page](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Formalism inventory](#appendix-formalism-inventory)
+[Modular landing page](../README.md) · [Condensed reference](../condensed.md) · [Formalism inventory](#appendix-formalism-inventory)
 
 This single-file reading reference contains the modular chapters and supplementary analytical material. The detailed definitions and examples are also available in the modular project. The illustrative profiles and mathematical examples are not independently validated field measurements.
 

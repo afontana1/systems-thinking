@@ -1,6 +1,6 @@
 # Axis 7. Boundary, openness, and environmental coupling
 
-[Home](../../systems-taxonomy.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](06-architecture-and-topology.md) · [Next →](08-dynamics-and-behavior.md)
+[Home](../../README.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](06-architecture-and-topology.md) · [Next →](08-dynamics-and-behavior.md)
 
 [Facet contracts](../../part-4-ontology/semantics/facet-contracts.md#axis-7) · [Cross-axis review](../../part-4-ontology/semantics/cross-axis-review.md#axis-7) · [Mathematics reading guide](../../reading-the-mathematics.md)
 

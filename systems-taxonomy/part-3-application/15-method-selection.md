@@ -1,6 +1,6 @@
 # 15. Crosswalk: system questions, characteristics, and methods
 
-[Home](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Part III](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](14-classification-procedure.md) · [Next →](16-case-studies.md)
+[Home](../README.md) · [Condensed reference](../condensed.md) · [Part III](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](14-classification-procedure.md) · [Next →](16-case-studies.md)
 
 ---
 

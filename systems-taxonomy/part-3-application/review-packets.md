@@ -1,6 +1,6 @@
 # Independent review case packets
 
-[Home](../systems-taxonomy.md) · [Rater instructions](classification-validation.md) · [Blank response sheet](data/rater-response-template.csv)
+[Home](../README.md) · [Rater instructions](classification-validation.md) · [Blank response sheet](data/rater-response-template.csv)
 
 These briefs identify the focal system, inquiry, boundary and scope. They intentionally omit the provisional answer key and classifications. Consult the cited public description, not the pilot corpus, and record missing evidence. In a real study, freeze the cited excerpts before distributing the packet. Do not introduce new evidence without recording it.
 

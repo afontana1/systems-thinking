@@ -1,6 +1,6 @@
 # Axis 6. Architecture, topology, and organization
 
-[Home](../../systems-taxonomy.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](05-scale-and-aggregation.md) · [Next →](07-boundary-and-coupling.md)
+[Home](../../README.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](05-scale-and-aggregation.md) · [Next →](07-boundary-and-coupling.md)
 
 [Facet contracts](../../part-4-ontology/semantics/facet-contracts.md#axis-6) · [Cross-axis review](../../part-4-ontology/semantics/cross-axis-review.md#axis-6) · [Mathematics reading guide](../../reading-the-mathematics.md)
 

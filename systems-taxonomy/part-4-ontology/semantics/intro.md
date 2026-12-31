@@ -1,6 +1,6 @@
 # Semantic consistency and cross-axis distinctions
 
-[Home](../../systems-taxonomy.md) · [Condensed reference](../../condensed.md) · [Part IV](../intro.md)
+[Home](../../README.md) · [Condensed reference](../../condensed.md) · [Part IV](../intro.md)
 
 ## Purpose
 

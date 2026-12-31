@@ -1,6 +1,6 @@
 # Part V — Foundations and references
 
-[Home](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Bibliography](23-bibliography.md) · [Glossary](24-glossary.md)
+[Home](../README.md) · [Condensed reference](../condensed.md) · [Bibliography](23-bibliography.md) · [Glossary](24-glossary.md)
 
 ---
 

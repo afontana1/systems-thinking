@@ -1,6 +1,6 @@
 # Method-selection exercises
 
-[Home](../systems-taxonomy.md) · [Part III](intro.md) · [Method selection](15-method-selection.md) · [Source-informed cases](source-informed-cases.md)
+[Home](../README.md) · [Part III](intro.md) · [Method selection](15-method-selection.md) · [Source-informed cases](source-informed-cases.md)
 
 ## Method decision experiments
 

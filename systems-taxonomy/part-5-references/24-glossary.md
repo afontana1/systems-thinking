@@ -1,6 +1,6 @@
 # 24. Glossary of potentially ambiguous terms
 
-[Home](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Part V](intro.md) · [Bibliography](23-bibliography.md) · [Glossary](24-glossary.md) · [← Previous](23-bibliography.md) · [Next →](25-closing-synthesis.md)
+[Home](../README.md) · [Condensed reference](../condensed.md) · [Part V](intro.md) · [Bibliography](23-bibliography.md) · [Glossary](24-glossary.md) · [← Previous](23-bibliography.md) · [Next →](25-closing-synthesis.md)
 
 ---
 

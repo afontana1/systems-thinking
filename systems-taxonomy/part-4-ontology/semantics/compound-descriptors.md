@@ -1,6 +1,6 @@
 # Compound descriptors and scope
 
-[Home](../../systems-taxonomy.md) · [Semantic consistency](intro.md) · [Facet contracts](facet-contracts.md) · [Cross-axis distinctions](cross-axis-review.md)
+[Home](../../README.md) · [Semantic consistency](intro.md) · [Facet contracts](facet-contracts.md) · [Cross-axis distinctions](cross-axis-review.md)
 
 Many descriptors group related properties that are not logically interchangeable. Use the code as a navigation label and qualify the actual assertion with its subject, condition, scale, evidence and criterion. Do not assign unlisted meanings or treat code siblings as exhaustive alternatives.
 

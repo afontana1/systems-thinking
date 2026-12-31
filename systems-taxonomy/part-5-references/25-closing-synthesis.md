@@ -1,6 +1,6 @@
 # 25. Closing synthesis
 
-[Home](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Part V](intro.md) · [Bibliography](23-bibliography.md) · [Glossary](24-glossary.md) · [← Previous](24-glossary.md)
+[Home](../README.md) · [Condensed reference](../condensed.md) · [Part V](intro.md) · [Bibliography](23-bibliography.md) · [Glossary](24-glossary.md) · [← Previous](24-glossary.md)
 
 ---
 

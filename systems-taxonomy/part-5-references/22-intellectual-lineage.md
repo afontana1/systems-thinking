@@ -1,6 +1,6 @@
 # 22. Intellectual lineage: what is borrowed and what is proposed
 
-[Home](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Part V](intro.md) · [Bibliography](23-bibliography.md) · [Glossary](24-glossary.md) · [← Previous](../part-4-ontology/21-development-roadmap.md) · [Next →](23-bibliography.md)
+[Home](../README.md) · [Condensed reference](../condensed.md) · [Part V](intro.md) · [Bibliography](23-bibliography.md) · [Glossary](24-glossary.md) · [← Previous](../part-4-ontology/21-development-roadmap.md) · [Next →](23-bibliography.md)
 
 ---
 

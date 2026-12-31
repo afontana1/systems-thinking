@@ -1,6 +1,6 @@
 # 19. Ontological relations, distinctions, and a machine-readable systems knowledge model
 
-[Home](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Part IV](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](18-browsing-hierarchy.md) · [Next →](20-candidate-dimensions.md)
+[Home](../README.md) · [Condensed reference](../condensed.md) · [Part IV](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](18-browsing-hierarchy.md) · [Next →](20-candidate-dimensions.md)
 
 ---
 

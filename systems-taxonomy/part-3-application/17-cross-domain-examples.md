@@ -1,6 +1,6 @@
 # 17. Additional cross-domain examples
 
-[Home](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Part III](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](16-case-studies.md) · [Next →](../part-4-ontology/18-browsing-hierarchy.md)
+[Home](../README.md) · [Condensed reference](../condensed.md) · [Part III](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](16-case-studies.md) · [Next →](../part-4-ontology/18-browsing-hierarchy.md)
 
 ---
 

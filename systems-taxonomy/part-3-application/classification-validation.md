@@ -1,6 +1,6 @@
 # Evaluating classification agreement
 
-[Home](../systems-taxonomy.md) · [Part III](intro.md) · [Pilot corpus](source-informed-cases.md) · [Method exercises](method-exercises.md)
+[Home](../README.md) · [Part III](intro.md) · [Pilot corpus](source-informed-cases.md) · [Method exercises](method-exercises.md)
 
 ## Study objectives
 

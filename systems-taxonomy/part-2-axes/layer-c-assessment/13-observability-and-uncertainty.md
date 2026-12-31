@@ -1,6 +1,6 @@
 # Axis 13. Observability, modelability, identifiability, and uncertainty
 
-[Home](../../systems-taxonomy.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](12-criticality-and-assurance.md) · [Next →](../../part-3-application/14-classification-procedure.md)
+[Home](../../README.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](12-criticality-and-assurance.md) · [Next →](../../part-3-application/14-classification-procedure.md)
 
 [Facet contracts](../../part-4-ontology/semantics/facet-contracts.md#axis-13) · [Cross-axis review](../../part-4-ontology/semantics/cross-axis-review.md#axis-13) · [Mathematics reading guide](../../reading-the-mathematics.md)
 

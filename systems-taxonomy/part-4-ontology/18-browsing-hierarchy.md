@@ -1,6 +1,6 @@
 # 18. A browsing hierarchy to complement the 13 axes
 
-[Home](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Part IV](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](../part-3-application/17-cross-domain-examples.md) · [Next →](19-ontology-and-implementation.md)
+[Home](../README.md) · [Condensed reference](../condensed.md) · [Part IV](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](../part-3-application/17-cross-domain-examples.md) · [Next →](19-ontology-and-implementation.md)
 
 ---
 

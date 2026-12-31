@@ -1,6 +1,6 @@
 # 16. Case studies: applying all 13 axes
 
-[Home](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Part III](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](15-method-selection.md) · [Next →](17-cross-domain-examples.md)
+[Home](../README.md) · [Condensed reference](../condensed.md) · [Part III](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](15-method-selection.md) · [Next →](17-cross-domain-examples.md)
 
 ---
 

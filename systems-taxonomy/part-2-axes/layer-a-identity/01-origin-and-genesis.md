@@ -1,6 +1,6 @@
 # Axis 1. Origin and genesis
 
-[Home](../../systems-taxonomy.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](../../part-1-foundations/03-formal-foundations.md) · [Next →](02-composition-and-substrate.md)
+[Home](../../README.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](../../part-1-foundations/03-formal-foundations.md) · [Next →](02-composition-and-substrate.md)
 
 [Facet contracts](../../part-4-ontology/semantics/facet-contracts.md#axis-1) · [Cross-axis review](../../part-4-ontology/semantics/cross-axis-review.md#axis-1) · [Mathematics reading guide](../../reading-the-mathematics.md)
 

@@ -1,6 +1,6 @@
 # Axis 8. Dynamics and mathematical behavior
 
-[Home](../../systems-taxonomy.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](07-boundary-and-coupling.md) · [Next →](09-complexity-and-emergence.md)
+[Home](../../README.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](07-boundary-and-coupling.md) · [Next →](09-complexity-and-emergence.md)
 
 [Facet contracts](../../part-4-ontology/semantics/facet-contracts.md#axis-8) · [Cross-axis review](../../part-4-ontology/semantics/cross-axis-review.md#axis-8) · [Mathematics reading guide](../../reading-the-mathematics.md)
 

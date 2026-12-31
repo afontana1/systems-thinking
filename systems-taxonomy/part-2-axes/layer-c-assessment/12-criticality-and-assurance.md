@@ -1,6 +1,6 @@
 # Axis 12. Criticality, value, assurance, and consequences
 
-[Home](../../systems-taxonomy.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](../layer-b-characteristics/11-evolution-and-lifecycle.md) · [Next →](13-observability-and-uncertainty.md)
+[Home](../../README.md) · [Condensed reference](../../condensed.md) · [Part II](../intro.md) · [Bibliography](../../part-5-references/23-bibliography.md) · [Glossary](../../part-5-references/24-glossary.md) · [← Previous](../layer-b-characteristics/11-evolution-and-lifecycle.md) · [Next →](13-observability-and-uncertainty.md)
 
 [Facet contracts](../../part-4-ontology/semantics/facet-contracts.md#axis-12) · [Cross-axis review](../../part-4-ontology/semantics/cross-axis-review.md#axis-12) · [Mathematics reading guide](../../reading-the-mathematics.md)
 

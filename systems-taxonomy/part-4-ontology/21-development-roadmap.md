@@ -1,6 +1,6 @@
 # 21. Research, validation and practical integration
 
-[Home](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Part IV](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](20-candidate-dimensions.md) · [Next →](../part-5-references/22-intellectual-lineage.md)
+[Home](../README.md) · [Condensed reference](../condensed.md) · [Part IV](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](20-candidate-dimensions.md) · [Next →](../part-5-references/22-intellectual-lineage.md)
 
 ---
 

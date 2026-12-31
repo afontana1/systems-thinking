@@ -1,6 +1,6 @@
 # Facet contracts — What may be asserted, and under what scope
 
-[Home](../../systems-taxonomy.md) · [Semantic review](intro.md) · [Compound descriptors](compound-descriptors.md) · [Consistency tests](consistency-tests.md) · [Cross-axis review](cross-axis-review.md)
+[Home](../../README.md) · [Semantic review](intro.md) · [Compound descriptors](compound-descriptors.md) · [Consistency tests](consistency-tests.md) · [Cross-axis review](cross-axis-review.md)
 
 The 13 axes are navigation umbrellas, not thirteen independent measurements. [Rule 3](../../part-1-foundations/02-taxonomy-construction.md#21-ontological-and-semantic-principles) calls for declaring a facet's exclusivity, exhaustiveness, cardinality and conditions of application. This register operationalizes that requirement for **all 54 existing Level 2 facets**. It is a conservative local interpretation guide, not a machine-readable schema, OWL axiom set, exhaustive set of possible values, or replacement for the 212 detailed descriptions.
 

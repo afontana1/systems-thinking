@@ -1,6 +1,6 @@
 # 23. Source bibliography and further reading
 
-[Home](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Part V](intro.md) · [Bibliography](23-bibliography.md) · [Glossary](24-glossary.md) · [← Previous](22-intellectual-lineage.md) · [Next →](24-glossary.md)
+[Home](../README.md) · [Condensed reference](../condensed.md) · [Part V](intro.md) · [Bibliography](23-bibliography.md) · [Glossary](24-glossary.md) · [← Previous](22-intellectual-lineage.md) · [Next →](24-glossary.md)
 
 ---
 

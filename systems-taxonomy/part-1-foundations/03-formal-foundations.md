@@ -1,6 +1,6 @@
 # 3. Formal foundations of the taxonomy and three layers
 
-[Home](../systems-taxonomy.md) · [Condensed reference](../condensed.md) · [Part I](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](02-taxonomy-construction.md) · [Next →](../part-2-axes/layer-a-identity/01-origin-and-genesis.md)
+[Home](../README.md) · [Condensed reference](../condensed.md) · [Part I](intro.md) · [Bibliography](../part-5-references/23-bibliography.md) · [Glossary](../part-5-references/24-glossary.md) · [← Previous](02-taxonomy-construction.md) · [Next →](../part-2-axes/layer-a-identity/01-origin-and-genesis.md)
 
 ---
 

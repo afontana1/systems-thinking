@@ -1,6 +1,6 @@
 # Condensed systems taxonomy
 
-[Home](systems-taxonomy.md) · [Thirteen axes](part-2-axes/intro.md) · [Glossary](part-5-references/24-glossary.md)
+[Home](README.md) · [Thirteen axes](part-2-axes/intro.md) · [Glossary](part-5-references/24-glossary.md)
 
 ---
 
