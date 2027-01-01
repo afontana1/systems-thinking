@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-labelledby="title desc">
+<title id="title">Mission to acceptance criteria</title>
+<desc id="desc">Five concepts connected by a downward progression and an iterative feedback loop.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#60788b"/></marker><marker id="feedback" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#176b64"/></marker></defs>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="1" y="1" width="898" height="488" rx="15" fill="#ffffff" stroke="#c8d5df" stroke-width="1.5"/>
+<text x="40" y="44" font-size="28" fill="#152b40" font-weight="700" text-anchor="start">From mission to acceptance criteria</text>
+<text x="40" y="73" font-size="19" fill="#43576a" font-weight="400" text-anchor="start">An iterative progression from problem framing to measurable expectations.</text>
+<rect x="85" y="101" width="535" height="48" rx="8" fill="#e7f1fa" stroke="#94b0c2" stroke-width="1.2"/>
+<text x="352.5" y="131" font-size="22" fill="#152b40" font-weight="600" text-anchor="middle">Mission and problem definition</text>
+<path d="M352.5 149 V169" stroke="#60788b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="85" y="175" width="535" height="48" rx="8" fill="#e7f1fa" stroke="#94b0c2" stroke-width="1.2"/>
+<text x="352.5" y="205" font-size="22" fill="#152b40" font-weight="600" text-anchor="middle">Stakeholder needs</text>
+<path d="M352.5 223 V243" stroke="#60788b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="85" y="249" width="535" height="48" rx="8" fill="#dcecf7" stroke="#94b0c2" stroke-width="1.2"/>
+<text x="352.5" y="279" font-size="22" fill="#152b40" font-weight="600" text-anchor="middle">System requirements</text>
+<path d="M352.5 297 V317" stroke="#60788b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="85" y="323" width="535" height="48" rx="8" fill="#dcecf7" stroke="#94b0c2" stroke-width="1.2"/>
+<text x="352.5" y="353" font-size="22" fill="#152b40" font-weight="600" text-anchor="middle">Allocated requirements</text>
+<path d="M352.5 371 V391" stroke="#60788b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="85" y="397" width="535" height="48" rx="8" fill="#e4f4ed" stroke="#94b0c2" stroke-width="1.2"/>
+<text x="352.5" y="427" font-size="22" fill="#152b40" font-weight="600" text-anchor="middle">Acceptance criteria</text>
+<path d="M620 421 H758 Q776 421 776 403 V141 Q776 125 758 125 H628" stroke="#176b64" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6" marker-end="url(#feedback)"/>
+<text x="731" y="241" font-size="20" fill="#176b64" font-weight="700" text-anchor="end">Feedback</text>
+<text x="731" y="267" font-size="18" fill="#176b64" font-weight="400" text-anchor="end">and</text>
+<text x="731" y="291" font-size="20" fill="#176b64" font-weight="700" text-anchor="end">iteration</text>
+</g>
+</svg>

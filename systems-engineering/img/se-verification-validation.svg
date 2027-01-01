@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="385" viewBox="0 0 960 385" role="img" aria-labelledby="title desc">
+<title id="title">Verification and validation</title>
+<desc id="desc">Verification establishes conformance to specified requirements; validation establishes suitability for intended use. Both can use testing, inspection, analysis and demonstration.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#60788b"/></marker><marker id="feedback" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#176b64"/></marker></defs>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="1" y="1" width="958" height="383" rx="15" fill="#ffffff" stroke="#c8d5df" stroke-width="1.5"/>
+<text x="40" y="43" font-size="28" fill="#152b40" font-weight="700" text-anchor="start">Verification and validation</text>
+<text x="40" y="73" font-size="19" fill="#43576a" font-weight="400" text-anchor="start">Different objectives; overlapping ways to collect evidence.</text>
+<rect x="35" y="102" width="435" height="137" rx="10" fill="#e9f2fa" stroke="#a9c5d8" stroke-width="1.4"/>
+<rect x="490" y="102" width="435" height="137" rx="10" fill="#eaf5ef" stroke="#aecfbd" stroke-width="1.4"/>
+<text x="58" y="136" font-size="24" fill="#1c5e87" font-weight="700" text-anchor="start">Verification</text>
+<text x="58" y="168" font-size="20" fill="#152b40" font-weight="600" text-anchor="start">Did we build the system correctly?</text>
+<text x="58" y="199" font-size="17" fill="#43576a" font-weight="400" text-anchor="start">Conformance to specified requirements.</text>
+<text x="513" y="136" font-size="24" fill="#176b64" font-weight="700" text-anchor="start">Validation</text>
+<text x="513" y="168" font-size="20" fill="#152b40" font-weight="600" text-anchor="start">Did we build the right system?</text>
+<text x="513" y="199" font-size="17" fill="#43576a" font-weight="400" text-anchor="start">Suitability for intended use</text><text x="513" y="220" font-size="17" fill="#43576a" font-weight="400" text-anchor="start">and stakeholder needs.</text>
+<path d="M480 287 V258 H252 V246" stroke="#60788b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M480 258 H707 V246" stroke="#60788b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="35" y="287" width="890" height="65" rx="10" fill="#f2f5f7" stroke="#b8c7d2" stroke-width="1.3"/>
+<text x="480" y="313" font-size="20" fill="#152b40" font-weight="700" text-anchor="middle">Evaluation methods</text>
+<text x="480" y="338" font-size="18" fill="#43576a" font-weight="400" text-anchor="middle">Testing   ·   Inspection   ·   Analysis   ·   Demonstration</text>
+</g>
+</svg>
