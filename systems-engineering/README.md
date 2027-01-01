@@ -1,9 +1,5 @@
 # Systems Engineering Knowledge Repository
 
-A subject-based catalogue of systems engineering resources for self-directed learning and reference. It brings together systems science, engineering processes, analytical methods, modeling techniques, technical specialties, and related disciplines.
-
-Resources are grouped by the subject they teach, rather than by format. A link has one primary home; internal cross-references connect topics that overlap. The sequence is a learning-oriented guide, not a prescribed or strictly sequential engineering lifecycle.
-
 ## Contents
 
 | Knowledge area | Scope |
