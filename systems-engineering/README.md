@@ -525,6 +525,7 @@ Cross-cutting disciplines concerned with system attributes, failure, hazards, an
 
 ### System Safety
 
+- [Safety Engineering](https://en.wikipedia.org/wiki/Category:Safety_engineering)
 - [Hazard Analysis](https://en.wikipedia.org/wiki/Category:Hazard_analysis)
 - [Industrial Safety Engineering](https://youtube.com/playlist?list=PLbRMhDVUMngdXebaRB59KdKwstzuAovua&si=hxUJiE0HnOjhyTUD)
 - [NASA System Safety Handbook, Volume 2 — Concepts, Guidelines, and Implementation Examples](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20150015500.pdf)
